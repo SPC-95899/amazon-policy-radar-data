@@ -173,8 +173,8 @@
   {
     "id": "ca-fbm-seller-holidays-2026-11-20",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-20",
-    "verifyNote": "200；Seller Central 加拿大论坛 News_Amazon 官方帖可打开（curl 获取 __NEXT_DATA__，createdAt 2026-11-19T18:47:23Z，北京时间 2026-11-20 02:47）；自定义休息日、不用假期模式、链接仍展示、送达日期自动调整、FBM 订单报告新增备货时间/运输时间列与原文一致。原文未写单独上线日期，按发帖日记。美国、英国、墨西哥论坛此前已有同类功能公告，本次为加拿大站通知。",
+    "verifiedAt": "2026-11-30",
+    "verifyNote": "200；Seller Central 加拿大论坛官方帖可打开（curl 获取 __NEXT_DATA__，createdAt 2026-11-19T18:47:23Z）。自定义休息日、不用假期模式、链接仍展示、送达日期自动调整、FBM 订单报告新增备货/运输时间列，与原文一致。事实修正 0。",
     "title": "加拿大自发货可设「卖家自定义休息日」：不用开假期模式，链接照常在售，发货和送达日自动顺延",
     "regions": [
       "CA"
@@ -472,8 +472,8 @@
   {
     "id": "us-fba-estimated-lead-times-2026-11",
     "sourceTier": "C",
-    "verifiedAt": "2026-11-20",
-    "verifyNote": "200；SellersAskSellers 转贴仍可打开；今日检索 Seller Central / sellingpartners 仍未找到对应官方公开页，保留 C 级。关键限定（美国、Manage Shipments）与转贴一致，事实修正 0。",
+    "verifiedAt": "2026-11-30",
+    "verifyNote": "200；SellersAskSellers 转贴仍可打开。今日检索 Seller Central / sellingpartners / sell.amazon.com 仍未找到对应官方公开页，保留 C 级。关键限定（美国、Manage Shipments、直发/AWD/GWD 可分拣货件、非保证）与转贴一致，事实修正 0。",
     "title": "美国 FBA 货件开始显示「预计入仓时长」：11 月起在 Manage Shipments 里看货多久能上架、拿到 Prime（逐步开放）",
     "regions": [
       "US"
@@ -622,8 +622,8 @@
   {
     "id": "ads-dva-onscreen-impressions-2027-01-01",
     "sourceTier": "C",
-    "verifiedAt": "2026-11-20",
-    "verifyNote": "curl 遇拦截（403，Just a moment）；WebFetch 仍可打开 PPC Land 原文，2027-01-01、约 63%、count-on-download 改 on-screen 与库内一致。今日检索 advertising.amazon.com 等仍未找到亚马逊公开官方页，保留 C 级。事实修正 0。",
+    "verifiedAt": "2026-11-30",
+    "verifyNote": "curl 403（Cloudflare “Just a moment”）；WebFetch 仍可打开 PPC Land 原文，2027-01-01、约 63%、count-on-download 改 on-screen 与库内一致。今日检索 advertising.amazon.com 等仍未找到亚马逊公开官方页，保留 C 级。事实修正 0。",
     "title": "DVA 展示广告曝光改成「出现在屏幕上才算」：2027-01-01 起，站内展示曝光量预计平均少约 63%",
     "regions": [
       "US"
@@ -1249,8 +1249,8 @@
     "sourceName": "Amazon Seller Forums（US）：New business hour delivery requirement for seller-fulfilled shipments",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/57222b70-40df-4574-aa0f-9f815c197987",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-20",
-    "verifyNote": "200；美国论坛官方帖可达（标题 New business hour delivery requirement for seller-fulfilled shipments）；事实修正 0。"
+    "verifiedAt": "2026-11-30",
+    "verifyNote": "200；美国论坛官方帖可达（标题 New business hour delivery requirement for seller-fulfilled shipments）。90% 营业时间送达率、9/30 起考核、10/30 起可能对企业买家下架、FBA 不受影响、三件套保证达标，与原文一致。事实修正 0。"
   },
   {
     "id": "li-device-tic-2026-09-30",
@@ -1346,17 +1346,18 @@
     ],
     "category": "Listing与目录",
     "status": "已生效",
-    "announced": "2026-07-22",
-    "effective": "2026-07-22",
-    "zh": "第三方政策追踪记载：2026年7月22日起，Listing 和 A+ 中含写实 AI 生成人物的图片、视频，上传前要在 XMP 的 dc:subject 写入 IPTC 关键词 contains-synthetic-performer。亚马逊再向顾客显示标识。适用范围被记为全球站点。只含真实人物、影视游戏角色，或没有写实人物的素材，追踪页称豁免。",
-    "orig": "Autopilot tracker, citing Amazon Seller News: “Images and video that contain photorealistic AI-generated people require the IPTC keyword contains-synthetic-performer in the dc:subject (XMP) field before upload. Amazon then shows customers an indicator.” In effect since 22 July 2026. Applies to listings and A+ content, all stores worldwide.",
+    "announced": "2026-07-28",
+    "effective": "2026-07-28",
+    "zh": "亚马逊美国卖家论坛官方帖（北京时间 2026-07-28，createdAt 2026-07-27T20:47:07Z）宣布：在全球各站点，含有写实 AI 生成人物的商品图片或视频，添加到 Listing 和 A+ 之前，必须用兼容 IPTC 的元数据编辑器，在 dc:subject（XMP）字段加上关键词 contains-synthetic-performer。加上后，亚马逊会在适用情况下给顾客显示标识。帖子称这是为了符合近期关于广告中写实 AI 人物须披露的立法。以下情况不用标记：只含真人（即使用 AI 修过）、只含影视/流媒体/纪录片/游戏等作品中的角色、画面里没有人物、或人物不是写实的。",
+    "orig": "Amazon Seller Forums, 27 July 2026 (20:47 UTC; 28 July 2026 Beijing): “You must now tag product images that contain photorealistic AI-generated people with specific metadata before you add them to your listings and A+ content in any of our worldwide stores.” “To ensure compliance, you must use an IPTC-compatible metadata editor to add the keyword “contains-synthetic-performer” to the dc:subject (XMP) field of your image or video files before adding them to your listings and A+ content.” “When you include this metadata, we'll add an indicator to inform customers that the image includes AI-generated people, where applicable.” Exemptions: only real people (even if altered with AI tools); only characters from movies, TV, streaming, documentaries, video games, or other expressive works; no people; or no photorealistic people.",
     "plain": "这是啥：商品页和A+里，看起来像真人、但是AI做出来的图片和视频，上传前必须打上合成人物标记，亚马逊再给顾客看标识。\n跟你有没有关系：材料写的是全球站点。只用真人实拍、影视或游戏角色、或者画面里没有写实人物的，不用管。\n你要做的事：有这种图或视频的，上传前写上标记词 contains-synthetic-performer。没有就不用做。",
     "outlook": "推测是为了买家分清真人和合成人，少被误导。和标题改短是同一件事：管的是页面可不可信，不是加一笔费用。",
     "sourceName": "Amazon Seller Forums：You must now tag AI-generated people in listings and A+ content",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/aa0aee06-aff4-497a-a4b6-9b2ebe06f715",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-20",
-    "verifyNote": "200；美国论坛官方帖可达（标题 You must now tag AI-generated people in listings and A+ content）；事实修正 0。"
+    "verifiedAt": "2026-11-30",
+    "verifyNote": "200；美国论坛官方帖可达（标题 You must now tag AI-generated people in listings and A+ content，createdAt 2026-07-27T20:47:07Z）。zh/orig 原引自第三方追踪，改为直接引用官方帖原文；announced/effective 由追踪页的 2026-07-22 改为官方帖北京时间 2026-07-28（正文写 must now，未给更早日期）。事实要点（全球站点、IPTC contains-synthetic-performer、豁免范围）与原文一致。",
+    "dateNote": "官方帖创建于 2026-07-27T20:47:07Z（北京时间 2026-07-28 04:47），标题与正文均写 must now，未另给更早生效日。此前记载的 2026-07-22 来自第三方追踪，本次按官方帖发帖日更正 announced/effective。"
   },
   {
     "id": "tic-direct",
@@ -1727,8 +1728,8 @@
     "sourceName": "Amazon Selling Partners：2024 年美国推荐费与 FBA 费用",
     "sourceUrl": "https://sellingpartners.aboutamazon.com/Update%20to%20US%20referral%20and%20Fulfillment%20by%20Amazon%20fees",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-20",
-    "verifyNote": "200；sellingpartners 2024 费用页可达（与履约费下调等同页）；事实修正 0。"
+    "verifiedAt": "2026-11-30",
+    "verifyNote": "200；sellingpartners 2024 费用页可达（与履约费下调等同页）。入库配置费自 2024-03-01 起适用、收货后 45 天收取，平均标准件 $0.27、大件 $1.58，与原文一致。事实修正 0。"
   },
   {
     "id": "us-low-inventory-2024",
@@ -1787,8 +1788,8 @@
     "sourceName": "Amazon Selling Partners：2024 年美国推荐费与 FBA 费用",
     "sourceUrl": "https://sellingpartners.aboutamazon.com/Update%20to%20US%20referral%20and%20Fulfillment%20by%20Amazon%20fees",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-20",
-    "verifyNote": "200；sellingpartners 2024 费用页可达（标题 Update to US referral and Fulfillment by Amazon fees）；事实修正 0。"
+    "verifiedAt": "2026-11-30",
+    "verifyNote": "200；sellingpartners 2024 费用页可达。标准件履约费平均降 $0.20、大件降 $0.61、自 2024-04-15 起，低于 $10 商品继续每件 $0.77 折扣，与原文一致。事实修正 0。"
   },
   {
     "id": "us-returns-fee-2024",
@@ -1849,8 +1850,8 @@
     "sourceName": "Amazon Selling Partners：2025 年美国推荐费与 FBA 费用",
     "sourceUrl": "https://sellingpartners.aboutamazon.com/update-to-us-referral-and-fulfillment-by-amazon-fees-for-2025",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-20",
-    "verifyNote": "200；sellingpartners 2025 费用页可达（标题含 2025 Amazon Referral & FBA Fee Updates）；事实修正 0。"
+    "verifiedAt": "2026-11-30",
+    "verifyNote": "200；sellingpartners 2025 费用页可达。不提高美国推荐费和 FBA 费、不新增费种、大件最少分仓入库配置费平均每件降 $0.58（2025-01-15）、新选品计划新父 ASIN 在 2024-12-01 至 2025-03-31 货件前 100 件免入库配置费，与原文一致。事实修正 0。"
   },
   {
     "id": "us-fees-2026",
@@ -1870,8 +1871,8 @@
     "sourceName": "Amazon Selling Partners：Update to U.S. Referral and Fulfillment by Amazon fees for 2026（2025-10-15）",
     "sourceUrl": "https://sellingpartners.aboutamazon.com/update-to-u-s-referral-and-fulfillment-by-amazon-fees-for-2026",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-20",
-    "verifyNote": "200；sellingpartners 2026 费用页可达（标题含 2026 Amazon Referral & FBA Fee Updates）；事实修正 0。"
+    "verifiedAt": "2026-11-30",
+    "verifyNote": "200；sellingpartners 2026 费用页可达。FBA 费平均每件上调约 $0.08、不到均价 0.5%、不新增费种、除非另有说明自 2026-01-15 生效，与原文一致。事实修正 0。"
   },
   {
     "id": "us-coupon-cap-2025",
@@ -2229,8 +2230,8 @@
     "sourceName": "奥地利财政部包裹税说明",
     "sourceUrl": "https://www.bmf.gv.at/en/topics/taxation/parcel_delivery_tax_overview_and_faq.html",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-20",
-    "verifyNote": "200；奥地利 BMF 官方页可打开（Parcel Delivery Tax: Overview and FAQs）；事实修正 0。"
+    "verifiedAt": "2026-11-30",
+    "verifyNote": "200；奥地利 BMF 官方页可打开（Parcel Delivery Tax: Overview and FAQs）。2026-10-01 起每包裹 €2.00（也可改按每单）、经平台成交由平台承担、仅 B2C，与库内一致。€2.40（含 20% 增值税）仍为顾客端报道金额，官方页未写此数。事实修正 0。"
   },
   {
     "id": "fba-meltable-2026-08-31",

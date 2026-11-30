@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-01",
+    "status": "完成",
+    "finishedAt": "2026-12-01 06:18",
+    "summary": "检索 2026-11-23～2026-12-01：Seller Central 美/加/墨/英/德/法/意/西/荷/波/瑞/比/爱公告论坛（curl 获取 __NEXT_DATA__，categories=amzn1.spce.category.8b1ad9d2，sortBy=createdAt，13 站全部取到）；自上轮以来新官方帖 3 件，均入库：美国 12/1「预计低库存」提前预警（11/30 起）、墨西哥 11/30 海关估价改革提醒（已追溯到 DOF 2026-10-23 原文，A 级）、法/西/意/比 12/1 EPR 代缴服务费改扣法（分批推行，生效日未公布故留空）。另核 SP-API changelog（最新仍为 11/18 Release）、sellingpartners（近期为卖家故事）、About Amazon / Press（无卖家政策）、Ads what’s new、Marketplace Pulse 与行业新闻搜索（仅作线索，命中的 2027 美/加费用、美国自发货预付退货标签、欧洲 APRL 自动退款、美国假日退货均为库内已有；阿联酋 12/1 调费不在覆盖站点）。状态自动更新 0 条。轮换复查 10 条（verifiedAt 最旧优先：us-low-inventory-2024、bundles-2027、bundles-consumable-2024、ca-fees-2026、commingle、de-awd-without-pan-eu-2026-11-20、eu-ioss-150-threshold-removal-2028-07-01、eu-uk-premium-shipping-opt-in-2026-11-21、sp-api-ivp-eu-jp-ca-2026-10-29、sp-api-settlement-report-v1-removal-2026-11-11）：可达 10、失效链接 0；事实修正 4 条：bundles-2027 与 commingle、bundles-consumable-2024 的 zh/orig 原引自第三方转述，改为直接引用美国论坛官方帖原文（bundles-2027 announced 2026-09-14→2026-09-11，commingle 2025-12-08→2025-12-09，consumable 补充现有捆绑 Q4 末执行、提前 30 天通知）；ca-fees-2026 announced 2025-11-05→2025-10-16（按官方帖），并注明 MCF 2026-01-15 一句来自费用帮助页而非论坛帖。新增 3 条。",
+    "addedCount": 3,
+    "items": [
+      {
+        "id": "us-fba-projected-low-stock-alerts-2026-11-30",
+        "title": "美国 FBA 新增「预计低库存」提前预警：11 月 30 日起，健康库存若预计 42 天内跌破建议最低库存，系统会提前标出哪天不够、为什么"
+      },
+      {
+        "id": "mx-customs-valuation-reform-2027-01-01",
+        "title": "墨西哥海关 2027 年 1 月 1 日起严查低报货值：申报价低于同类商品成交价就会被核查，可能被查验、延误甚至扣货（亚马逊提醒年前自查报关单）"
+      },
+      {
+        "id": "eu-epr-pay-on-behalf-fee-billing-2026-12",
+        "title": "法国、西班牙、意大利、比利时 EPR「亚马逊代缴」服务费改扣法：12 月起分批改为报名后 30 天内直接从卖家账户扣，不再预留储备金（仍是每类每年 25 欧元）"
+      }
+    ]
+  },
+  {
     "date": "2026-11-30",
     "status": "完成",
     "finishedAt": "2026-11-30 06:09",

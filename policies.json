@@ -1,5 +1,68 @@
 [
   {
+    "id": "us-fba-projected-low-stock-alerts-2026-11-30",
+    "sourceTier": "B",
+    "verifiedAt": "2026-12-01",
+    "verifyNote": "200；美国卖家论坛官方公告帖《Get early alerts for inventory projected to go low stock》curl 取 __NEXT_DATA__ 可读，发帖时间北京时间 2026-12-01 01:03，正文写 Effective November 30, 2026、预测窗口 42 天、四类原因、三个提醒位置、No action is required；帮助页《Minimum Inventory Level overview》未单独核对。",
+    "title": "美国 FBA 新增「预计低库存」提前预警：11 月 30 日起，健康库存若预计 42 天内跌破建议最低库存，系统会提前标出哪天不够、为什么",
+    "regions": [
+      "US"
+    ],
+    "category": "平台工具",
+    "status": "已生效",
+    "announced": "2026-12-01",
+    "effective": "2026-11-30",
+    "dateNote": "官方帖北京时间 2026-12-01 发布，正文写 2026-11-30 起生效（美国时间）。",
+    "zh": "亚马逊美国站卖家论坛官方公告：自 2026 年 11 月 30 日起，如果你目前处于健康状态的 FBA 库存，预计会在未来 42 天内跌破建议的最低库存水平，系统会在断货前提前预警：标出预计低库存日期，并指出原因——货件延误、预期货件缺失、需求激增或发货数量不足。提醒会出现在：新版卖家平台首页「行动中心」的「预计低库存」推荐卡片；「管理 FBA 库存」页面「库存健康」栏的警示标记；点选被标记的 SKU 会弹出侧边栏显示原因。无需采取任何操作，但查看这些提醒可帮助保持库存、避免销售中断。建议最低库存可在「管理亚马逊库存」查看。",
+    "orig": "News_Amazon (US Seller Forums): “Effective November 30, 2026, you can receive early warnings to act when your healthy Fulfillment by Amazon (FBA) inventory is projected to fall below the recommended minimum level before a stock-out occurs. This proactive alert identifies products currently in a healthy state that might drop below the minimum inventory level within the next 42 days.” “the system flags a projected low stock date and identifies the cause: shipment delay, missing expected shipment, demand spike, or insufficient shipment quantity.” “No action is required, but reviewing these alerts can help you maintain stock levels and avoid disruptions to your sales.”",
+    "plain": "这是啥：亚马逊美国站新加了“快断货提前提醒”：你的 FBA 货现在还够卖，但系统算出 42 天内会低于建议最低库存时，就提前标出来，告诉你哪天会不够、为什么不够（货件晚到、该到的货没发、突然卖爆、发得太少）。\n跟你有没有关系：有，只要你在美国站做 FBA 就会自动看到，不用开通、不收钱。\n你要做的事：每周看一眼卖家平台首页「行动中心」里的「预计低库存」卡片，和「管理 FBA 库存」里库存健康栏的提醒，卖得动的品照提示补货，别断货、也少被收低库存费；本来就打算清掉的慢销品可以不理。",
+    "outlook": "服务对象：主要是亚马逊和卖家（少断货就少丢销量、少丢排名），消费者间接受益（更少“暂时缺货”）。推测：这个预警和 2027 年 2 月起低库存费改按“28 天供货量”判断是配套的，亚马逊希望卖家提前补货、减少被收低库存费的争议；后续可能把预警直接接到补货建议或一键建货件上。库内相关：《美国「FBA 库存」页已改名为「管理亚马逊库存」：一个页面查看全球仓、国内仓和 FBA 库存，还能改补货设置》《美国标准件低库存水平费》《2027 年美国 FBA 费平均每件上调约 0.19 美元；2 月起仓储并成按库龄一价、低库存费改 28 天供需》。",
+    "sourceName": "Amazon Seller Forums（美国，官方公告）：Get early alerts for inventory projected to go low stock",
+    "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/22f29107-8cbd-410f-8371-fe88cab1214d"
+  },
+  {
+    "id": "mx-customs-valuation-reform-2027-01-01",
+    "sourceTier": "A",
+    "verifiedAt": "2026-12-01",
+    "verifyNote": "200；墨西哥官方公报 DOF 2026-10-23《DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Aduanera》页面 curl 可读：第一过渡条款 2027-01-01 生效；申报价低于相同或类似商品成交价时海关“依职权启动核查”；预防性扣押适用的商品、比例和程序须由海关主管部门最迟 2026-12-31 在 DOF 公布；差额 <20% 可用现金押金或海关担保账户替换扣押、≥20% 只能用现金押金。墨西哥站卖家论坛官方帖《Revisar las declaraciones aduaneras de México antes del 1 de enero de 2027》（北京时间 2026-11-30 18:17）同样可读，“取消原 50% 差额扣押门槛”一句仅据亚马逊帖，未在 DOF 正文逐条核对旧条文。",
+    "title": "墨西哥海关 2027 年 1 月 1 日起严查低报货值：申报价低于同类商品成交价就会被核查，可能被查验、延误甚至扣货（亚马逊提醒年前自查报关单）",
+    "regions": [
+      "MX"
+    ],
+    "category": "合规与安全",
+    "status": "即将生效",
+    "announced": "2026-10-23",
+    "effective": "2027-01-01",
+    "dateNote": "墨西哥 DOF 2026-10-23 公布海关法修订，2027-01-01 生效；亚马逊墨西哥站论坛官方提醒帖为北京时间 2026-11-30。适用商品、门槛和程序的配套规定须最迟 2026-12-31 公布，本条尚未包含。",
+    "zh": "墨西哥 2026 年 10 月 23 日在官方公报（DOF）公布《海关法》修订，2027 年 1 月 1 日起生效，加强对进口商品申报完税价格的管控：申报价低于相同或类似商品的成交价时，海关将依职权启动核查；低报可触发预防性扣押，但具体适用哪些商品、按多大比例、走什么程序，由海关主管部门最迟在 2026 年 12 月 31 日前于 DOF 公布。被扣押时，差额不到 20% 的可在 10 个工作日内申请用现金押金或海关担保账户替换扣押，差额 20% 及以上只能用现金押金。亚马逊墨西哥站官方提醒：修订取消了原先 50% 价差才可预防性扣押的门槛；不符合估价要求的货可能被查验、延误或扣押；建议 2027 年 1 月 1 日前核对报关申报价是否真实反映实付或应付价格、发票/订单/报关单的品名数量单价币种和贸易条款是否一致，保留发票、合同、付款凭证、运输与运保费单据，特别注意有折扣、关联方交易或价格明显低于同类商品的交易，并咨询物流服务商或报关行。",
+    "orig": "DOF 23/10/2026: “Cuando el valor declarado en el pedimento sea inferior al valor de transacción de mercancías idénticas o similares determinado conforme a los artículos 72 y 73 de esta Ley, las autoridades aduaneras iniciarán de oficio el ejercicio de las facultades de comprobación.” “Primero.- El presente Decreto entrará en vigor el 1 de enero de 2027.” “Las disposiciones a que se refiere el presente artículo deberán publicarse en el Diario Oficial de la Federación a más tardar el 31 de diciembre de 2026.” Amazon (MX Seller Forums): “Las modificaciones también eliminan el umbral anterior del 50 % de diferencia de valor para la incautación preventiva.” “Los envíos que no cumplan con los requisitos de valoración podrían estar sujetos a inspecciones, retrasos o incautación.”",
+    "plain": "这是啥：墨西哥海关明年 1 月 1 日起专查“报关价报低了”的货：你报的货值比同类商品的正常成交价低，海关就会主动查你，可能开箱查、拖时间，甚至先把货扣下。\n跟你有没有关系：你主做美国站，只卖美国的不受影响；如果你往墨西哥站发 FBA 货或自己当进口方把货运进墨西哥，就有关系。\n你要做的事：发墨西哥的货，年前让货代/报关行把报关价按真实采购价报，发票、订单、报关单上的品名、数量、单价、币种要一致，付款凭证和运费单据留好备查；低价、打折或关联公司之间的交易要多备一份价格证明。",
+    "outlook": "服务对象：主要是墨西哥政府（打击低报逃税、保护本地产业），亚马逊发提醒是为了减少卖家货件被扣、断货。推测：12 月 31 日前公布的配套规定可能先点名服装、鞋、电子等低报多发的品类和具体价差比例，跨境小卖家的清关成本和时效会受影响；亚马逊后续可能要求入墨西哥 FBA 的货件补交商业发票等文件。库内相关：《墨西哥所得税（ISR）预提 11 月 7 日起按订单自动计算并展示（不再只看月度一笔）》《美国外国进口商（IOR）新规落地：2027 年 1 月 5 日起须自己通过 CTPAT 认证，或指定 CTPAT 认证报关行报关》。",
+    "sourceName": "墨西哥官方公报 DOF：DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Aduanera（2026-10-23）；亚马逊墨西哥站论坛官方帖：Revisar las declaraciones aduaneras de México antes del 1 de enero de 2027（https://sellercentral.amazon.com.mx/seller-forums/discussions/t/8b1dcd40-a243-4d63-a00d-fc32c8e6451e）",
+    "sourceUrl": "https://dof.gob.mx/nota_detalle.php?codigo=5802077&fecha=23/10/2026"
+  },
+  {
+    "id": "eu-epr-pay-on-behalf-fee-billing-2026-12",
+    "sourceTier": "B",
+    "verifiedAt": "2026-12-01",
+    "verifyNote": "200；法国站卖家论坛官方公告帖《Mise à jour de la facturation des frais du service REP : nous payons en votre nom》curl 取 __NEXT_DATA__ 可读（北京时间 2026-12-01 05:40），西班牙、意大利、比利时站同时间发布同内容帖；写明 2026 年 12 月起分阶段推行、上线前会通知、费用仍为每个 EPR 类别每年 25 欧元、不再为服务费预留储备金、服务费与生态费分开开票。具体到每个账户的生效日未公布。",
+    "title": "法国、西班牙、意大利、比利时 EPR「亚马逊代缴」服务费改扣法：12 月起分批改为报名后 30 天内直接从卖家账户扣，不再预留储备金（仍是每类每年 25 欧元）",
+    "regions": [
+      "EU"
+    ],
+    "category": "费用",
+    "status": "灰度推广",
+    "announced": "2026-12-01",
+    "effective": null,
+    "dateNote": "官方帖北京时间 2026-12-01 发布，写“2026 年 12 月起分阶段推行，适用到你的账户前会通知”，未给统一生效日，故生效日留空。",
+    "zh": "亚马逊法国、西班牙、意大利、比利时站官方公告：自 2026 年 12 月起，生产者延伸责任（EPR）「我们代你缴纳」（Pay on your behalf）服务在 Amazon.fr、Amazon.es、Amazon.it、Amazon.com.be 的服务费收取方式将改变，分阶段推行，适用到你的账户前会先通知。如果你的商品属于欧盟 EPR 管控类别、且未通过「账户状况」提交有效 EPR 注册号（ERN），服务费将在你每个申报期报名后 30 天内直接从卖家账户扣取。仅改变收费时间和方式，金额不变：每个 EPR 类别每年 25 欧元。以后不再为服务费保留储备金；目前储备金中用于服务费的部分将抵扣应付费用，剩余金额退回可用余额。服务费和生态费（eco-contributions）将分开收取，你会收到两张发票。",
+    "orig": "Amazon (FR Seller Forums): “À partir de décembre 2026, les frais du service de responsabilité élargie des producteurs (REP) : nous payons en votre nom pour vos ventes sur Amazon.fr, Amazon.es, Amazon.it et Amazon.com.be vont changer. Ce changement est déployé par étapes, et nous vous informerons avant qu'il ne s'applique à votre compte.” “les frais de service seront facturés directement sur votre compte vendeur dans les 30 jours suivant votre inscription pour chaque période de déclaration.” “Le montant des frais de service reste inchangé à 25 € par an pour chaque catégorie soumise à la REP. À l'avenir, aucune réserve ne sera conservée pour les frais de service.” “Vous recevrez deux factures distinctes : l'une pour les frais de service et l'autre pour les éco-contributions.”",
+    "plain": "这是啥：在法国、西班牙、意大利、比利时站卖包装/电器/纺织等要交环保费（EPR）的商品，又没交自己的 EPR 注册号、让亚马逊帮你代缴的，12 月起分批改成报名后 30 天内直接从你账户扣服务费，不再先扣一笔押着；价钱不变，每个类别每年 25 欧元，服务费和环保费分两张发票。\n跟你有没有关系：你主做美国站，美国站不受影响；只有开了这四个欧洲站、并在用亚马逊代缴 EPR 的才有关系。\n你要做的事：卖这四个站的，等亚马逊通知轮到你后，看一下「EPR 代缴」看板里的扣费和退回的押金，记账时把两张发票分开入账；只做美国站的不用管。",
+    "outlook": "服务对象：主要是亚马逊（简化收费、减少储备金纠纷）和欧盟各国政府（确保 EPR 费用真的被缴）。推测：这是亚马逊把 EPR 代缴做成标准收费项目的一步，以后可能扩到德国等更多站点或更多 EPR 类别；不交自有注册号就默认代缴、按年扣费的做法会越来越普遍。库内相关：《欧盟包装与包装废弃物：生产者责任仍按成员国执行》。",
+    "sourceName": "Amazon Seller Forums（法国，官方公告）：Mise à jour de la facturation des frais du service REP : nous payons en votre nom（西/意/比站同日同内容）",
+    "sourceUrl": "https://sellercentral.amazon.fr/seller-forums/discussions/t/44330d4b-3610-485e-87a8-9cf7c2100e6c"
+  },
+  {
     "id": "eu-eudr-application-2026-12-30",
     "sourceTier": "A",
     "verifiedAt": "2026-11-28",
@@ -129,8 +192,8 @@
   {
     "id": "eu-uk-premium-shipping-opt-in-2026-11-21",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-21",
-    "verifyNote": "200；Seller Central 英国论坛 News_Amazon 官方帖可打开（curl 获取 __NEXT_DATA__，createdAt 2026-11-20T17:11:17Z，北京时间 2026-11-21 01:11）；德/法/意/西/爱尔兰论坛同日官方同文交叉（法站单帖 curl 超时，列表页已见 News_Amazon 同题）。新达标须自行报名、已开通者不用再操作、入口为账户状况→Eligibilities、报后需改配送模板提供当天/1日/2日达，与原文一致。英国帮助页 G201503640（headless Chrome 可打开）是优质配送既有说明（90 天以上、近 30 天满 10 单、追踪 100%、准时达≥92% 等），未写本次「取消自动开通、改为自行报名」的变化，故来源仍用论坛公告（B 级）。",
+    "verifiedAt": "2026-12-01",
+    "verifyNote": "200；英国论坛官方帖《Enrol for Premium Shipping Options in Seller Central》curl 可读，英/德/法/意/西新达标卖家改为自行开通等引文与库内一致；事实修正 0。",
     "title": "英国和欧洲四国「优质配送选项」改为自行开通：新达标卖家不再自动开通，须在账户状况里报名（英/德/法/意/西）",
     "regions": [
       "UK",
@@ -151,8 +214,8 @@
   {
     "id": "de-awd-without-pan-eu-2026-11-20",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-21",
-    "verifyNote": "200；Seller Central 英国论坛 News_Amazon 官方帖可打开（curl 获取 __NEXT_DATA__，createdAt 2026-11-20T09:12:29Z，北京时间 2026-11-20 17:12）；德/法/意/西/爱尔兰论坛同日官方同文交叉。德国站在售商品可大宗存入 AWD、即使未加入泛欧 FBA，以及建议从中国补货的卖家提前预订以应对 2027-02-06 春节，与原文一致。英国帮助页 GHV89YC29VWN6SBM（AWD 项目政策，headless Chrome 可打开）只写 AWD 适用于德/法/意/西/英，未写本次取消「须先加入泛欧」的变化，故来源仍用论坛公告（B 级）。",
+    "verifiedAt": "2026-12-01",
+    "verifyNote": "200；英国论坛官方帖《Your products listed in Germany no longer need Pan-EU FBA enrolment for AWD》curl 可读，引文与库内一致；事实修正 0。",
     "title": "德国站商品入 AWD 不再要求先报名泛欧 FBA：没加入 Pan-EU 也能把德国在售商品大宗存进 AWD，再自动补到 FBA",
     "regions": [
       "EU",
@@ -409,8 +472,8 @@
   {
     "id": "eu-ioss-150-threshold-removal-2028-07-01",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-21",
-    "verifyNote": "200；欧盟委员会税务与海关总司官方新闻页（2026-11-09）可打开；取消 IOSS €150 门槛、计划 2028-07-01 适用（欧盟海关数据中枢投入运行时）、2030-12-01 委员会复盘、尚需征询欧洲议会后由理事会正式通过，与库内一致；亚马逊尚未发布对卖家的执行说明，未核实。事实修正 0。",
+    "verifiedAt": "2026-12-01",
+    "verifyNote": "200；欧盟委员会税务与海关总司新闻页（2026-11-09）curl 可打开，理事会就取消 IOSS €150 门槛达成一致、2028-07-01 起适用等引文与库内一致；事实修正 0。",
     "title": "欧盟计划取消进口一站式申报（IOSS）€150 上限：2028 年 7 月起，从欧盟外卖给欧盟消费者的货不论多贵，都由亚马逊等平台代收增值税（成员国已达成一致，尚未正式通过）",
     "regions": [
       "EU"
@@ -430,8 +493,8 @@
   {
     "id": "sp-api-settlement-report-v1-removal-2026-11-11",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-21",
-    "verifyNote": "200；SP-API 官方 changelog 可打开；XML 结算报告与旧版 Flat File 结算报告移除日为 2026-11-11、改用 Flat File V2，与库内一致；事实修正 0。",
+    "verifiedAt": "2026-12-01",
+    "verifyNote": "200；SP-API changelog 官方页（2026-03-09 发布）curl 可读，2026-11-11 下线 XML 与旧版 Flat File 结算报告、改用 Flat File V2、适用所有站点与库内一致；事实修正 0。",
     "title": "旧版结算报告 11 月 11 日起下线：XML 结算报告和旧版 Flat File 结算报告停用，统一改用 Flat File V2（所有站点）",
     "regions": [
       "GLOBAL"
@@ -598,8 +661,8 @@
   {
     "id": "sp-api-ivp-eu-jp-ca-2026-10-29",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-21",
-    "verifyNote": "200；SP-API 官方 changelog 可打开；2026-10-29 起 Listings Items API 在欧/日/加接受 Industry Vertical Pricing audience 值，与库内一致；事实修正 0。",
+    "verifiedAt": "2026-12-01",
+    "verifyNote": "200；SP-API changelog 官方页（2026-10-28 发布）curl 可读，2026-10-29 起 Listings Items API 接受 IVP 受众值、7 个站点、需加入 IVP 计划等与库内一致；事实修正 0。",
     "title": "企业购行业垂直定价（IVP）扩到加/欧/日：10 月 29 日起可用 API 按教育/医疗/政府等行业设 B2B 价",
     "regions": [
       "CA",
@@ -1637,17 +1700,18 @@
     ],
     "category": "FBA与物流",
     "status": "已生效",
-    "announced": "2025-12-08",
+    "announced": "2025-12-09",
     "effective": "2026-03-31",
-    "zh": "追踪页：2026年3月31日及之后发出的库存，品牌代表可使用制造商条码、不必贴亚马逊标签；转售商即使有制造商条码也必须贴亚马逊条码。没有制造商条码的商品一律要贴。追踪页范围写的是全部 FBA 卖家，公告链接在美国 Seller Central，其他站点是否同日本次未核对。",
-    "orig": "Autopilot tracker: “Brand Representatives can rely on manufacturer barcodes without Amazon stickers. Resellers must apply Amazon barcode stickers even when a manufacturer barcode exists.” Inventory shipped on or after 31 March 2026.",
+    "zh": "美国卖家论坛官方公告：3 月起亚马逊在供应链中结束混储（commingling，即用离买家最近、可能属于其他卖家的同款库存发货），并更新使用制造商条码的资格。对 2026年3月31日及之后发出的库存：在品牌注册中拥有品牌代表销售角色的品牌方，商品已有制造商条码（如 UPC、ISBN）的不必再贴亚马逊条码；转售商（非品牌代表）即使商品有制造商条码，也必须贴亚马逊条码；没有制造商条码的商品，品牌方和转售商都要贴亚马逊条码。公告发在美国 Seller Central，其他站点是否同步本次未核对。",
+    "orig": "News_Amazon (US Seller Forums): “In March, we’ll end commingling practices across our supply chain and update eligibility criteria for using manufacturer barcodes.” “The following requirements will go into effect for inventory shipped on or after March 31, 2026”; “Resellers (not enrolled in Amazon Brand Registry as a Brand Representative selling role) will now be required to use Amazon barcode stickers for products even if they have a manufacturer barcode.”",
     "plain": "这是啥：2026年3月31日及以后发给亚马逊仓的货，转卖别人品牌的必须贴亚马逊条码；品牌自己卖、有厂家条码的可以不贴。\n跟你有没有关系：只影响美国FBA里的转卖商，以及没有厂家条码的货。品牌自己卖并且有厂家条码的，不用贴。自己发货的不用管。别的站点这次没核对。\n你要做的事：跟卖的，发货前贴上亚马逊条码。品牌自营有厂家条码的不用贴。",
     "outlook": "推测是为了买家拿到对版的货，也方便追到是哪一个卖家发的。和品牌改用账户编号、关联店铺一起，混在一起卖的路被关掉。",
     "sourceName": "Amazon Seller Forums：Commingling practices will end effective March 31, 2026",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/106d0747-e5c6-44d8-86f3-7669f11238fe",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-21",
-    "verifyNote": "200；美国论坛官方帖《Commingling practices will end effective March 31, 2026》可打开；2026-03-31 起混储结束、转售商须贴亚马逊条码、品牌代表可用原厂条码，与库内一致；事实修正 0。"
+    "verifiedAt": "2026-12-01",
+    "verifyNote": "200；美国论坛官方帖《Commingling practices will end effective March 31, 2026》curl 可读。事实修正：zh/orig 原引自第三方追踪页，改为直接引用官方帖原文；announced 按官方帖北京时间由 2025-12-08 改为 2025-12-09；3/31 生效与条码规则与库内一致。",
+    "dateNote": "美国论坛官方帖北京时间 2025-12-09 02:12 发布（美国时间 12-08），2026-03-31 及之后发出的库存适用新规则。"
   },
   {
     "id": "handling-featured-variation",
@@ -1748,8 +1812,8 @@
     "sourceName": "Amazon Selling Partners：2024 年美国推荐费与 FBA 费用",
     "sourceUrl": "https://sellingpartners.aboutamazon.com/Update%20to%20US%20referral%20and%20Fulfillment%20by%20Amazon%20fees",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-20",
-    "verifyNote": "200；sellingpartners 2024 费用页可达（与履约费下调等同页）；事实修正 0。"
+    "verifiedAt": "2026-12-01",
+    "verifyNote": "200；sellingpartners 官方页《Update to US referral and Fulfillment by Amazon fees》（2023-12-05）curl 可打开，2024-04-01 起低库存水平费、正文关键数字与库内一致；事实修正 0。"
   },
   {
     "id": "us-storage-2024",
@@ -1821,16 +1885,16 @@
     "status": "已生效",
     "announced": "2024-10-14",
     "effective": "2024-10-14",
-    "dateNote": "2024-10-14 是规则生效日。转述没有另给一个更早的公布日，所以发布记成同一天。站点范围原文没有点名，本条先标美国，因为引用的是美国卖家新闻体系。",
-    "zh": "Seller Essentials 引亚马逊规则：2024年10月14日起，食品杂货、健康美容、婴儿、宠物这些消耗品，只有原厂做好的捆绑才能上架。卖家自己把两袋零食装进一个盒子，不再算合规捆绑。",
-    "orig": "Amazon Seller Forums: “Beginning October 14, 2024, you can only list bundles that are created and offered by the original manufacturer, who must be the brand owner for all of the items in the bundle. This update also means that you can no longer mix products manufactured by different companies in the same bundle, nor can you list a bundle under the “Generic” brand or your own brand.” Applies to consumables including grocery, pet, baby, and health and beauty.",
+    "dateNote": "官方帖北京时间 2024-10-15 06:33 发布（美国时间 10-14），正文写 Effective October 14, 2024，发布与生效按美国当日均记 2024-10-14。官方帖写明 in our US store。",
+    "zh": "美国卖家论坛官方公告：亚马逊美国站更新食品杂货、宠物用品、婴儿用品、健康美容这些消耗品的捆绑政策，2024年10月14日起只能上架由原厂制作和销售、且原厂是捆绑内所有商品品牌方的捆绑；不能把不同厂家的商品混装成一个捆绑，也不能用 Generic 或自有品牌上架捆绑。对现有捆绑的执行从 2024 年第四季度末开始，下架前会通过邮件和账户状况提前 30 天通知。",
+    "orig": "News_Amazon (US Seller Forums): “Effective October 14, 2024, you can only list bundles that are created and offered by the original manufacturer, who must be the brand owner for all of the items in the bundle. This update also means that you can no longer mix products manufactured by different companies in the same bundle, nor can you list a bundle under the “Generic” brand or your own brand.” “We won't start enforcing the updated policy on your existing bundles until late Q4 2024, and we’ll give you 30 days’ notice”.",
     "plain": "这是啥：食品杂货、健康美容、婴儿、宠物这些消耗品，只有原厂做好的套装才能上架，自己把两袋装进一个盒子不算。\n跟你有没有关系：只影响自己拼这些消耗品套装的人。本条按美国卖家新闻来标，原文没点名站点。不卖这些、或只卖原厂套装的，不用管。\n你要做的事：自己拼的这类套装改成原厂包装，或不要再当一个商品卖。没在拼就不用做。",
     "outlook": "推测是保护买家，尤其是吃的和用在身上的，不让卖家自己拼套装。2027年扩到大多数实物套装，是同一政策的第二步。",
     "sourceName": "Amazon Seller Forums：Updated Product Bundling policy for consumables",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/44a087bd-f831-4635-9c46-21a153705af9",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-21",
-    "verifyNote": "200；美国论坛官方帖（《Updated Product Bundling policy for consumables》）可打开；2024-10-14 起消耗品（食品杂货、宠物、母婴、个护美妆）捆绑须原厂且品牌方包装，不得混不同厂家或自有/Generic 品牌，与库内一致；事实修正 0。"
+    "verifiedAt": "2026-12-01",
+    "verifyNote": "200；美国论坛官方帖《Updated Product Bundling policy for consumables》curl 可读。事实修正：zh/orig 原引自第三方转述（且引文把 Effective 写成 Beginning），改为官方原文，并补充“现有捆绑 2024 年 Q4 末才执行、提前 30 天通知”；日期与站点范围（美国）与库内一致。"
   },
   {
     "id": "us-fees-2025",
@@ -1903,18 +1967,18 @@
     ],
     "category": "费用",
     "status": "已生效",
-    "announced": "2025-11-05",
+    "announced": "2025-10-16",
     "effective": "2025-11-05",
-    "dateNote": "帮助页没有印新闻稿日期。2025-11-05 是页上写明的优惠券封顶和清算计划生效日，所以发布和生效都记这一天。2026 年费率本身不上调，MCF 结构调整的生效日是 2026-01-15，写在正文里，没有单独占卡片生效日。",
+    "dateNote": "加拿大论坛官方帖北京时间 2025-10-16 发布（原按帮助页记 2025-11-05，已按官方帖改正）；优惠券封顶与 FBA 清算 2025-11-05 起生效；2026 年费率不上调；MCF 结构调整 2026-01-15 生效（见官方费用帮助页，论坛帖未写）。",
     "zh": "加拿大帮助页：2026 年不上调加拿大推荐费和 FBA 费。自 2025年11月5日起，优惠券可变费用单券封顶 500 加元；同时推出 FBA Liquidations，费用是 15% 推荐费加按尺寸重量的处理费，0 到 5 公斤处理费 0.25 到 1.90 加元，超过 5 公斤每公斤再加 0.20 加元。加拿大 MCF 自 2026年1月15日起改为按尺寸分段，并按一单多件给递减折扣。",
-    "orig": "News_Amazon (Canada Seller Forums): “For 2026, we’re pleased to announce there will be no increases to Canada Referral and Fulfilment by Amazon fees.” “effective November 5, 2025” variable coupon fees are capped at CAD 500 per coupon. MCF structure changes “will be effective January 15, 2026.”",
+    "orig": "News_Amazon (Canada Seller Forums): “For 2026, we’re pleased to announce there will be no increases to Canada referral and Fulfilment by Amazon fees. Additionally, effective November 5, 2025, we’re introducing the following new benefits”; “Variable coupon fees will be capped at CAD 500 per coupon”. 2026 Canada fees help page (earlier verification): MCF structure changes “will be effective January 15, 2026.”",
     "plain": "这是啥：2026年加拿大佣金和FBA费不涨；11月5日起新优惠券浮动手续费一张最多500加元；另外上了FBA清货。\n跟你有没有关系：只影响加拿大卖家。不在加拿大卖的不用管。清货是15%佣金再加按重量的处理费，只有走清货的才付。多渠道发货从2026年1月15日起改成按尺寸算，一单多件有递减折扣。\n你要做的事：会开券或会清货的，按新上限和新处理费算。只是正常卖、不用这两样的，不用做。",
     "outlook": "推测是加拿大用不上调基础费来留卖家。和美国小涨再加燃油费相比，加拿大基础表更稳，但燃油附加费仍然会加上。",
     "sourceName": "Amazon.ca 卖家论坛官方公告（News_Amazon）：2026 Updates to Canada referral and Fulfilment by Amazon fees",
     "sourceUrl": "https://sellercentral.amazon.ca/seller-forums/discussions/t/a9383e96-87ef-484e-bbe7-cc07584331bb",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-21",
-    "verifyNote": "200；加拿大论坛 News_Amazon 官方公告《2026 Updates to Canada referral and Fulfilment by Amazon fees》可打开；2026 年推荐费与 FBA 费不上调、2025-11-05 起优惠券费封顶 CAD 500、清算 15% 推荐费加按件处理费（0–5 kg 为 CAD 0.25–1.90，超过 5 kg 每公斤再加 CAD 0.20）与库内一致；事实修正 0。"
+    "verifiedAt": "2026-12-01",
+    "verifyNote": "200；加拿大论坛 News_Amazon 官方帖《2026 Updates to Canada referral and Fulfilment by Amazon fees》curl 可读，发帖时间北京时间 2025-10-16。事实修正：announced 由 2025-11-05 改为 2025-10-16；orig 中 MCF 2026-01-15 一句并不在论坛帖内，改标为来自此前核对的费用帮助页（本次未重新打开）。不上调费率、优惠券封顶 CAD 500、清算 15% 推荐费加处理费 CAD 0.25–1.90（超 5 kg 每公斤加 CAD 0.20）与库内一致。"
   },
   {
     "id": "peak-fees-2026",
@@ -2052,18 +2116,18 @@
     ],
     "category": "Listing与目录",
     "status": "即将生效",
-    "announced": "2026-09-14",
+    "announced": "2026-09-11",
     "effective": "2027-01-11",
-    "dateNote": "发布 2026-09-14，生效 2027-01-11。按生效时间筛选时，这条会出现在 2027，而不是 2026。",
-    "zh": "Seller Essentials 引 2026年9月14日卖家新闻：自 2027年1月11日起，大多数做成一个 ASIN 的实物捆绑，必须由原厂或品牌包装。2024年10月只限制消耗品，这次扩到多数品类。豁免：每个品牌都有授权书的重新包装、礼品类目节点、相机产品类型、用虚拟捆绑工具做的虚拟捆绑。",
-    "orig": "Seller Essentials, citing Seller News of 14 September 2026: “Amazon’s manufacturer-packaged bundle rule expands from consumables to most physical bundles on January 11, 2027.” Exemptions named: authorized repacks with a letter of authorization from every brand, gifting browse nodes, camera product types, and virtual bundles.",
+    "dateNote": "美国论坛官方帖北京时间 2026-09-11 发布（原记 2026-09-14 来自第三方转述的卖家新闻日期，已按官方帖改正），生效 2027-01-11。按生效时间筛选时，这条会出现在 2027，而不是 2026。",
+    "zh": "美国卖家论坛官方公告：自 2027年1月11日起更新捆绑政策，大多数做成一个 ASIN 的捆绑商品必须由原厂或品牌包装，同时取消部分旧限制。例外：有品牌方/制造商授权信的重新包装商品（被判不合规后可在账户状况上传授权信）、礼品类目节点和相机产品类型、品牌方和授权经销商用虚拟捆绑工具建的虚拟捆绑。新放开：图书/音乐/影视/DVD/电子游戏类目可做捆绑，可带次要通用商品或服务计划、礼品卡，消耗品类凭授权信可多品牌捆绑。1月11日后仍不合规的捆绑将被下架并计入账户状况的 Listing 违规，并邮件通知。",
+    "orig": "News_Amazon (US Seller Forums): “Effective January 11, 2027, we’re updating the product bundling policy so that most product bundles listed as a single ASIN must be packaged by the original manufacturer or brand. We’re also removing some of the previous bundle restrictions.” “If any listed product bundles are noncompliant after January 11, they will be deactivated and become listing violations on your Account Health dashboard.”",
     "plain": "这是啥：2027年1月11日起，大多数做成一个商品卖的实物套装，必须原厂或品牌包装，不能再自己装箱。\n跟你有没有关系：只影响美国站自己拼实物套装的人。各品牌都有授权的重新包装、礼品类目、相机类、以及用虚拟套装工具做的，可以继续。不拼套装的不用管。\n你要做的事：自己装箱又没有豁免的，改成原厂包装或改成虚拟套装。不拼就不用做。",
     "outlook": "推测是买家抱怨自己拼的套装货不对，所以从2024年的食品美妆扩到大多数实物。虚拟套装还留着，禁的是自己装箱，不是组合销售本身。",
     "sourceName": "Amazon Seller Forums：New requirements for product bundles starting January 11",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/da850a57-839d-4e38-a96f-298dbc450b69",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-21",
-    "verifyNote": "200；美国论坛官方帖（News_Amazon，《New requirements for product bundles starting January 11》）可打开；2027-01-11 起多数实物捆绑须原厂包装，授权信/礼品与相机类目/虚拟捆绑例外，以及不合规链接将被下架并记入账户状况，与库内一致；事实修正 0。"
+    "verifiedAt": "2026-12-01",
+    "verifyNote": "200；美国论坛官方帖《New requirements for product bundles starting January 11》curl 可读，发帖时间北京时间 2026-09-11 01:02。事实修正：zh/orig 原引自第三方（Seller Essentials）转述，改为直接引用官方帖原文，announced 由 2026-09-14 改为 2026-09-11；2027-01-11 生效、例外与下架规则与库内一致。"
   },
   {
     "id": "listing-protection-2026",

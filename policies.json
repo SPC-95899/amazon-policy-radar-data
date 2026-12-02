@@ -1,5 +1,29 @@
 [
   {
+    "id": "manage-products-detach-ungroup-variations-2026-12-02",
+    "sourceTier": "B",
+    "verifiedAt": "2026-12-03",
+    "verifyNote": "200；美/加/墨/英/德/法/意/西/荷/波/瑞/比/爱 13 站卖家论坛官方公告帖（News_Amazon）《You can now detach or ungroup variations in Manage Products》curl 列表页 __NEXT_DATA__ 可读。美国/加拿大/墨西哥帖北京时间 2026-12-02 19:17，英/欧帖 19:37，正文一致。帮助页《Create and manage product variations》跳转登录，未单独核对。",
+    "title": "美加墨欧「管理商品」现可拆开或取消变体族：单个子体可分离成独立链接并保留销量和评论；取消整个族会永久删除父 SKU",
+    "regions": [
+      "US",
+      "CA",
+      "MX",
+      "EU"
+    ],
+    "category": "Listing与目录",
+    "status": "已生效",
+    "announced": "2026-12-02",
+    "effective": "2026-12-02",
+    "dateNote": "官方帖北京时间 2026-12-02 发布，正文写 You can now，即日起可用。",
+    "zh": "亚马逊美/加/墨及欧洲各站点卖家论坛官方公告：现在可直接在「管理商品」（Manage Products）里，把某个子体从变体族中分离，或取消整个变体族，而不必删除子体链接。被分离的子体仍作为独立商品在售，并保留各自的销售历史和评论。操作步骤：进入「管理商品」，找到要改的变体族；要拆开某一个子体，打开该子体旁边的菜单，选择「从变体族分离」（Detach from family）；要拆散整个族，打开父体旁边的菜单，选择「取消变体族」（Ungroup variation family）——此操作会永久删除父 SKU。核对后点确认。库存和商品详情页最多约 15 分钟后更新。注意：如果还有其他卖家也在同一变体族上挂了这些商品，商品详情页上可能仍会显示为一组，直到那些卖家也移除其贡献。",
+    "orig": "News_Amazon (US/CA/MX/EU Seller Forums, 2 December 2026): “You can now detach a single child listing or ungroup an entire variation family directly in Manage Products, without deleting your child listings. Detached child listings stay active as standalone products and keep their own sales history and reviews.” “To detach one variant, open the menu next to that child listing, then select Detach from family.” “To ungroup the entire family, open the menu next to the parent listing, then select Ungroup variation family. This permanently deletes the parent SKU.” “Changes can take up to 15 minutes to reflect in your inventory and on the product detail page.” “If other sellers also list these products in the same variation family, the products may stay grouped on the product detail page until those sellers remove their contributions.”",
+    "plain": "这是啥：在「管理商品」里，可以把变体族里的某一个子体拆出来单独卖，或者把整个变体族拆散；拆出来的子体还在卖，销量和评论都还在。但点「取消整个变体族」会把父体 SKU 永久删掉。\n跟你有没有关系：有，只要你在美国、加拿大、墨西哥或欧洲站用颜色、尺寸这类变体挂链接，就能用。不用报名、不收钱。\n你要做的事：如果某个子体其实该单独卖、或挂错族了，到「管理商品」找到那个变体族，在子体菜单选「从变体族分离」；要拆整族就在父体菜单选「取消变体族」，确认前看清楚父 SKU 会被永久删除。改完最多等 15 分钟。如果还有别的卖家挂在同一个变体族上，商品页上可能还会显示成一组，要等他们也拆掉。",
+    "outlook": "服务对象：主要是卖家（改错变体不用删链接重做，评论和销量记录还能留下），消费者间接受益（历史评价还在）。推测：以前拆变体往往要删子体或提工单，这次开放自助是为了减少目录错误和后台工单；同一 ASIN 上若还有其他卖家贡献，前台不一定马上分开。库内相关：《自发货处理时间、黄金购物车资格门、变体向导下线》《SP-API 11 月 16 日起：多站点 Listing 属性与枚举值再次更新，用 API / JSON 表格新建或修改带报价链接可能要补新必填项》《美国「FBA 库存」页已改名为「管理亚马逊库存」：一个页面查看全球仓、国内仓和 FBA 库存，还能改补货设置》。",
+    "sourceName": "Amazon Seller Forums（美/加/墨/欧，官方公告）：You can now detach or ungroup variations in Manage Products",
+    "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/7341f2db-6fbe-4d48-86b9-a7878a9d6347"
+  },
+  {
     "id": "us-fba-projected-low-stock-alerts-2026-11-30",
     "sourceTier": "B",
     "verifiedAt": "2026-12-01",
@@ -65,8 +89,8 @@
   {
     "id": "eu-eudr-application-2026-12-30",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-28",
-    "verifyNote": "200；德国联邦农业与食品局（BLE，德国 EUDR 主管机关）英文公告页 headless Chrome 渲染可打开，Date of issue 2026.11.20，写明 EUDR 已在欧盟层面两次推迟、市场参与者须自 2026-12-30 起履行尽职调查义务、符合条件的微型和小型企业可延至 2027-06-30；欧盟委员会 EUDR 官方页（curl 200）列明大中型经营者/贸易商 2026-12-30、微小企业 2027-06-30、新增产品 2027-12-30 起适用，七类商品为牛、可可、咖啡、油棕、橡胶、大豆、木材及其制品（完整清单见法规附件 I）。亚马逊尚未就此发布公开卖家公告；具体哪些 HS 编码/商品在范围内，本次未逐项核对附件 I。",
+    "verifiedAt": "2026-12-03",
+    "verifyNote": "今日 curl 访问德国 BLE 原文页 https://www.ble.de/SharedDocs/Meldungen/EN/2026/261120_EUDR.html 返回 403，故未再次打开正文；条目仍保留该 A 级官方来源。亚马逊英/德/法/意/西/荷/波/瑞/比/爱 10 站卖家论坛官方公告帖（News_Amazon）《Submit EUDR due diligence statements by 30 December 2026》北京时间 2026-12-01 17:07 发布，curl 列表页 __NEXT_DATA__ 可读。按亚马逊公告补充：即使符合法规中微小型企业 2027-06-30 延期，若货件由亚马逊欧盟合作报关行 Lily Maas 清关，仍须在 2026-12-30 前完成；须提交尽职调查声明编号、简化声明标识或豁免确认。Implementation Hub / 帮助页需登录，未单独打开。事实修正：补入亚马逊卖家公告及 Lily Maas 截止日期说明。",
     "title": "欧盟毁林法规（EUDR）12 月 30 日起正式执行：木头、纸、橡胶、皮革、咖啡、可可等相关商品进欧盟要做“零毁林”尽职调查并提交声明（微小企业延到 2027 年 6 月 30 日）",
     "regions": [
       "EU"
@@ -75,11 +99,11 @@
     "status": "即将生效",
     "announced": "2026-11-20",
     "effective": "2026-12-30",
-    "dateNote": "BLE（德国主管机关）2026-11-20 发布开始适用提醒；法规本身 2023-06-29 生效，经 2024 年 12 月和 2025-12-19 两次修订推迟。大中型经营者及贸易商 2026-12-30 起适用；符合条件的微型和小型企业 2027-06-30 起（已受 EU 木材法规 EUTR 约束的微小企业仍为 2026-12-30）；通过授权法案新增的产品 2027-12-30 起。",
-    "zh": "德国联邦农业与食品局（BLE）2026 年 11 月 20 日发布公告：欧盟《无毁林产品法规》（EUDR）在欧盟层面已两次推迟，市场参与者须自 2026 年 12 月 30 日起履行新的尽职调查义务；符合条件的微型或小型企业可延至 2027 年 6 月 30 日。BLE 负责在德国执行和监督。欧盟委员会官方页说明：EUDR 覆盖与毁林关联最大的七类商品——牛、可可、咖啡、油棕、橡胶、大豆、木材，以及用它们做成的部分产品（完整清单见法规附件 I）；首次把相关产品投放欧盟市场或从欧盟出口的经营者，须做尽职调查，证明产品不来自 2020 年 12 月 31 日后被毁林的土地、在原产国合法生产，并通过 EUDR 信息系统（TRACES）提交尽职调查声明或简化声明（含原料种植地块地理位置等信息）。国家按低、标准、高三档风险分级。EUDR 将逐步取代欧盟木材法规（EUTR）。",
-    "orig": "BLE, Date of issue 2026.11.20: “The start of application of the EUDR has been postponed twice at EU level. Market participants must therefore comply with the new due diligence obligations from December 30, 2026. Under certain conditions, micro- or small undertakings will have more time to comply with the new obligations from 30 June 2027.” European Commission EUDR page: “Large & medium-sized operators and traders, 30 December 2026”; “Date of application for micro & small enterprises (SMEs), 30 June 2027”; “The Regulation covers the seven commodities most associated with deforestation or forest degradation: cattle, cocoa, coffee, oil palm, rubber, soy, wood, and certain products made from these. The full product scope list is found in Annex I of the Regulation.”",
-    "plain": "这是啥：欧盟“防毁林”新规 12 月 30 日起真正开始查：用木头、纸、橡胶、皮革（牛）、咖啡、可可、大豆、棕榈油做的部分商品，第一次卖进欧盟的人要证明原料不是砍森林种出来的、来源合法，并在欧盟系统里交一份声明；小微企业可以晚到明年 6 月 30 日。\n跟你有没有关系：你主做美国站，美国站不受影响；如果你开了欧洲站、自己当进口方把木制品、纸制品、皮具、橡胶制品等卖进欧盟，就有关系（具体哪些商品要对照法规附件 I 的清单）。\n你要做的事：卖欧洲站的，先把木头/纸/皮/橡胶类商品挑出来，问工厂要原料产地（最好有种植地块位置）和合法来源证明，12 月 30 日前确认谁是“首次投放欧盟”的经营者、由谁去交声明；只做美国站的暂时不用管。",
-    "outlook": "服务对象：主要是政府和消费者（欧盟应对气候变化和保护森林），对卖家和供应链是新增的合规成本。推测：执行初期各国检查重点会落在大宗原料和进口商身上，但亚马逊欧洲站可能像 GPSR 一样，后续要求卖家在后台补交尽职调查声明编号或对部分木制品、皮具等类目做合规拦截；德国 BLE 和各国海关的抽查也会影响清关速度。库内相关：《欧盟 GPSR：责任人、标签与卖家平台提交》《欧盟 11 月 1 日起：从欧盟外自发货寄往欧盟的包裹，每件商品要报 ASIN + 型号/零件号（有条码再报条码）》《欧盟合规快速通道：产品经合作认证机构认证后，合规文件由亚马逊自动调取》。",
+    "dateNote": "BLE（德国主管机关）2026-11-20 发布开始适用提醒；法规本身 2023-06-29 生效，经 2024 年 12 月和 2025-12-19 两次修订推迟。大中型经营者及贸易商 2026-12-30 起适用；符合条件的微型和小型企业 2027-06-30 起（已受 EU 木材法规 EUTR 约束的微小企业仍为 2026-12-30）；通过授权法案新增的产品 2027-12-30 起。 亚马逊欧洲/英国卖家论坛于北京时间 2026-12-01 17:07 发布卖家提醒，并说明经 Lily Maas 清关者即使符合小微企业条件仍适用 2026-12-30 截止。",
+    "zh": "德国联邦农业与食品局（BLE）2026 年 11 月 20 日发布公告：欧盟《无毁林产品法规》（EUDR）在欧盟层面已两次推迟，市场参与者须自 2026 年 12 月 30 日起履行新的尽职调查义务；符合条件的微型或小型企业可延至 2027 年 6 月 30 日。BLE 负责在德国执行和监督。欧盟委员会官方页说明：EUDR 覆盖与毁林关联最大的七类商品——牛、可可、咖啡、油棕、橡胶、大豆、木材，以及用它们做成的部分产品（完整清单见法规附件 I）；首次把相关产品投放欧盟市场或从欧盟出口的经营者，须做尽职调查，证明产品不来自 2020 年 12 月 31 日后被毁林的土地、在原产国合法生产，并通过 EUDR 信息系统（TRACES）提交尽职调查声明或简化声明（含原料种植地块地理位置等信息）。国家按低、标准、高三档风险分级。EUDR 将逐步取代欧盟木材法规（EUTR）。 亚马逊于 2026 年 12 月 1 日在英国及欧洲各站点卖家论坛发布官方提醒：自 2026 年 12 月 30 日起，把含牛、可可、咖啡、棕榈油、橡胶、大豆、木材或其制品的商品运入欧盟的卖家，须通过欧盟信息系统提交尽职调查声明，否则海关可能拒入、延误并产生仓储费用。即使你符合法规中微小型企业可延至 2027 年 6 月 30 日的条件，只要货件由亚马逊欧盟合作报关行 Lily Maas 清关，仍须在 2026 年 12 月 30 日前完成。提交材料须包含尽职调查声明参考号、简化声明标识（低风险国家小型初级生产者），或确认符合豁免。亚马逊建议从现在开始收集产品描述与 HS 编码、生产国、种植/采收地块地理位置、数量、供应商名称与联系方式，以及产品为零毁林的证据。",
+    "orig": "BLE, Date of issue 2026.11.20: “The start of application of the EUDR has been postponed twice at EU level. Market participants must therefore comply with the new due diligence obligations from December 30, 2026. Under certain conditions, micro- or small undertakings will have more time to comply with the new obligations from 30 June 2027.” European Commission EUDR page: “Large & medium-sized operators and traders, 30 December 2026”; “Date of application for micro & small enterprises (SMEs), 30 June 2027”; “The Regulation covers the seven commodities most associated with deforestation or forest degradation: cattle, cocoa, coffee, oil palm, rubber, soy, wood, and certain products made from these. The full product scope list is found in Annex I of the Regulation.” News_Amazon (UK/EU Seller Forums, 1 December 2026): “Starting 30 December 2026, the EU Deforestation Regulation (EUDR) requires sellers who ship products containing or derived from cattle, cocoa, coffee, palm oil, rubber, soy or wood into the EU to submit a due diligence statement through the EU Information System.” “Even if you qualify as a micro or small business under the regulation's 30 June 2027 deadline, if your shipments are cleared through Lily Maas (our partner broker for the EU), you're subject to the 30 December 2026 deadline.”",
+    "plain": "这是啥：欧盟“防毁林”新规 12 月 30 日起真正开始查：用木头、纸、橡胶、皮革（牛）、咖啡、可可、大豆、棕榈油做的部分商品，第一次卖进欧盟的人要证明原料不是砍森林种出来的、来源合法，并在欧盟系统里交一份声明；一般小微企业可以晚到明年 6 月 30 日。\n跟你有没有关系：你主做美国站，美国站不受影响；如果你开了欧洲站、把木制品、纸制品、皮具、橡胶制品等卖进欧盟，就有关系。尤其注意：就算你按法规算小微企业、本来可以拖到明年 6 月，只要货是走亚马逊指定的欧盟报关行 Lily Maas 清关，也必须在今年 12 月 30 日前交齐。\n你要做的事：卖欧洲站的，先对照附件 I 把木头/纸/皮/橡胶/咖啡/可可等商品挑出来，向工厂要产地（最好有地块位置）和合法来源证明；12 月 30 日前确认谁是“首次投放欧盟”的经营者、声明编号怎么交。如果走 Lily Maas 清关，别指望用小微企业延期。只做美国站的暂时不用管。",
+    "outlook": "服务对象：主要是政府和消费者（欧盟应对气候变化和保护森林），对卖家和供应链是新增的合规成本。亚马逊已于 12 月 1 日在欧洲/英国卖家论坛发布官方提醒，并说明走合作报关行 Lily Maas 的货不适用小微企业延期。推测：后台后续可能像 GPSR 一样要求填写尽职调查声明编号，海关抽查也会影响清关速度。库内相关：《欧盟 GPSR：责任人、标签与卖家平台提交》《欧盟 11 月 1 日起：从欧盟外自发货寄往欧盟的包裹，每件商品要报 ASIN + 型号/零件号（有条码再报条码）》《欧盟合规快速通道：产品经合作认证机构认证后，合规文件由亚马逊自动调取》。",
     "sourceName": "德国联邦农业与食品局（BLE）：Deforestation-Free Products (EUDR): Start of Application - December 2026；适用日期与商品范围见欧盟委员会 EUDR 官方页",
     "sourceUrl": "https://www.ble.de/SharedDocs/Meldungen/EN/2026/261120_EUDR.html"
   },
@@ -451,8 +475,8 @@
   {
     "id": "eu-digital-fairness-act-proposal-2026-11-11",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-22",
-    "verifyNote": "200；commission.europa.eu 提案页可打开，仍为欧盟委员会 Digital Fairness Act 提案说明。本次页面正文未见“6% 全球年营业额”罚款数字及“仅剩几件”等示例（或在提案文本/新闻稿子页），未改正文。",
+    "verifiedAt": "2026-12-03",
+    "verifyNote": "200；commission.europa.eu 提案页可打开，仍为欧盟委员会 Digital Fairness Act 提案说明。本次页面正文仍未见“6% 全球年营业额”罚款数字及“仅剩几件”等示例（或在提案文本/新闻稿子页），未改正文。事实修正 0。",
     "title": "欧盟提出《数字公平法》（Digital Fairness Act）：拟禁止“仅剩几件”等虚假紧迫感和误导性定价，大案最高罚全球年营业额 6%（仅为提案，尚未通过）",
     "regions": [
       "EU"
@@ -833,8 +857,8 @@
   {
     "id": "eu-uk-fba-returnless-resolutions-2026-10-27",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-22",
-    "verifyNote": "200；Seller Central 英国论坛官方帖可打开。德/法/意/西/英可报名，按最高售价 €1.00–€75.00（英国 £1.00–£75.00）设置退款不退货，与原文一致。",
+    "verifiedAt": "2026-12-03",
+    "verifyNote": "200；Seller Central 英国论坛官方帖可打开。德/法/意/西/英可报名，按最高售价 €1.00–€75.00（英国 £1.00–£75.00）设置退款不退货，与原文一致。事实修正 0。",
     "title": "欧洲 FBA「退款不退货」开放：德法意西英五国，卖家可设 75 欧/英镑以下的商品退款后让买家留着货",
     "regions": [
       "UK",
@@ -855,8 +879,8 @@
   {
     "id": "eu-uk-avtr-anytime-2026-11-03",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-22",
-    "verifyNote": "200（初次 GET 超时后重试成功）；Seller Central 英国论坛官方帖可打开。2026-11-03 起可在月中随时下载 AVTR（可取请求日前最多三天），并新增 TRANSACTION_UPDATED_DATE、GOV_INVOICE_ID（目前仅波兰 KSeF）两列，与原文一致。",
+    "verifiedAt": "2026-12-03",
+    "verifyNote": "200；Seller Central 英国论坛官方帖可打开。2026-11-03 起可在月中随时下载 AVTR（可取请求日前最多三天），并新增 TRANSACTION_UPDATED_DATE、GOV_INVOICE_ID（目前仅波兰 KSeF）两列，与原文一致。事实修正 0。",
     "title": "欧洲 VAT 交易报告（AVTR）11 月 3 日起月中随时可下，不用再等下月 3 号，还多两列",
     "regions": [
       "UK",
@@ -1002,8 +1026,8 @@
   {
     "id": "eu-fbm-customs-identifiers-2026-11-01",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-22",
-    "verifyNote": "200；SP-API changelog 可打开。2026-11-01 起从欧盟外寄往欧盟的 B2C 包裹须报 ASIN、型号/零件号（无则条码）及标准商品标识（如有），与原文一致。",
+    "verifiedAt": "2026-12-03",
+    "verifyNote": "200；SP-API changelog 可打开。2026-11-01 起从欧盟外寄往欧盟的 B2C 包裹须报 ASIN、型号/零件号（无则条码）及标准商品标识（如有），与原文一致。事实修正 0。",
     "title": "欧盟 11 月 1 日起：从欧盟外自发货寄往欧盟的包裹，每件商品要报 ASIN + 型号/零件号（有条码再报条码）",
     "regions": [
       "EU"
@@ -1022,8 +1046,8 @@
   {
     "id": "eu-handling-fee-2026-11-01",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-22",
-    "verifyNote": "200；欧盟税务海关总司改革页可打开。2026-11-01 起征收 €2 Union handling fee（另有 €3 关税指引），与原文一致。",
+    "verifiedAt": "2026-12-03",
+    "verifyNote": "200；欧盟税务海关总司改革页可打开。2026-11-01 起征收 €2 Union handling fee（另有 €3 关税指引），与原文一致。事实修正 0。",
     "title": "欧盟 11 月 1 日起：从欧盟外直发给消费者的每件商品再加收 2 欧元海关手续费",
     "regions": [
       "EU"
@@ -1064,7 +1088,7 @@
   {
     "id": "us-nwd-brand-rep-2026-10-27",
     "sourceTier": "C",
-    "verifiedAt": "2026-11-21",
+    "verifiedAt": "2026-12-03",
     "verifyNote": "200；美国论坛帖《No Wholesale Distribution (NWD)》可打开，发帖人为普通卖家（非 News_Amazon），内容为品牌代表仍收到 NWD 下架通知的求助；今日检索仍未找到可公开打开的官方 A/B 公告帖或帮助页，保留 C 级。事实修正 0。",
     "title": "部分品牌商品 10 月 27 日起只许「品牌代表」卖：没有 Brand Representative 角色的卖家链接会被下架（NWD 通知）",
     "regions": [
@@ -1085,8 +1109,8 @@
   {
     "id": "us-restore-to-new-2026-10-21",
     "sourceTier": "C",
-    "verifiedAt": "2026-11-21",
-    "verifyNote": "200；SellersAskSellers 转贴亚马逊邮件页可打开；Restore to New / Sell as Used 更名、10 月 21 日起、翻新加工费 $1.50–$4.10 与库内一致。今日检索仍未找到可公开打开的官方 A/B 页面，保留 C 级。事实修正 0。",
+    "verifiedAt": "2026-12-03",
+    "verifyNote": "200；SellersAskSellers 转贴亚马逊 2026-09-21 邮件页可打开；Restore to New / Sell as Used 更名、2026-10-21 起、翻新加工费 $1.50–$4.10 与库内一致。今日检索仍未找到可公开打开的官方 A/B 页面，保留 C 级。事实修正 0。",
     "title": "FBA 退货翻新改名扩容：10 月 21 日起「Restore to New」翻新当新品卖，「Sell as Used」按二手卖",
     "regions": [
       "US"
@@ -1354,8 +1378,8 @@
     "sourceName": "Amazon SP-API Changelog：EU FBM Requirements",
     "sourceUrl": "https://developer-docs.amazon/sp-api/changelog/sp-api-updates-eu-fbm-requirements-product-type-definitions-api-title-structure-external-fulfillment-api-shipment-status",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-22",
-    "verifyNote": "200；SP-API changelog 可打开。德/法/意/西自 2026-07-15 起准时送达率须达 90% 或以上，否则可能下架或不能再上新自发货链接，与原文一致。"
+    "verifiedAt": "2026-12-03",
+    "verifyNote": "200；SP-API changelog 可打开。德/法/意/西自 2026-07-15 起准时送达率须达 90% 或以上，否则可能下架或不能再上新自发货链接，与原文一致。事实修正 0。"
   },
   {
     "id": "ins-2026-11-02",
@@ -1541,8 +1565,8 @@
     "sourceName": "Amazon 美国卖家论坛",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/467718ca-3e4d-42d2-b934-1e6771af99d3",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-22",
-    "verifyNote": "200；Seller Central 美国论坛官方帖可打开。主账号须在 2026-12-31 前注册方可领取 12 个月 Quick Plus（另含两名被授权用户）；Selling partner plugin 可接到 Amazon Quick 与 Anthropic Claude（均为 beta），与原文一致。",
+    "verifiedAt": "2026-12-03",
+    "verifyNote": "200；Seller Central 美国论坛官方帖可打开。主账号须在 2026-12-31 前注册方可领取 12 个月 Quick Plus（另含两名被授权用户）；Selling partner plugin 可接到 Amazon Quick 与 Anthropic Claude（均为 beta），与原文一致。事实修正 0。",
     "dateNote": "Accelerate 2026-09 宣布；美国论坛假期提醒帖约三周前（引用为当前 B 级来源）"
   },
   {
@@ -1872,8 +1896,8 @@
     "sourceName": "Amazon Selling Partners：2024 年美国推荐费与 FBA 费用",
     "sourceUrl": "https://sellingpartners.aboutamazon.com/Update%20to%20US%20referral%20and%20Fulfillment%20by%20Amazon%20fees",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-21",
-    "verifyNote": "200；sellingpartners 2023-12-05 费用信可打开；退货处理费扩到服装鞋类以外的高退货率商品（excluding apparel and shoes），与库内一致；事实修正 0。"
+    "verifiedAt": "2026-12-03",
+    "verifyNote": "200；sellingpartners 2023-12-05 费用信可打开；退货处理费扩到服装鞋类以外的高退货率商品（excluding apparel and shoes），2024-06-01 起，与库内一致。事实修正 0。"
   },
   {
     "id": "bundles-consumable-2024",

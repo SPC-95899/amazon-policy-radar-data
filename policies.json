@@ -1,5 +1,51 @@
 [
   {
+    "id": "eu-uk-fees-2027-2027-01-15",
+    "sourceTier": "A",
+    "verifiedAt": "2026-12-04",
+    "verifyNote": "200；英国站帮助页 G201411300《2027 EU selling fee changes》curl 200，headless Chrome 渲染可读，写明变更于 2027-01-15 或 2027-04-01 生效。英/德/法/意/西/荷/波/瑞/比/爱 10 站卖家论坛官方公告帖（News_Amazon）北京时间 2026-12-03 17:43 发布，英文帖与德语帖核对一致，具体数字取自论坛帖。低库存成本覆盖费（Pan-EU）新算法原文未写明具体生效日。分类目明细页《2027 EU Referral and Fulfilment by Amazon fees》未逐项核对。",
+    "title": "2027 年欧洲站费用调整：1 月 15 日起低价 FBA 扩到更多类目、家纺地毯 20 欧以下佣金 15%→8%、多件装每件少约 €0.44、英国配送费下调，但其他欧洲站（瑞典除外）低价/信封/小包配送费小涨；4 月 1 日起仓储费改按库龄一价",
+    "regions": [
+      "UK",
+      "EU"
+    ],
+    "category": "费用",
+    "status": "即将生效",
+    "announced": "2026-12-03",
+    "effective": "2027-01-15",
+    "dateNote": "官方论坛帖北京时间 2026-12-03 发布。多数变更 2027-01-15 起；统一月仓储费 2027-04-01 起；3D 打印机单独类目已于 2026-11-15 生效；Pan-EU 低库存成本覆盖费新算法原文未写具体日期（帮助页称全部变更在 1 月 15 日或 4 月 1 日生效，推测随 4 月一起）。燃油与物流附加费维持 2% 不变。",
+    "zh": "亚马逊欧洲各站卖家论坛官方公告及英国站帮助页《2027 EU selling fee changes》：2027 年欧洲站佣金与 FBA 费用调整，除另有说明外 2027年1月15日起在所有欧洲站生效。① 低价 FBA 费率扩大：此前被排除的类目——食品与美食；美妆、健康与个护；工业与科学用品；办公用品；图书；亚马逊设备配件；厨房——售价 £20/€20 及以下也可享低价 FBA 费率。② 家纺与地毯（Home Linen and Rugs）售价 £20/€20 及以下佣金从 15% 降到 8%。③ 多件订单配送费降低：通过虚拟多件装（virtual multipack）或「买 X 送 Y」下单、且比单件价格优惠 5% 及以上时，每件配送费减少约 £0.48/€0.44。④ 超大件费用简化并降低：尺寸重量组合从 5 档减为 4 档并采用固定重量区间，平均每件降 £0.16/€0.13。⑤ 英国站信封、小包裹、标准包裹配送费平均每件分别降 £0.12、£0.21、£0.22。⑥ 其他欧洲站（瑞典不变）低价 FBA、信封、小包裹配送费平均每件分别涨 €0.10、€0.11、€0.05。燃油与物流附加费维持 2% 不变。已生效：2026年11月15日起 3D 打印机单列类目，佣金为售价前 £200/€200 收 12%、超出部分收 5%。2027年4月1日起统一月仓储费：取消仓储利用率附加费，老旧库存附加费并入按库龄计价的单一月仓储费，存放不足 6 个月的快周转库存成本更低。Pan-EU 低库存成本覆盖费改为库存低于 28 天供应量才收，按评估日前后各四周的实际出货计算。可用利润分析里的 Fee Change Comparison 看板和收入计算器查看影响。",
+    "orig": "News_Amazon (UK/EU Seller Forums, 3 December 2026), “2027 Updates to European Referral and Fulfillment by Amazon Fees”: “The following changes will take effect on January 15, 2027, in all European stores unless otherwise stated” “Products priced at or below £20/€20 in all previously excluded categories will get our reduced FBA rates.” “We'll lower referral fees from 15% to 8% for items priced at or below £20/€20” [Home Linen and Rugs] “We'll reduce your fulfillment fee by about £0.48/€0.44 for each unit in a multi-unit order placed through a virtual multipack or \"Buy X, Get Y\" offer, when you give customers a discount of 5% or more over the single-unit price of the same item.” “This lowers fees by an average of £0.16/€0.13 per unit sold.” [oversize] “we'll increase fulfillment fees for low-price FBA, envelopes, and small parcels by an average of €0.10, €0.11, and €0.05 per unit, respectively in all European stores except Sweden, where they remain unchanged.” “The FBA fuel and logistics-related surcharge remain unchanged from the current 2%.” “Starting April 1, 2027, we'll simplify storage fees.” Seller Central help G201411300 (UK): “Changes will take effect on either January 15, 2027, or April 1, 2027.”",
+    "plain": "这是啥：欧洲站 2027 年改费用，多数 1 月 15 日起：售价 20 欧/20 英镑以下的食品、美妆个护、办公、厨房、图书等 7 类也能用便宜的低价 FBA 费；20 欧以下的家纺和地毯佣金从 15% 降到 8%；做多件装并打 5% 以上折，每件配送费少约 0.44 欧；超大件和英国站配送费降一点。但除瑞典外的欧洲站，低价 FBA、信封件、小包裹配送费每件平均涨 5–11 欧分。4 月 1 日起仓储费改成按库龄一个价。\n跟你有没有关系：在英国或欧盟各站用 FBA 卖货就有关系；只做美国、加拿大、墨西哥的不用管。燃油附加费还是 2%，这次不涨。\n你要做的事：1 月 15 日前打开利润分析里的 Fee Change Comparison，按 ASIN 看 2027 年费用变化；德法意西等站的低价小件重新算利润和定价；20 欧以下的家纺地毯、厨房、美妆等可以趁降费做低价款；卖得动的可以做虚拟多件装并打 5% 以上折来省配送费；4 月前清掉放了很久的老库存。",
+    "outlook": "服务对象：主要服务亚马逊（按各站成本调费、用低价 FBA 和多件装引导低价小件与多件购买），消费者间接受益（更多低价商品、多件装更便宜），卖家有降有涨。推测：欧洲多数站低价小件配送费小涨，会抵掉部分 2026 年的降费，英国站整体更划算；4 月仓储改按库龄与美国、加拿大 2027 年的做法一致。库内相关：《欧洲站 2026 年佣金与 FBA 费用下调》《欧洲和英国 FBA 燃油与物流附加费从 1.5% 涨到 2%，11 月 2 日起》《欧洲虚拟捆绑限时减免 FBA 配送费：2026 年 11 月 16 日至 2027 年 2 月 16 日，受邀品牌卖家给套装打折即可少付配送费（英/德/法/意/西/爱）》《2027 年美国 FBA 费平均每件上调约 0.19 美元；2 月起仓储并成按库龄一价、低库存费改 28 天供需》《2027 年加拿大 FBA 费平均每件上调约 0.21 加元；2 月起仓储并成按库龄一价、低库存费改 28 天供需》。",
+    "sourceName": "Amazon Seller Central 帮助（英国）：2027 EU selling fee changes；英/欧 10 站卖家论坛官方公告《2027 Updates to European Referral and Fulfillment by Amazon Fees》（2026-12-03）",
+    "sourceUrl": "https://sellercentral.amazon.co.uk/help/hub/reference/external/G201411300?locale=en-GB"
+  },
+  {
+    "id": "tic-multi-provider-quotes-2026-12-03",
+    "sourceTier": "B",
+    "verifiedAt": "2026-12-04",
+    "verifyNote": "200；美/加/英/德/法/意/西/荷/波/瑞/比/爱卖家论坛官方公告帖（News_Amazon）《Request quotes from multiple TIC providers starting December 3》curl __NEXT_DATA__ 可读，美国/加拿大帖北京时间 2026-12-03 17:31，英/欧帖 17:43，正文一致（英国帖同样写 $200）。美国帮助页 GUTZ2R2DD6P2UMVB《Direct product validation》headless Chrome 可读，已写「request quotes from one or more TIC service providers」。墨西哥站未见同名公告。",
+    "title": "受管制类目第三方检测（TIC）可同时找多家机构报价比价：12 月 3 日起在账户状况一次发请求，7 天内收报价，复核一份第三方报告最多收 200 美元（美/加/英/欧）",
+    "regions": [
+      "US",
+      "CA",
+      "UK",
+      "EU"
+    ],
+    "category": "合规与安全",
+    "status": "已生效",
+    "announced": "2026-12-03",
+    "effective": "2026-12-03",
+    "dateNote": "官方帖北京时间 2026-12-03 发布，正文写 Effective December 3, 2026。",
+    "zh": "亚马逊美国、加拿大、英国及欧洲各站卖家论坛官方公告：自 2026年12月3日起，对需要第三方检测、检验与认证（TIC）核验的类目商品，卖家可以在下检测申请单（TRF）前，同时向多家 TIC 机构请求报价并比价。以前一次只能找一家 TIC 建检测请求，很难比较成本。新的「竞标报价」（Bid and Quote）模式：可在账户状况看板向多家 TIC 机构发送单个或多个请求，7 天内收到报价，可并排比较总价、周期和打包折扣；可接受全部或部分报价下单，也可按实时价格去掉个别商品。所有报价有效期至少 30 天。TIC 机构复核自己以前出的检测报告不收费，复核一份其他机构的检测报告最多收 200 美元。资料齐全时，机构在 2 个工作日内给出分项报价；资料不全时在同一时间内要求补充；收齐全部检测报告和支持文件后 5 个工作日内完成文件核验。所有竞标请求可在 Service Hub 新增的「Bid History」标签页跟踪。",
+    "orig": "News_Amazon (US/CA/UK/EU Seller Forums, 3 December 2026): “Effective December 3, 2026, you can request quotes from multiple third-party testing, inspection, and certification (TIC) providers and compare pricing before placing Testing Request Form (TRF) orders for products.” “Previously, you could only create test requests with one TIC at a time, which made it difficult to compare costs.” “You can receive quotes within seven days, compare total prices, turnaround times, and bundle discounts side by side.” “All quotes are valid for at least 30 days. TIC providers will not charge to review their own prior test reports and can charge a maximum of $200 to validate one third-party test report.” “Document validation will be completed within five business days of receiving all necessary test reports and supporting documentation.” “You can track all bid requests in the new Bid History tab in your Service Hub.”",
+    "plain": "这是啥：要做第三方检测（TIC）的商品，现在可以在账户状况里一次向好几家亚马逊认可的检测机构要报价，比价格、时间和打包优惠再下单；以前一次只能找一家，没法比价。\n跟你有没有关系：只有收到亚马逊检测通知、属于要 TIC 核验类目的商品才有关系（比如带锂电池的电子产品），美国、加拿大、英国和欧洲站都能用；没收到通知的不用管。\n你要做的事：收到检测通知后，先同时发给几家机构询价，7 天内会有报价，报价至少 30 天有效，挑便宜又快的下单；手上已有别家检测报告的，只让机构复核，一份最多收 200 美元；进度在 Service Hub 的「Bid History」里看。注意别拖过通知里的截止日，不然链接会被下架。",
+    "outlook": "服务对象：主要服务卖家（检测费能比价、费用和时限更透明），也服务亚马逊和消费者（推动更多商品按时完成安全核验）。推测：亚马逊在扩大 TIC 核验范围，开放比价是为了减少卖家对检测费过高、周期过长的抱怨。库内相关：《锂电池智能家居和电子产品：须经亚马逊认可的第三方检测机构核验》《受管制类目检测报告须由认可实验室直接回传》《欧盟合规快速通道：产品经合作认证机构认证后，合规文件由亚马逊自动调取》。",
+    "sourceName": "Amazon Seller Forums（美/加/英/欧，官方公告）：Request quotes from multiple TIC providers starting December 3",
+    "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/2493877b-8dc0-470a-baf8-4de56f46ec96"
+  },
+  {
     "id": "manage-products-detach-ungroup-variations-2026-12-02",
     "sourceTier": "B",
     "verifiedAt": "2026-12-03",
@@ -808,8 +854,8 @@
     "sourceName": "Amazon.com 卖家论坛（News_Amazon）：Temporary peak season extensions for international FBA shipments",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/f25ba535-e06e-4fa3-8bb0-cb3a095fd696",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-22",
-    "verifyNote": "200；Seller Central 美国论坛官方帖可打开。2026-08-01 至 11-30 创建的国际计划：关联货件到仓窗口 30 天延至 45 天、自动关闭延至 90 天，符合条件的缺陷费自动豁免或退回，与原文一致。"
+    "verifiedAt": "2026-12-04",
+    "verifyNote": "2026-12-04 复查：200；论坛官方帖可打开，8/1–11/30 创建的国际货件计划、30→45 天、自动关闭 90 天、已收缺陷费退还与原文一致，未修正。"
   },
   {
     "id": "uk-bfcm-deal-deadline-2026-11-18",
@@ -1251,8 +1297,8 @@
     "sourceName": "Amazon 美国卖家论坛：Enroll in New Selection Program 2026 by March 31",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/0350c06a-2b11-4a24-b489-f608fb83fc47",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-22",
-    "verifyNote": "200（初次请求超时后重试成功）；Seller Central 美国论坛官方帖可打开。报名窗口延至 2027-03-31；首 100 件佣金封顶 10%、次 100 件 5%，以及前 200 件 120 天免仓储等优惠，与原文一致。"
+    "verifiedAt": "2026-12-04",
+    "verifyNote": "2026-12-04 复查：200；论坛官方帖可打开，报名延长至 2027-03-31、前 100/后 100 件佣金封顶 10%/5%、前 200 件 120 天免仓储退货清算、$50 优惠券与 $75 Vine 抵扣与原文一致，未修正。"
   },
   {
     "id": "business-discount-badge-2026-10-16",
@@ -1305,18 +1351,18 @@
     ],
     "category": "FBA与物流",
     "status": "已生效",
-    "announced": "2026-10-14",
-    "effective": "2026-10-14",
-    "dateNote": "2026-10-14 是亚马逊 FBA 团队通知「现在可以」设置的日子（卖家在论坛转贴原文）。通知没写单独的生效日。",
+    "announced": "2026-10-20",
+    "effective": "2026-10-20",
+    "dateNote": "官方论坛帖北京时间 2026-10-20 01:17 发布（UTC 10-19），正文写 You can now，即日起可用。此前库内 2026-10-14 来自卖家转贴的通知，官方原文未见该日期。",
     "zh": "亚马逊 FBA 团队通知：卖家现在可以告诉亚马逊怎么判定退回来的 FBA 商品能不能当全新再卖，包括封口、包装、配件、真伪和功能等标准，以及不符合时怎么处理。可以按单个 ASIN、全店或上传表格设规则。亚马逊把你的标准当参考，和默认流程一起用；没设规则的 ASIN 继续用默认判定。可配合 Grade and Resell（退货二手转卖）使用。入口在「Customized grading」设置。",
-    "orig": "Amazon FBA notice (reposted by a seller on SellersAskSellers): “You can now tell us how you want your Fulfillment by Amazon (FBA) customer returns evaluated for resale. With customized grading, you provide input on what ‘sellable as new’ means for your products and how returns that don’t meet your criteria are handled.” “ASINs that aren’t covered by a rule continue to use our default grading process.”",
+    "orig": "News_Amazon (US Seller Forums, posted 19 October 2026 UTC / 2026-10-20 Beijing): “You can now provide your own criteria for how we evaluate your Fulfillment by Amazon (FBA) customer returns for resale. With customized grading, you tell us what \"sellable as new\" means for your products, including when items can be restored to new or when to sell them as used.” “Apply rules to specific ASINs, your entire catalog, or a CSV upload” “ASINs that aren't covered by a rule continue to use our default grading process.”",
     "plain": "这是啥：买家退回 FBA 仓的货，你可以自己定什么样还算「全新能卖」，什么样不算、怎么处理。\n跟你有没有关系：美国站 FBA 卖家都能用；不设就按亚马逊原来的标准判，不会变差。\n你要做的事：退货多、容易被误判的商品（比如拆了封但没用过），去「Customized grading」设置里写清楚标准；也可以全店一套规则或上传表格。",
     "outlook": "推测服务卖家和亚马逊：少把好货判成不可售，减少卖家损失和亚马逊处理成本；也服务消费者，买到的「全新」更靠谱。亚马逊只当参考，结果不一定完全照你的标准。库内相关：《FBA 部分退款可以按退货原因来设》《高退货率商品的退货处理费扩到服装鞋类以外》。",
     "sourceName": "Seller Central 美国论坛官方公告：Customize how your FBA returns are graded for resale",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/731e6e69-5bfa-4a4f-9685-acb9da76153b",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-23",
-    "verifyNote": "headless Chrome 可打开（标题：Customize how your FBA returns are graded for resale）；自定义「sellable as new」分级表述与库内一致；轮换复查无断链，事实修正 0"
+    "verifiedAt": "2026-12-04",
+    "verifyNote": "2026-12-04 复查：200；论坛官方帖可打开；orig 原引自卖家转贴的措辞与官方帖不完全一致，已按官方帖原文改写引文（含可设定恢复为新品或按二手出售）；官方帖发布时间为北京时间 2026-10-20 01:17，原 announced/effective 2026-10-14 来自卖家转贴、官方未见，已改为 2026-10-20（id 保持不变）；其他事实与 zh/plain 一致。"
   },
   {
     "id": "us-fbm-business-hour-2026",
@@ -1505,8 +1551,8 @@
     "sourceName": "Seller Central 论坛：2026 European referral and FBA fee updates",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/b3ec0524-ae08-4f43-85fe-81988e194d7c?mons_sel_locale=en_US",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-23",
-    "verifyNote": "与 eu-fee-cut-2025 同一官方论坛帖，headless Chrome 可打开；关键费用下调表述与库内一致；轮换复查无断链，事实修正 0"
+    "verifiedAt": "2026-12-04",
+    "verifyNote": "2026-12-04 复查：200；与 eu-fee-cut-2025 同一官方论坛帖，可打开；佣金下调比例、秒杀费用上限 £200/€300/€100 与原文一致，未修正。2027 年欧洲新费用已另立条目。"
   },
   {
     "id": "mx-zero-fee",
@@ -1612,8 +1658,8 @@
     "sourceName": "Amazon 英国卖家论坛 News_Amazon：FBA Export expands to new destinations",
     "sourceUrl": "https://sellercentral.amazon.co.uk/seller-forums/discussions/t/d2908c90-b115-4777-90d7-dc6e74197566",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-23",
-    "verifyNote": "headless Chrome 可打开（标题：FBA Export expands to new destinations）；正文仍写 expanding to more than 175 new destinations；与库内一致；轮换复查无断链，事实修正 0"
+    "verifiedAt": "2026-12-04",
+    "verifyNote": "2026-12-04 复查：200；英国论坛官方帖可打开，FBA Export 新目的地表述与原文一致，未修正。"
   },
   {
     "id": "dg-questions",
@@ -1633,8 +1679,8 @@
     "sourceName": "Amazon 美国卖家论坛 News_Amazon（德国站同题公告已交叉核对）",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/ad12f62b-df95-42bf-a342-10fd3ddad196",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-23",
-    "verifyNote": "headless Chrome 可打开（标题：New compliance questions for dangerous goods listings apply October 26）；关键日期 10 月 26 日与库内一致；轮换复查无断链，事实修正 0"
+    "verifiedAt": "2026-12-04",
+    "verifyNote": "2026-12-04 复查：200；论坛官方帖可打开，危险品合规问题 10 月 26 日起适用与原文一致，未修正。"
   },
   {
     "id": "gpsr",
@@ -1795,8 +1841,8 @@
     "sourceName": "Amazon Selling Partners：2024 年美国推荐费与 FBA 费用",
     "sourceUrl": "https://sellingpartners.aboutamazon.com/Update%20to%20US%20referral%20and%20Fulfillment%20by%20Amazon%20fees",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-22",
-    "verifyNote": "200；sellingpartners.aboutamazon.com 2024 年美国费用公告页可打开。SIPP 履约费折扣 $0.04–$1.32，自 2024-02-05 起，与原文一致。"
+    "verifiedAt": "2026-12-04",
+    "verifyNote": "2026-12-04 复查：200；sellingpartners 页可打开，SIPP 等表述与原文一致，未修正。"
   },
   {
     "id": "us-inbound-placement-2024",
@@ -2108,8 +2154,8 @@
     "sourceName": "Seller Central 论坛：2026 European referral and FBA fee updates",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/b3ec0524-ae08-4f43-85fe-81988e194d7c?mons_sel_locale=en_US",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-23",
-    "verifyNote": "headless Chrome 可打开（标题：2026 updates to European referral and Fulfilment by Amazon fees）；正文仍写 2026 年平均下调约 £0.15/€0.17；与库内一致；轮换复查无断链，事实修正 0"
+    "verifiedAt": "2026-12-04",
+    "verifyNote": "2026-12-04 复查：200；论坛官方帖可打开，平均每件降 £0.15/€0.17、包裹件降 £0.26/€0.32（2025-12-15）、低价 FBA 扩到 £20/€20（2026-02-01）与原文一致，未修正。2027 年欧洲新费用已另立条目。"
   },
   {
     "id": "pan-eu-nl-2026",
@@ -2339,8 +2385,8 @@
     "sourceName": "Amazon Seller Central 论坛",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/a46c87eb-1acf-4fa7-98ef-d58666caa358",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-23",
-    "verifyNote": "headless Chrome 可打开（标题：Send meltable inventory to FBA starting August 31, 2026）；生效日 8 月 31 日与库内一致；轮换复查无断链，事实修正 0"
+    "verifiedAt": "2026-12-04",
+    "verifyNote": "2026-12-04 复查：200；论坛官方帖可打开，8/31 起送、9/14 可售；9/21 起送、10/5 可售与原文一致，未修正。"
   },
   {
     "id": "sc-provider-2026-09-01",
@@ -2383,7 +2429,7 @@
     "sourceName": "Amazon Seller Central：FBA Partial Refunds",
     "sourceUrl": "https://sellercentral.amazon.com/help/hub/reference/external/GUR3U38AMTCWFRWB?locale=en-US",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-23",
-    "verifyNote": "帮助页 headless Chrome 渲染后可打开（标题：FBA Partial Refunds）；轮换复查无断链，事实修正 0"
+    "verifiedAt": "2026-12-04",
+    "verifyNote": "2026-12-04 复查：200；帮助页 headless Chrome 渲染可读，美/英/德/法/意/西/加 7 站、按退货原因报名、危险品/卫生用品/不可退商品除外、不符合资格仍退回仓库与原文一致，未修正。"
   }
 ]

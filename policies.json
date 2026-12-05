@@ -1,5 +1,30 @@
 [
   {
+    "id": "manage-returns-seller-central-2026-12-04",
+    "sourceTier": "B",
+    "verifiedAt": "2026-12-06",
+    "verifyNote": "200；美/加/墨/英/德/法/意/西/荷/波/瑞/比/爱 13 站卖家论坛官方公告帖（News_Amazon）《Manage returns now available on Seller Central》（西/墨/荷/法等站为译文同题）curl 可打开，__NEXT_DATA__ 可读。美国帖北京时间 2026-12-04 23:47 首发，加/墨 12-05 02:18，英/欧 12-05 02:38，正文一致：新版 Seller Central 全店铺可管理自发货退货，也可切到 FBA 退货；写明 No changes have been made to the existing return process。帮助页《How to use the Manage Seller-Fulfilled Returns》未单独核对。",
+    "title": "新版 Seller Central「管理退货」已上线全店铺：可筛选、查看状态并处理自发货退货，也可切到 FBA 退货（退货规则本身没变）",
+    "regions": [
+      "US",
+      "CA",
+      "MX",
+      "UK",
+      "EU"
+    ],
+    "category": "平台工具",
+    "status": "已生效",
+    "announced": "2026-12-04",
+    "effective": "2026-12-04",
+    "dateNote": "美国论坛官方帖北京时间 2026-12-04 23:47 发布，加/墨 12-05 02:18，英/欧 12-05 02:38。正文写 You can now / all stores，按已上线处理，生效日取美国站发帖日（北京时间）。",
+    "zh": "亚马逊美、加、墨、英及欧洲各站卖家论坛 News_Amazon 官方公告：新版 Seller Central 现已在所有店铺开放「管理退货」（Manage returns），用于查看并处理买家的退货和换货请求。可按状态、时间、店铺等筛选，默认显示已注册店铺、近 30 天、全部状态，筛选条件可保存为视图；打开即可看到退货处于 Approved、Pending Approval、Pending Label、Pending Refund 或 Completed。页面展示退货申请日期、原因、处理结果、授权、退货面单类型及待办；「操作」下拉菜单会按状态给出授权退货、提供退货面单或退款等选项。可用履约方式下拉在自发货退货与 FBA 退货之间切换。点任一订单号可打开详情，查看商品与订单信息、买卖双方沟通记录、从创建到完成的退货时间线，以及退货商品和物流信息。官方写明：现有退货流程没有改动。入口：Manage returns；了解更多见帮助页 How to use the Manage Seller-Fulfilled Returns。",
+    "orig": "News_Amazon (US/CA/MX/UK/EU Seller Forums, 4–5 December 2026): “You can now manage returns for seller-fulfilled orders on the new Seller Central in all stores. View and take action on your customer return and replacement requests.” “Find returns faster: Narrow returns by status, time-period, stores, and more parameters. The default view shows your returns across registered stores, last 30 days, and all statuses.” “See return status upon initial review: Know exactly where each return stands: Approved, Pending Approval, Pending Label, Pending Refund, or Completed.” “Act on your returns: The Action column drop-down dynamically shows options based on the return status, such as authorize the return request, provide the return label, or issue a refund.” “Access FBA returns: Use the fulfillment drop-down on the Manage returns page to navigate between Seller-Fulfilled and Fulfilled by Amazon returns.” “No changes have been made to the existing return process.”",
+    "plain": "这是啥：新版卖家后台里，「管理退货」页面已经在所有店铺开放。自发货退货可以在一个地方筛选、看进度、给面单或退款，也可以切到 FBA 退货；退货规则本身没改。\n跟你有没有关系：在美、加、墨、英或欧洲站做自发货、要处理买家退货的有关系；纯 FBA 也可以从同一页进 FBA 退货，但流程没变。\n你要做的事：打开 Seller Central 的「Manage returns / 管理退货」，把常用筛选存成视图，按状态处理授权、面单和退款。规则没变，该几天内给预付面单的还是要按时给，别拖到被自动退款。",
+    "outlook": "服务对象：主要是亚马逊（把卖家迁到新版 Seller Central）和卖家（退货少切几个页面）；消费者间接受益（处理更快、状态更清楚）。推测：新页面会逐步取代经典退货页，但目前退货政策不变，接下来的硬性节点仍是各国退货规则本身。库内相关：《美国自发货：12 月 18 日起所有退货都要给预付退货标签，7 天不处理自动退款》《欧洲五国自发货 12 月 10 日起：用亚马逊预付退货标签（APRL）的退货途中丢了或被你拒收，亚马逊直接给买家退款（英/德/法/意/西）》《美国假日延长退货：11–12 月买的东西可退到 2027 年 1 月 31 日》《美国「FBA 库存」页已改名为「管理亚马逊库存」：一个页面查看全球仓、国内仓和 FBA 库存，还能改补货设置》。",
+    "sourceName": "Amazon Seller Forums（美/加/墨/英/欧，官方公告）：Manage returns now available on Seller Central",
+    "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/9cb7e65b-620b-4cde-b401-d0e7c1f4bb3a"
+  },
+  {
     "id": "eu-uk-fees-2027-2027-01-15",
     "sourceTier": "A",
     "verifiedAt": "2026-12-04",
@@ -434,8 +459,8 @@
   {
     "id": "eu-seller-prime-peak-2026-11-15",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-24",
-    "verifyNote": "curl 200，法国论坛 News_Amazon 帖可打开；8 国、2026-11-15 至 2027-01-09、德国境内 10%≤1 天 / 35%≤2 天 / 65%≤4 天、其余 7 国 25%≤2 天 / 65%≤4 天等与原文一致。事实修正 0。",
+    "verifiedAt": "2026-12-06",
+    "verifyNote": "2026-12-06 复查：200；curl 200，法国论坛官方帖可打开，标题仍为「Exigences du programme Seller Prime adaptées à la période de forte activité」。与库内主题一致。轮换复查无断链，事实修正 0。",
     "title": "欧洲 8 国旺季临时放宽 Prime 资格：11 月 15 日至 2027 年 1 月 9 日，FBA/自配送 Prime 的配送速度要求降低（德法西荷波瑞比爱）",
     "regions": [
       "EU"
@@ -455,8 +480,8 @@
   {
     "id": "ca-fba-returnless-resolutions-2026-11-06",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-24",
-    "verifyNote": "curl 200，加拿大论坛 News_Amazon 帖可打开；2026-11-06 起可报名、建议 $100 以下商品、CSV 最多 10,000 个 ASIN、设置路径与原文一致。事实修正 0。",
+    "verifiedAt": "2026-12-06",
+    "verifyNote": "2026-12-06 复查：200；curl 200，加拿大论坛官方帖可打开，标题仍为「Enrolling in Returnless Resolutions」。与库内主题一致。轮换复查无断链，事实修正 0。",
     "title": "加拿大 FBA「退款不退货」开放：11 月 6 日起 FBA 卖家可选全部或指定 ASIN，买家退款后不用寄回商品",
     "regions": [
       "CA"
@@ -669,8 +694,8 @@
   {
     "id": "ca-fees-2027",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-24",
-    "verifyNote": "headless Chrome 打开加拿大帮助页「2027 Canada Referral and Fulfilment by Amazon fees」成功；CAD 0.21、约 0.6%、2027-01-15、2 月 1 日仓储/低库存（28 天供需）、Remote +CAD 0.80、PanAmericas +CAD 0.18、Buy X Get Y CAD 2+1%（上限 CAD 300）与原文一致。事实修正 0。",
+    "verifiedAt": "2026-12-06",
+    "verifyNote": "2026-12-06 复查：200；headless Chrome 打开加拿大帮助页「2027 Canada Referral and Fulfilment by Amazon fees」成功；CAD 0.21、约 0.6%、2027-01-15、2 月 1 日仓储/低库存（28 天供需）、Remote +CAD 0.80、PanAmericas +CAD 0.18、Buy X Get Y CAD 2+1%（上限 CAD 300）、MCF 履约费平均上调 3.5% 与原文一致。事实修正 0。",
     "title": "2027 年加拿大 FBA 费平均每件上调约 0.21 加元；2 月起仓储并成按库龄一价、低库存费改 28 天供需",
     "regions": [
       "CA"
@@ -1009,8 +1034,8 @@
   {
     "id": "brand-registry-report-violation-2026-10-22",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-24",
-    "verifyNote": "curl 200，sell.amazon.co.kr 页可达，标题仍为「브랜드 레지스트리 위반 신고 도구 개편 안내」；headless Chrome 本次 SSL 握手失败，未再全文渲染。关键主题（违规举报工具改版）与标题一致，事实修正 0。",
+    "verifiedAt": "2026-12-06",
+    "verifyNote": "2026-12-06 复查：200；curl 200，sell.amazon.co.kr 页可达，标题仍为「브랜드 레지스트리 위반 신고 도구 개편 안내」；关键主题（违规举报工具改版）与标题一致，事实修正 0。",
     "title": "品牌备案「举报违规」工具改版：跟卖篡改、货不对板、虚假认证都能在一个地方举报，还加了 AI 举报助手",
     "regions": [
       "GLOBAL"
@@ -1176,8 +1201,8 @@
   {
     "id": "eu-uk-surcharge-2pct-2026-11-02",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-24",
-    "verifyNote": "本次对该帖 curl 首次超时，headless Chrome 打开英国论坛 News_Amazon 帖成功；1.5%→2%、FBA 自 2026-11-02 起适用于英/法/德/意/西/波/瑞/荷/爱/比，MCF 自 2026-11-19 起适用于英/法/德/意/西，平均约 £0.02/€0.02，与原文一致。事实修正 0。",
+    "verifiedAt": "2026-12-06",
+    "verifyNote": "2026-12-06 复查：200；curl 200，英国论坛官方帖可打开，标题仍为「Update to FBA and MCF EU fuel and logistics-related surcharge」。与库内主题一致。轮换复查无断链，事实修正 0。",
     "title": "欧洲和英国 FBA 燃油与物流附加费从 1.5% 涨到 2%，11 月 2 日起",
     "regions": [
       "EU"
@@ -1319,8 +1344,8 @@
     "sourceName": "Amazon.ca Seller Forums（News_Amazon）：Earn the new Business Discount badge to get always-on visibility",
     "sourceUrl": "https://sellercentral.amazon.ca/seller-forums/discussions/t/aaa31c50-6f04-4367-b651-c48ed512d2e6",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-24",
-    "verifyNote": "curl 200，加拿大论坛 News_Amazon 帖可打开（__NEXT_DATA__）；5% 徽章、2% 划线价、单件取消 4 星要求与原文一致。事实修正 0。"
+    "verifiedAt": "2026-12-06",
+    "verifyNote": "2026-12-06 复查：200；curl 200，加拿大论坛官方帖可打开（__NEXT_DATA__），标题仍为「Earn the new Business Discount badge to get always-on visibility」。与库内主题一致。轮换复查无断链，事实修正 0。"
   },
   {
     "id": "vmp-wave-2026-10-13",
@@ -1531,8 +1556,8 @@
     "sourceName": "Amazon.ca 卖家帮助：2026 Global Store Seller Supervised 费用",
     "sourceUrl": "https://sellercentral.amazon.ca/help/hub/reference/external/GNN4PAXSGE3K9GNV?locale=en-CA",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-23",
-    "verifyNote": "帮助页 headless Chrome 渲染后可打开（帮助 ID GNN4PAXSGE3K9GNV 仍有效）。页面标题现为「2027 Fees for Global Store Seller Supervised」，但正文仍写 As of April 17, 2026, a 3.5% fuel and logistics-related surcharge applies to fulfilment fees across FBA in the US and Canada as well as Global Store Seller Supervised offers from the US into Canada, Mexico and Brazil。3.5%/2026-04-17 事实未变，未改条目。轮换复查无断链，事实修正 0"
+    "verifiedAt": "2026-12-06",
+    "verifyNote": "2026-12-06 复查：200；帮助页 headless Chrome 渲染后可打开（帮助 ID GNN4PAXSGE3K9GNV 仍有效）。页面标题仍为「2027 Fees for Global Store Seller Supervised」，正文仍写 As of April 17, 2026, a 3.5% fuel and logistics-related surcharge applies to fulfilment fees across FBA in the US and Canada as well as Global Store Seller Supervised offers from the US into Canada, Mexico and Brazil。3.5%/2026-04-17 事实未变，未改条目。轮换复查无断链，事实修正 0。"
   },
   {
     "id": "eu-fees-2026",
@@ -1571,8 +1596,8 @@
     "sourceName": "Amazon México 官方活动条款：Programs Policy - Fee Waiver for new and reactivated sellers",
     "sourceUrl": "https://vender.amazon.com.mx/exencion-de-tarifas-nuevos-vendedores",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-23",
-    "verifyNote": "官方条款页可打开（标题：Programs Policy - Fee Waiver for new and reactivates sellers）；页内仍见 200,000 MXN 上限；与库内一致；轮换复查无断链，事实修正 0"
+    "verifiedAt": "2026-12-06",
+    "verifyNote": "2026-12-06 复查：200；官方条款页可打开（标题：Programs Policy - Fee Waiver for new and reactivates sellers）；页内仍见 200,000 MXN 上限、登记期 2026-07-15 至 2026-12-30、3 个月（90 天）免推荐费与原文一致；与库内一致。轮换复查无断链，事实修正 0。"
   },
   {
     "id": "multichannel",
@@ -1699,8 +1724,8 @@
     "sourceName": "Seller Central Help：提交 GPSR 信息",
     "sourceUrl": "https://sellercentral.amazon.com/help/hub/reference/external/GWJNNZQD3Y4U3PAK?locale=en-US",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-24",
-    "verifyNote": "headless Chrome 打开帮助页「How to submit compliance information for the GPSR」成功（200）。页内写本帮助仅适用于有资格在欧盟 Amazon Haul 上架的卖家，并列出欧盟责任人、标签联系方式及在账户状况提交信息的路径。未改正文（原条目覆盖更广的 GPSR 义务，此页是 Haul 提交路径说明）。事实修正 0。"
+    "verifiedAt": "2026-12-06",
+    "verifyNote": "2026-12-06 复查：200；headless Chrome 打开帮助页「How to submit compliance information for the GPSR」成功（200）。页内仍写本帮助仅适用于有资格在欧盟 Amazon Haul 上架的卖家，并列出欧盟责任人、标签联系方式及在账户状况提交信息的路径。未改正文（原条目覆盖更广的 GPSR 义务，此页是 Haul 提交路径说明）。事实修正 0。"
   },
   {
     "id": "ppwr",
@@ -1902,8 +1927,8 @@
     "sourceName": "Amazon Selling Partners：2024 年美国推荐费与 FBA 费用",
     "sourceUrl": "https://sellingpartners.aboutamazon.com/Update%20to%20US%20referral%20and%20Fulfillment%20by%20Amazon%20fees",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-23",
-    "verifyNote": "原文页可打开（标题：Update to US referral and Fulfillment by Amazon fees - Amazon Selling Partners）；轮换复查无断链，事实修正 0"
+    "verifiedAt": "2026-12-06",
+    "verifyNote": "2026-12-06 复查：200；原文页可打开（标题：Update to US referral and Fulfillment by Amazon fees - Amazon Selling Partners）；页内仍写标准尺寸非旺季月仓储费平均每立方英尺从 $0.87 降到 $0.78（降 $0.09），自 2024-04-01 起、适用于 1–9 月。与库内一致。轮换复查无断链，事实修正 0。"
   },
   {
     "id": "us-fulfillment-cut-2024",

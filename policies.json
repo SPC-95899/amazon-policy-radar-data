@@ -1,5 +1,28 @@
 [
   {
+    "id": "warehousing-distribution-policy-gwd-2026-12-03",
+    "sourceTier": "A",
+    "verifiedAt": "2026-12-07",
+    "verifyNote": "200；美国站官方帮助页《Changes to program policies》（QHQGBTD7XB7EECN）headless Chrome 可读，写明 Effective December 3, 2026 修订《Warehousing and Distribution Program Policy》，补跨境库存/仓储/税务默认条款，并把资格、运输、费用、退货等细则改到各服务介绍页；同页链到官方红线 PDF 与政策页 GHV89YC29VWN6SBM。政策页今日 curl/Chrome 可达，标题 Amazon Warehousing and Distribution program policy，正文已是新版（含 GWD、You remain the owner、跨境须自列为 importer/consignee）。官方红线 PDF（m.media-amazon.com，创建时间 2026-11-14 05:22 北京时间）核对一致。英/德站同期「政策变更」页亦写 12 月 3 日更新并明确纳入 GWD；加/墨/爱官方变更页未见本条。sourceUrl 用已生效的官方政策页，不用通用变更目录页。",
+    "title": "美/英/欧仓储与分拨政策 12 月 3 日起修订：把全球仓配（GWD）写入同一份政策，补上跨境库存、仓储和税务默认条款——货始终是你的，跨境须自己当进口商；资格和费用细则改到各服务介绍页",
+    "regions": [
+      "US",
+      "UK",
+      "EU"
+    ],
+    "category": "FBA与物流",
+    "status": "已生效",
+    "announced": "2026-11-14",
+    "effective": "2026-12-03",
+    "dateNote": "美国、英国、德国官方「政策变更」页均写明 Effective December 3, 2026，未写公布日。官方红线 PDF《Warehousing and Distribution program policy - Existing US - redline》文件创建时间为 2026-11-14 05:22（北京时间），announced 取该日期；生效日按官方帮助页为 2026-12-03。",
+    "zh": "亚马逊美国站官方帮助页《Changes to program policies》公告：自 2026 年 12 月 3 日起修订《仓储与分拨计划政策》（Warehousing and Distribution Program Policy），说明此次是为表述更清楚，补上跨境库存管理、仓储和税务等默认条款，并把各服务特有的资格、运输要求、费用和退货等信息改放到相应服务的介绍页。英国、德国站同期公告还写明：此次更新把全球仓配（GWD）纳入该政策；GWD 提供产地低成本仓储、库存池、经亚马逊全球物流（AGL）的跨境合并运输，以及向多个商店运营中心补货。政策页现已更新，同一份政策覆盖 AWD（亚马逊仓储与分拨）、MCD（多渠道分拨）和 GWD。正文写明：卖家始终是库存所有权人，亚马逊仅作为第三方物流服务商，不取得货权；跨境需要进口商/收货人时，卖家须将自己列为进口商/收货人并指定报关行，若进口文件上出现亚马逊，亚马逊可拒收货件并向卖家追索合理费用；因在服务设施存放、分拨或销售而产生的税款和税务登记/申报义务由卖家自行承担。亚马逊确认收货并不表示已逐件核验数量或货物完好。加拿大、墨西哥官方「政策变更」页未见本条同期更新。",
+    "orig": "Amazon Seller Central Help, Changes to program policies (US): “Effective December 3, 2026, we are revising the Warehousing and Distribution Program Policy for clarity, including by adding default terms on topics such as cross-border inventory management, storage, and taxes. We've also moved service-specific information, such as eligibility, shipping requirements, fees, and returns, into the program page for the applicable service.” UK/DE help pages add: “we are updating the Warehousing and Distribution Programme Policy to include Global Warehousing & Distribution (GWD). GWD provides low-cost storage at manufacturing origin, inventory pooling, consolidated cross-border shipping with Amazon Global Logistics (AGL) and replenishments to our fulfilment centres across multiple stores.” Updated policy page / official US redline PDF: “You remain the owner of your inventory at all times. Amazon acts solely as a third-party logistics provider and does not acquire title to, or any ownership interest in, your inventory.” “If you ship inventory cross-border such that an importer/consignee is required, you will list yourself as the importer/consignee and nominate a customs broker. If Amazon is listed on any import documentation, Amazon reserves the right to reject any Service Shipments covered by the import documents, and any reasonable costs assessed against or incurred by Amazon will, upon notice, be collected from Your Bank Account, deducted from amounts payable to you, or by other method at our election.” “You understand and acknowledge that storing units in a Service facility, or distributing and/or selling Service Shipments from a Service site, may create tax obligations (including tax registration or filing obligations) for you … and you will be solely responsible for any taxes owed, and any tax reporting obligations, as a result of such storage, distribution, or sale.”",
+    "plain": "这是啥：亚马逊把 AWD、多渠道分拨（MCD）和全球仓配（GWD）写进同一份《仓储与分拨计划政策》，12 月 3 日起生效。主要是把跨境存货、仓储和税务的默认责任写清楚，并把资格、运费、费用、退货等细则挪到各服务自己的介绍页，不是一次调价。\n跟你有没有关系：你在用美国、英国或欧洲的 AWD、MCD，或用中国产地 GWD 往这些站点补货，就有关系；不用这些仓配服务的，这次不用改日常操作。加拿大、墨西哥官方变更页没有同期这条。\n你要做的事：若走 GWD 或跨境补货，报关单上要写你自己（不要写亚马逊）为进口商/收货人，并指定报关行；关税、税款和在存货或销售地的税务登记由你负责。入仓资格、费用和退货规则去各服务介绍页核对。GWD 仓不一定支持把货退回给你。",
+    "outlook": "服务对象：主要是亚马逊（把 AWD/MCD/GWD 的责任边界写进同一份政策，避免被当成货主或进口商）以及海关/税务机关（跨境税费和进口商身份由卖家承担）。卖家得到的是规则更清楚，不是新的费用优惠。推测：官方写的是「为清晰起见」的修订，具体费率和资格仍以各服务介绍页为准；英国/德国公告把这次写成「纳入 GWD」，美国站则强调补默认条款。公开的全球开店 GWD 介绍页仍写目前补货以美国站为主，英/欧目的地是否已开通，以 Seller Central 为准。库内相关：《全球仓配扩展与一次送检试点》《有保质期的商品现在能放进中国 GWD 仓再补货到美国 FBA：入仓时剩余保质期要 ≥365 天，补货出仓时 ≥180 天》《德国站商品入 AWD 不再要求先报名泛欧 FBA：没加入 Pan-EU 也能把德国在售商品大宗存进 AWD，再自动补到 FBA》《美国外国进口商（IOR）新规落地：2027 年 1 月 5 日起须自己通过 CTPAT 认证，或指定 CTPAT 认证报关行报关》。",
+    "sourceName": "Amazon Seller Central 帮助页（美国）：Warehousing and Distribution program policy（GHV89YC29VWN6SBM）；同步见美国/英国/德国《Changes to program policies》及官方红线 PDF",
+    "sourceUrl": "https://sellercentral.amazon.com/help/hub/reference/external/GHV89YC29VWN6SBM?locale=en-US"
+  },
+  {
     "id": "manage-returns-seller-central-2026-12-04",
     "sourceTier": "B",
     "verifiedAt": "2026-12-06",
@@ -245,8 +268,8 @@
   {
     "id": "ca-dangerous-goods-fc-ykf1-2026-11-15",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-25",
-    "verifyNote": "200；Seller Central 加拿大论坛 News_Amazon 官方帖可打开（curl 获取 __NEXT_DATA__，createdAt 2026-11-24T21:02:36Z，北京时间 2026-11-25 05:02）；开仓日期 2026 年 11 月 15 日、仓库代码 YKF1、地址 3495 Steeles Ave E, Brampton, ON L6T 5W8、须先获北美危险品计划批准并另行申请危险品库容、美国已获批自动覆盖北美均与原文一致。原文未提危险品仓储费或库容具体数字，本条不写。",
+    "verifiedAt": "2026-12-07",
+    "verifyNote": "200；加拿大卖家论坛官方公告帖《New dangerous goods fulfilment centre opens in Canada》curl 可达，标题一致。本次未改事实。",
     "title": "加拿大开了 FBA 危险品专用仓 YKF1（安省布兰普顿）：11 月 15 日起启用，危险品要先获批、再单独申请库容",
     "regions": [
       "CA"
@@ -266,8 +289,8 @@
   {
     "id": "us-manage-amazon-inventory-2026-11-24",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-24",
-    "verifyNote": "200；美国论坛 News_Amazon 官方帖可打开（curl 获取 __NEXT_DATA__，createdAt 2026-11-23T20:03:50Z，北京时间 2026-11-24 04:03）。帮助页 GTMXYZN64UJL7TT6（headless Chrome）标题为「Manage Amazon inventory overview」，页内有 Total inventory、Inbound、global/domestic storage（GWD/AWD）、Restock settings 等，与公告一致。帮助页本身未写「FBA 库存页已搬迁/改名」，故来源仍用论坛公告（B 级）。",
+    "verifiedAt": "2026-12-07",
+    "verifyNote": "200；美国卖家论坛官方公告帖《Your FBA inventory page is now Manage Amazon inventory》curl 可达，标题一致。本次未改事实。",
     "title": "美国「FBA 库存」页已改名为「管理亚马逊库存」：一个页面查看全球仓、国内仓和 FBA 库存，还能改补货设置",
     "regions": [
       "US"
@@ -1077,8 +1100,8 @@
   {
     "id": "gwd-expiration-dated-2026-10-12",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-24",
-    "verifyNote": "curl 200，美国论坛 News_Amazon 帖可打开；入仓剩余保质期 ≥365 天、离开 GWD 时 ≥180 天、深圳/上海/宁波、美妆个护母婴等类目与原文一致。事实修正 0。",
+    "verifiedAt": "2026-12-07",
+    "verifyNote": "200；美国卖家论坛官方公告帖《Store expiration-dated products in Global Warehousing and Distribution》curl 可达，标题一致。本次未改事实。",
     "title": "有保质期的商品现在能放进中国 GWD 仓再补货到美国 FBA：入仓时剩余保质期要 ≥365 天，补货出仓时 ≥180 天",
     "regions": [
       "US"
@@ -1429,8 +1452,8 @@
     "sourceName": "Amazon Seller Forums（US）：New Lithium Battery Requirements (US)；加拿大版同日发布",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/483ea000-f93a-4a64-8f88-fad211b5f2e7",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-25",
-    "verifyNote": "2026-11-25 复查：200；美国论坛官方帖可打开，须经亚马逊认可 TIC 机构核验、不合规链接可能下架与原文一致，未修正。"
+    "verifiedAt": "2026-12-07",
+    "verifyNote": "200；美国卖家论坛帖仍可打开（页面标题现为讨论区显示名），链接有效。本次未改事实。"
   },
   {
     "id": "eu-fbm-delivery-2026",
@@ -1469,8 +1492,8 @@
     "sourceName": "亚马逊全球开店（韩国）官方动态：11월 2일부터 확대되는 미국 상업 책임 보험 가입 의무（2026-09-18）",
     "sourceUrl": "https://sell.amazon.co.kr/update/amazon-new-updates/us-liability-insurance-2026",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-25",
-    "verifyNote": "2026-11-25 复查：200；亚马逊全球开店韩国官方页可打开，11 月 2 日起、100 万美元保额、AIA 与原文一致；另见美国论坛官方帖 287d5c33（New Commercial Liability Insurance Requirements effective November 2, 2026）内容一致。未修正。"
+    "verifiedAt": "2026-12-07",
+    "verifyNote": "200；sell.amazon.co.kr 官方更新页《11월 2일부터 확대되는 미국 상업 책임 보험 가입 의무》curl 可达。美国站《Changes to program policies》仍写 2026-11-02 起增强安全类目取消 1 万美元月销门槛、保额 100 万美元，与库内一致。本次未改事实。"
   },
   {
     "id": "title-75",
@@ -1660,8 +1683,8 @@
     "sourceName": "About Amazon",
     "sourceUrl": "https://www.aboutamazon.com/news/innovation-at-amazon/amazon-sellers-global-expansion-tools",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-24",
-    "verifyNote": "curl 与 headless Chrome 均为 200，About Amazon 页可达，标题仍为 “Amazon launches new global selling tools for compliance, listings, and supply chain”。事实修正 0。"
+    "verifiedAt": "2026-12-07",
+    "verifyNote": "200；About Amazon 新闻页《Amazon launches new global selling tools for compliance, listings, and supply chain》curl 可达，标题与库内来源一致。本次未改事实。"
   },
   {
     "id": "fba-export",
@@ -1764,8 +1787,8 @@
     "sourceName": "Amazon 美国卖家论坛",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/95297f6b-e7f9-48be-84a9-5e540a4770bc",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-25",
-    "verifyNote": "2026-11-25 复查：200；美国论坛官方帖可打开，200 笔交易且 5,000 美元以上的高销量卖家门槛与原文一致，未修正。"
+    "verifiedAt": "2026-12-07",
+    "verifyNote": "200；美国卖家论坛帖《Understand the INFORM Act and keep your account healthy》curl 可达，标题一致。本次未改事实。"
   },
   {
     "id": "safe-t",
@@ -1826,8 +1849,8 @@
     "sourceName": "Amazon 美国卖家论坛",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/7336583f-09ac-41de-99d1-667017a88db2",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-24",
-    "verifyNote": "curl 200，美国论坛 News_Amazon 帖「Updates to Featured Offer eligibility requirements」可打开；2026 年 7 月起逐步取消 Featured Offer 卖家资格前置门槛、全球站点滚动、年底完成、选购车仍看价格/配送速度/表现，与原文一致。事实修正 0。"
+    "verifiedAt": "2026-12-07",
+    "verifyNote": "200；美国卖家论坛帖《Updates to Featured Offer eligibility requirements》curl 可达，标题与链接仍指向原政策讨论。本次未改事实。"
   },
   {
     "id": "us-apparel-ref-2024",
@@ -2242,8 +2265,8 @@
     "sourceName": "Amazon Selling Partners：Accelerate 2026 回顾",
     "sourceUrl": "https://sellingpartners.aboutamazon.com/accelerate-2026-recap",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-25",
-    "verifyNote": "2026-11-25 复查：200；Accelerate 2026 回顾页可打开，原文为“will reach all Account Health Assurance sellers in the U.S. by year-end and worldwide in 2027”。修正：zh/orig 原先引自 SellerKit，改为直接引用官方页原文；事实不变。"
+    "verifiedAt": "2026-12-07",
+    "verifyNote": "200；与 lending-2026 同源 Accelerate 2026 回顾页，curl 可达。本次未改事实。"
   },
   {
     "id": "ltl-buy-shipping-2026",
@@ -2284,8 +2307,8 @@
     "sourceName": "Amazon Selling Partners：Accelerate 2026 回顾",
     "sourceUrl": "https://sellingpartners.aboutamazon.com/accelerate-2026-recap",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-25",
-    "verifyNote": "2026-11-25 复查：200；Accelerate 2026 回顾页可打开，原文为“opening its lending program to every seller by year-end, dropping the required invitation… SBA-backed loans up to $5 million”。修正：zh/orig 原先引自 SellerKit，改为直接引用官方页原文；事实（年底前、免邀请、最高 500 万美元 SBA 贷款）不变。"
+    "verifiedAt": "2026-12-07",
+    "verifyNote": "200；sellingpartners.aboutamazon.com《At Accelerate 2026, Amazon shares new AI tools as a force multiplier for independent sellers》curl 可达，标题一致。本次未改事实。"
   },
   {
     "id": "ads-agent-2026",

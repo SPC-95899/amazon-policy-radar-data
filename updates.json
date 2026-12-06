@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-07",
+    "status": "完成",
+    "finishedAt": "2026-12-07 06:19",
+    "summary": "检索 2026-11-29–2026-12-07：Seller Central 美/加/墨/英/德/法/意/西/荷/波/瑞/比/爱公告论坛（curl 获取 __NEXT_DATA__，13 站全部取到）；自上轮（2026-12-06）以来无新官方论坛帖，最新仍为 12-04/12-05「Manage returns now available on Seller Central」（已入库）。另核官方帮助页《Changes to program policies》：美/英/德站均有 2026-12-03 起修订《Warehousing and Distribution Program Policy》一条，上轮未入库，今日补入（A 级；政策页 GHV89YC29VWN6SBM 已更新为新版，官方红线 PDF 核对一致）。加/墨/爱官方变更页未见本条。跳过：美国 12-01「Keep holiday sales strong through December」（旺季经营建议，非政策）；美国变更页「FBA 残损退货向买家收损坏费时可给卖家记一笔信用」，生效日为 2026-11-03，不在本窗口且非本轮新公告，未入库；DVA+ 于 12-06 修订帮助页、基础流程自动套用 Brand+/Performance+（广告投放工具变更，非卖家政策，未入库）；Marketplace Pulse 等 11 月中旬报道的 Haul 进入主搜索（公布日约 11-09，不在本窗口）；澳大利亚 2027 调费不在覆盖站点。SP-API changelog 最新仍为 11/18 Release；sellingpartners / About Amazon / press / advertising / sell.amazon.com announcements / Daily Heads Up（目录更新至 12-04）/ SellerMagnet 线索中，除上述仓配政策外未见尚未入库的官方新政策。状态自动更新 0 条（无到期需改「已生效」的条目）。轮换复查 10 条（verifiedAt 最旧优先：gwd-compliance、gwd-expiration-dated-2026-10-12、handling-featured-variation、us-manage-amazon-inventory-2026-11-24、ca-dangerous-goods-fc-ykf1-2026-11-15、inform、ins-2026-11-02、lending-2026、li-device-tic-2026-09-30、listing-protection-2026），链接全部 200，失效 0，事实修正 0。",
+    "addedCount": 1,
+    "items": [
+      {
+        "id": "warehousing-distribution-policy-gwd-2026-12-03",
+        "title": "美/英/欧仓储与分拨政策 12 月 3 日起修订：把全球仓配（GWD）写入同一份政策，补上跨境库存、仓储和税务默认条款——货始终是你的，跨境须自己当进口商；资格和费用细则改到各服务介绍页"
+      }
+    ]
+  },
+  {
     "date": "2026-12-06",
     "status": "完成",
     "finishedAt": "2026-12-06 06:13",

@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-08",
+    "status": "完成",
+    "finishedAt": "2026-12-08 06:15",
+    "summary": "检索 2026-11-30–2026-12-08：Seller Central 美/加/墨/英/德/法/意/西/荷/波/瑞/比/爱公告论坛（curl 获取 __NEXT_DATA__，13 站全部取到）；自上轮（2026-12-07 06:19）以来新官方帖 1 件，已入库：加拿大站 12-07 22:17（北京时间）「New RPAA Trust Account Terms now available」——2026-12-31 起适用 RPAA 信托账户条款，官方写明无需操作、付款回款不变（B 级；帖内链接的官方帮助页 G9V8SSJAJR7VDCGK 已核对条款内容）。另核官方帮助页《Changes to program policies》美/加/墨/英/德/法及 sellercentral-europe：最新仍为 12-03 仓储与分拨（GWD）修订（已入库）；英/德/法/欧洲页顶部「EPR Pay on Behalf 扩至荷兰电池、比利时包装」无日期，未入库。第三方线索：beBOLD 12-07 报道「同一 ASIN 可设多张优惠券」（引自卖家邮件，未找到可公开打开的官方公告或帮助页，且另一第三方称 11-11 起，按规则未入库）；墨西哥论坛「12 月 26 日前核对 RFC」帖为 2025-12 旧帖。SP-API changelog 最新仍为 11/18 Release；sellingpartners RSS / About Amazon / press / advertising / Marketplace Pulse / Daily Heads Up（更新至 12-07）未见其他尚未入库的官方新政策。状态自动更新 0 条。轮换复查 10 条（verifiedAt 最旧优先：mx-fbm-seller-holidays-2026-11-06, sp-api-listing-attrs-2026-11-16, us-3d-printers-referral-2026-11-05, us-fees-2027, vmp-wave-2026-10-13, eu-compliance-fast-track-2026-10-20, eu-uk-fbm-aprl-auto-refund-2026-12-10, eu-uk-unfulfillable-14day-disposal-2026-10-28, eu-uk-virtual-bundle-fee-discount-2026-11-16, lithium-air-2026），链接全部 200，失效 0，事实修正 0；其中 C 级 vmp-wave-2026-10-13 仍未找到官方 A/B 来源。",
+    "addedCount": 1,
+    "items": [
+      {
+        "id": "ca-rpaa-trust-account-terms-2026-12-31",
+        "title": "加拿大站 12 月 31 日起适用新的 RPAA 信托账户条款：亚马逊按加拿大《零售支付活动法》把应付给你、还没打款的钱放进信托账户代管——付款、回款和账户操作都不变，你不用做任何事"
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "status": "完成",
     "finishedAt": "2026-12-07 06:19",

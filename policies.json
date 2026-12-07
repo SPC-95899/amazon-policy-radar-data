@@ -1,5 +1,26 @@
 [
   {
+    "id": "ca-rpaa-trust-account-terms-2026-12-31",
+    "sourceTier": "B",
+    "verifiedAt": "2026-12-08",
+    "verifyNote": "200；加拿大站卖家论坛官方公告帖（News_Amazon）《New RPAA Trust Account Terms now available》curl 可打开，__NEXT_DATA__ 可读，发帖时间北京时间 2026-12-07 22:17；正文写明 Effective December 31, 2026 起适用 RPAA 信托账户条款，No action is required，付款、回款与账户管理不变。帖内链接的官方帮助页《Retail payment activities act terms and conditions》（G9V8SSJAJR7VDCGK，加拿大站）headless Chrome 可读：条款补充《亚马逊服务商业解决方案协议》，亚马逊须把应付卖家、尚未打款的资金以信托方式代管，可与其他卖家资金合并存于一个信托账户，可从中扣除信托账户开支及卖家欠款，信托资金产生的利息可归亚马逊；帮助页本身未写生效日，生效日取论坛公告。美/墨/英/欧公告论坛同期未见同题帖。",
+    "title": "加拿大站 12 月 31 日起适用新的 RPAA 信托账户条款：亚马逊按加拿大《零售支付活动法》把应付给你、还没打款的钱放进信托账户代管——付款、回款和账户操作都不变，你不用做任何事",
+    "regions": [
+      "CA"
+    ],
+    "category": "账户与身份",
+    "status": "即将生效",
+    "announced": "2026-12-07",
+    "effective": "2026-12-31",
+    "dateNote": "加拿大论坛官方帖北京时间 2026-12-07 22:17 发布（上一轮 12-07 06:19 之后），announced 取发帖日；正文写明 Effective December 31, 2026。",
+    "zh": "亚马逊加拿大站卖家论坛官方账号 News_Amazon 公告：自 2026 年 12 月 31 日起，适用《零售支付活动法》（Retail Payment Activities Act，RPAA）下的新信托账户条款。这些条款说明 Amazon.com.ca ULC 如何为你持有和管理加拿大站的资金。官方写明：你无需采取任何行动；你的付款、回款以及管理卖家账户的方式保持不变。条款帮助页说明：该条款是对《亚马逊服务商业解决方案协议》的补充，适用于协议下应付给你、尚未支付给你的资金（RPAA Funds）；按 RPAA 要求，亚马逊将以你为受益人，把这些资金以信托方式存放在指定信托账户中。亚马逊可以把你和其他卖家的 RPAA 资金放在同一个合并信托账户；可以从中扣除信托账户相关开支（如合理的自付费用、会计师等专业人员费用）以及你欠亚马逊的其他款项；不会允许保管信托账户的金融机构对这笔资金行使抵销；你与该金融机构没有银行业务关系；亚马逊可以把资金投资于不使资金承担风险的计息产品，所得利息或收益可归亚马逊；你同意放弃请求法院审查信托账户财务账目的权利。",
+    "orig": "News_Amazon (Canada Seller Forums, 7 December 2026): “Effective December 31, 2026, new Trust Account Terms under the Retail Payment Activities Act (RPAA) will apply. These RPAA Trust Account Terms describe how Amazon.com.ca ULC holds and manages funds for you in our Canada store.” “No action is required from you. Your payments, disbursements, and how you manage your selling account remain unchanged.” Seller Central CA help G9V8SSJAJR7VDCGK, Retail payment activities act terms and conditions: “They apply to the funds payable to you under the Agreement, until remitted to you (the \"RPAA Funds\"). As required by the Retail Payment Activities Act (the \"RPAA\"), Amazon will hold the RPAA Funds in trust for you, as beneficiary, in a designated trust account (the \"Trust Account\").” “Amazon may hold your RPAA Funds and those of other sellers in a single pooled Trust Account.” “Any interest or income earned may be paid to Amazon to an account in the name of Amazon and of which Amazon is the beneficial owner.”",
+    "plain": "这是啥：加拿大站出了一份新的「RPAA 信托账户条款」，12 月 31 日起生效。可以理解成：加拿大法律规定，亚马逊在把钱打给你之前，要像替你保管一样，把这笔钱放在专门的信托账户里（可以和别的卖家的钱放在同一个信托账户，但和亚马逊自己的钱分开）。\n跟你有没有关系：在加拿大站卖货、会收亚马逊回款的有关系，但官方写明你的付款、回款和账户管理都不变，只是钱在打给你之前的保管方式更规范。\n你要做的事：不用做任何事。想了解细节，可以打开加拿大站帮助页「Retail payment activities act terms and conditions」看一眼。",
+    "outlook": "服务对象：主要是加拿大政府和监管机构（落实《零售支付活动法》对支付服务商的资金保障要求）和卖家（应付给卖家的钱在打款前受到信托保护）；亚马逊则是履行合规义务，条款也写明信托资金的利息可归亚马逊。推测：这类条款不会改变回款周期或金额，后续其他国家若有类似支付监管，亚马逊可能发布类似的资金保管条款。库内相关：《英国站 Seller Wallet 支持英镑（GBP）：英国站回款可留在亚马逊钱包里，转英国银行免费，也能换 20 多种货币转出》《旧版结算报告 11 月 11 日起下线：XML 结算报告和旧版 Flat File 结算报告停用，统一改用 Flat File V2（所有站点）》。",
+    "sourceName": "Amazon Seller Forums（加拿大，官方公告 News_Amazon）：New RPAA Trust Account Terms now available",
+    "sourceUrl": "https://sellercentral.amazon.ca/seller-forums/discussions/t/dd0177bd-0832-47ab-938c-31ce9807303e"
+  },
+  {
     "id": "warehousing-distribution-policy-gwd-2026-12-03",
     "sourceTier": "A",
     "verifiedAt": "2026-12-07",
@@ -246,8 +267,8 @@
   {
     "id": "eu-uk-fbm-aprl-auto-refund-2026-12-10",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-26",
-    "verifyNote": "200；Seller Central 英国论坛 News_Amazon 官方帖可打开（curl 获取 __NEXT_DATA__，createdAt 2026-11-25T06:09:31Z，北京时间 2026-11-25 14:09），德/法/意/西论坛同一时间发布同题官方公告（德国帖 8f829e3d… 可打开）；2026-12-10 起、适用英德法意西自发货订单、APRL 退货运输丢失或卖家拒收即自动退款、亚马逊或代表亚马逊的承运商丢件可提 SAFE-T、其他承运商须找承运商、损坏/不符/欺诈退货 60 天内可提 SAFE-T、无需操作，均与原文一致。",
+    "verifiedAt": "2026-12-08",
+    "verifyNote": "200；Seller Central 英国论坛 News_Amazon 官方帖可打开（curl 获取 __NEXT_DATA__，createdAt 2026-11-25T06:09:31Z，北京时间 2026-11-25 14:09），德/法/意/西论坛同一时间发布同题官方公告（德国帖 8f829e3d… 可打开）；2026-12-10 起、适用英德法意西自发货订单、APRL 退货运输丢失或卖家拒收即自动退款、亚马逊或代表亚马逊的承运商丢件可提 SAFE-T、其他承运商须找承运商、损坏/不符/欺诈退货 60 天内可提 SAFE-T、无需操作，均与原文一致。 2026-12-08 复查：200；英国论坛 News_Amazon 官方帖可打开，原文引文 7/7 命中，12 月 10 日起、英德法意西等与库内一致；事实修正 0。",
     "title": "欧洲五国自发货 12 月 10 日起：用亚马逊预付退货标签（APRL）的退货途中丢了或被你拒收，亚马逊直接给买家退款（英/德/法/意/西）",
     "regions": [
       "UK",
@@ -418,8 +439,8 @@
   {
     "id": "eu-uk-virtual-bundle-fee-discount-2026-11-16",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-26",
-    "verifyNote": "200；英国帮助页经 headless Chrome 渲染可达（Virtual Bundles 履约费减免），16 November 2026 至 16 February 2027、邀约制与库内一致；官方仍未写优惠幅度；事实修正 0。",
+    "verifiedAt": "2026-12-08",
+    "verifyNote": "200；英国帮助页经 headless Chrome 渲染可达（Virtual Bundles 履约费减免），16 November 2026 至 16 February 2027、邀约制与库内一致；官方仍未写优惠幅度；事实修正 0。 2026-12-08 复查：200；英国帮助页经 headless Chrome 渲染可读，原文引文 4/4 命中；事实修正 0。",
     "title": "欧洲虚拟捆绑限时减免 FBA 配送费：2026 年 11 月 16 日至 2027 年 2 月 16 日，受邀品牌卖家给套装打折即可少付配送费（英/德/法/意/西/爱）",
     "regions": [
       "UK",
@@ -524,8 +545,8 @@
   {
     "id": "mx-fbm-seller-holidays-2026-11-06",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-25",
-    "verifyNote": "2026-11-25 复查：200；墨西哥论坛帖可打开（createdAt 2026-11-06T11:02Z），自定义休息日、不用假期模式等与原文一致，未修正。",
+    "verifiedAt": "2026-12-08",
+    "verifyNote": "2026-11-25 复查：200；墨西哥论坛帖可打开（createdAt 2026-11-06T11:02Z），自定义休息日、不用假期模式等与原文一致，未修正。 2026-12-08 复查：200；墨西哥论坛官方帖可打开，自定义休息日、不用假期模式、发货和送达日顺延等与原文一致；事实修正 0。",
     "title": "墨西哥自发货可设「卖家自定义休息日」：不用开假期模式，链接照常在售，发货和送达日自动顺延",
     "regions": [
       "MX"
@@ -545,8 +566,8 @@
   {
     "id": "sp-api-listing-attrs-2026-11-16",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-25",
-    "verifyNote": "2026-11-25 复查：200；changelog 页可打开，11 月 11 日发布、11 月 16 日生效、Listings Items API / JSON_LISTINGS_FEED 受影响与原文一致，未修正。",
+    "verifiedAt": "2026-12-08",
+    "verifyNote": "2026-11-25 复查：200；changelog 页可打开，11 月 11 日发布、11 月 16 日生效、Listings Items API / JSON_LISTINGS_FEED 受影响与原文一致，未修正。 2026-12-08 复查：200；SP-API changelog 页可打开，原文引文 3/3 命中，未修正；事实修正 0。",
     "title": "SP-API 11 月 16 日起：多站点 Listing 属性与枚举值再次更新，用 API / JSON 表格新建或修改带报价链接可能要补新必填项",
     "regions": [
       "US",
@@ -738,8 +759,8 @@
   {
     "id": "us-fees-2027",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-25",
-    "verifyNote": "2026-11-25 复查：200；sellingpartners 页可打开，FBA 平均每件 +0.19 美元、2027-01-15 生效、2027-02-01 取消仓储利用率附加费、燃油物流附加费不变与原文一致，未修正。",
+    "verifiedAt": "2026-12-08",
+    "verifyNote": "2026-11-25 复查：200；sellingpartners 页可打开，FBA 平均每件 +0.19 美元、2027-01-15 生效、2027-02-01 取消仓储利用率附加费、燃油物流附加费不变与原文一致，未修正。 2026-12-08 复查：200；sellingpartners 页可打开，FBA 平均每件 +0.19 美元、2027-01-15、2027-02-01 低库存费改 28 天供需与原文一致（库内引文中的方括号补注不影响事实）；事实修正 0。",
     "title": "2027 年美国 FBA 费平均每件上调约 0.19 美元；2 月起仓储并成按库龄一价、低库存费改 28 天供需",
     "regions": [
       "US"
@@ -759,8 +780,8 @@
   {
     "id": "us-3d-printers-referral-2026-11-05",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-25",
-    "verifyNote": "2026-11-25 复查：200；帮助页 G201411300 经 headless Chrome 渲染后可读，3D 打印机 2026-11-05 起佣金 12%（前 200 美元）/5%（超出部分）与原文一致，未修正。",
+    "verifiedAt": "2026-12-08",
+    "verifyNote": "2026-11-25 复查：200；帮助页 G201411300 经 headless Chrome 渲染后可读，3D 打印机 2026-11-05 起佣金 12%（前 200 美元）/5%（超出部分）与原文一致，未修正。 2026-12-08 复查：200；帮助页 G201411300 经 headless Chrome 渲染可读，3D 打印机佣金档与原文一致；事实修正 0。",
     "title": "美国 3D 打印机单独推荐费档：首 200 美元 12%、超出部分 5%，2026-11-05 起",
     "regions": [
       "US"
@@ -995,8 +1016,8 @@
   {
     "id": "eu-uk-unfulfillable-14day-disposal-2026-10-28",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-26",
-    "verifyNote": "200；爱尔兰帮助页经 headless Chrome 渲染可达；October 28, 2026、14 days 通知、含比利时/爱尔兰等 10 国，与库内一致；事实修正 0。",
+    "verifiedAt": "2026-12-08",
+    "verifyNote": "200；爱尔兰帮助页经 headless Chrome 渲染可达；October 28, 2026、14 days 通知、含比利时/爱尔兰等 10 国，与库内一致；事实修正 0。 2026-12-08 复查：200；爱尔兰帮助页经 headless Chrome 渲染可读，Starting on 28 October 2026、14 days' notice、10 国与库内一致（引文差异仅为日期写法与撇号）；事实修正 0。",
     "title": "欧洲 10 国 10 月 28 日起：没设置「不可售库存自动处理」的，亚马逊通知 14 天后直接销毁或捐掉（比利时、爱尔兰新加入）",
     "regions": [
       "EU",
@@ -1161,8 +1182,8 @@
   {
     "id": "eu-compliance-fast-track-2026-10-20",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-26",
-    "verifyNote": "200；英国论坛官方帖可达；Compliance Fast-Track 内容与库内一致；事实修正 0。",
+    "verifiedAt": "2026-12-08",
+    "verifyNote": "200；英国论坛官方帖可达；Compliance Fast-Track 内容与库内一致；事实修正 0。 2026-12-08 复查：200；英国论坛官方帖可打开，Compliance Fast-Track 内容与库内一致；事实修正 0。",
     "title": "欧盟合规快速通道：产品经合作认证机构认证后，合规文件由亚马逊自动调取",
     "regions": [
       "EU"
@@ -1388,8 +1409,8 @@
     "sourceName": "SellersAskSellers 论坛转贴亚马逊 FBA 通知：Review your virtual multipack listings by November 10",
     "sourceUrl": "https://sellersasksellers.com/t/review-your-virtual-multipack-listings-by-november-10/7630",
     "sourceTier": "C",
-    "verifiedAt": "2026-11-25",
-    "verifyNote": "2026-11-25 复查：200；SellersAskSellers 转贴可打开，10/28 建立、11/10 前审核、11/11 上线与原文一致。再次检索官方 A/B 原文（论坛 News_Amazon / 帮助页）未找到，官方原文未找到，保留 C。"
+    "verifiedAt": "2026-12-08",
+    "verifyNote": "2026-11-25 复查：200；SellersAskSellers 转贴可打开，10/28 建立、11/10 前审核、11/11 上线与原文一致。再次检索官方 A/B 原文（论坛 News_Amazon / 帮助页）未找到，官方原文未找到，保留 C。 2026-12-08 复查：200；SellersAskSellers 转贴可打开，内容与库内一致。今日仍未找到可公开打开的官方 A/B 原文，官方原文未找到，保留 C；事实修正 0。"
   },
   {
     "id": "fba-return-grading-2026-10-14",
@@ -2139,8 +2160,8 @@
     "sourceName": "Amazon 美国卖家论坛官方公告：New requirement for products with lithium-ion batteries shipped by air",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/2ba13eab-a0e9-43c4-b5e5-0305ae77e945",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-26",
-    "verifyNote": "200（本次 curl 直接取到美国论坛官方帖）；2026-01-01 起、超过 2.7Wh 的随附锂离子电池荷电状态须 ≤30%、无法确认则仅走陆运，与库内一致；事实修正 0。"
+    "verifiedAt": "2026-12-08",
+    "verifyNote": "200（本次 curl 直接取到美国论坛官方帖）；2026-01-01 起、超过 2.7Wh 的随附锂离子电池荷电状态须 ≤30%、无法确认则仅走陆运，与库内一致；事实修正 0。 2026-12-08 复查：200；美国论坛官方帖可打开，原文引文 3/3 命中；事实修正 0。"
   },
   {
     "id": "related-accounts-2026",

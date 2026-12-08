@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-09",
+    "status": "完成",
+    "finishedAt": "2026-12-09 06:18",
+    "summary": "检索 2026-12-01–2026-12-09：Seller Central 美/加/墨/英/德/法/意/西/荷/波/瑞/比/爱公告论坛（curl 获取 __NEXT_DATA__，13 站全部取到）；自上轮（2026-12-08 06:15）以来新官方帖 4 件，入库 3 条：①美国 12-08 21:02（北京时间）「Higher US customs fees started October 1, 2026」——美国海关 2027 财年用户费 10 月 1 日起上调，商品处理费最低 $33.58→$34.58、最高 $651.50→$670.86（B 级；帖内链接的联邦公报 2026-15530 已核对新金额与 10 月 1 日适用日）；②荷兰 12-08 18:08「Blijf voldoen aan de EU-batterijvereisten in Nederland met EPR Pay on Behalf」——荷兰站电池 EPR 自动报名亚马逊代缴，想自行合规须 12 月 31 日前提交荷兰电池 ERN（B 级；上轮因政策变更页无日期未入库，今日有带发帖日期的官方论坛帖，补入）；③英国 12-08 17:37「Customise how your FBA returns are graded for resale」——英/德/法/意/西/爱 FBA 退货自定义评级 12 月 1 日起可用（B 级；与库内美国站同功能条目站点与日期不同，另立条目）。跳过：加/墨/英/欧 12-09 03:02–03:10「Find an EU Responsible Person for GPSR compliance」——推广 Service Hub 合规服务商店里的第三方欧盟责任人/VAT/EPR 服务商，GPSR 责任人要求本身未变（库内 gpsr 已有），属服务推广非新政策。另核官方帮助页《Changes to program policies》美/加/墨/英/德/法：美国最新仍为 2027 分区的 FBA 损坏费信用与 12-03 捆绑政策；英/德/法顶部「EPR Pay on Behalf 扩至荷兰电池、比利时包装」仍无日期，其中荷兰电池已由上述论坛帖入库，比利时包装仍无带日期官方公告，未入库。sellercentral-europe 本次未渲染出正文。SP-API changelog 最新仍为 11/18 Release；sellingpartners / About Amazon / press / Marketplace Pulse / Daily Heads Up（更新至 12-08）未见其他尚未入库的官方新政策；网络检索命中的美国自发货预付退货标签 12 月 18 日为库内已有。状态自动更新 0 条。轮换复查 10 条（verifiedAt 最旧优先：ltl-buy-shipping-2026, mcf-prime-2026, sp-api-listing-attrs-2026-10-26, uk-bfcm-deal-deadline-2026-11-18, us-brand-store-peak-wording-2026-11-13, us-bundling-30day-grace-2026-11-26, us-customs-notification-act-hr4930-2026-11-10, ca-cross-border-returns-2026-11-23, eu-gpsr-account-health-bulk-upload-2026-11-17, multichannel），链接全部 200，失效 0，事实修正 0；其中 C 级 ltl-buy-shipping-2026 仍未找到官方 A/B 来源。",
+    "addedCount": 3,
+    "items": [
+      {
+        "id": "us-customs-user-fees-fy2027-2026-10-01",
+        "title": "美国海关用户费 10 月 1 日起上调：商品处理费每票最低 $33.58→$34.58、最高 $651.50→$670.86，非正式入境费也小涨——往美国进口货物的卖家留意报关费用"
+      },
+      {
+        "id": "nl-epr-batteries-pay-on-behalf-2026-12-08",
+        "title": "荷兰站电池 EPR 启用「亚马逊代缴」：在 Amazon.nl 卖电池或含电池产品、没有荷兰电池注册号的，亚马逊自动替你报名代缴并代付环保费（2027 年不收年度服务费）；想自己合规须在 12 月 31 日前提交注册号"
+      },
+      {
+        "id": "eu-uk-fba-customised-grading-2026-12-01",
+        "title": "英国和欧洲（德/法/意/西/爱）FBA 退货 12 月 1 日起可自定义「算不算全新」的评级标准：按封口包装、配件、真伪、功能等设规则，还能设二手售价比例"
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "status": "完成",
     "finishedAt": "2026-12-08 06:15",

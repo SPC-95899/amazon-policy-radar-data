@@ -1,5 +1,69 @@
 [
   {
+    "id": "us-customs-user-fees-fy2027-2026-10-01",
+    "sourceTier": "B",
+    "verifiedAt": "2026-12-09",
+    "verifyNote": "200；美国站卖家论坛官方公告帖（News_Amazon）《Higher US customs fees started October 1, 2026》curl 取 __NEXT_DATA__ 可读，发帖时间北京时间 2026-12-08 21:02；加/英/德/法/意/西/荷/波/瑞/比/爱站同日同题帖。帖内链接的美国联邦公报《Customs User Fees To Be Adjusted for Inflation in Fiscal Year 2027》（CBP，2026-07-31 发布，91 FR 48398）curl 200：写明 2027 财年调整后的海关 COBRA 用户费自 2026-10-01 起适用，表中商品处理费最低 34.58、最高 670.86 美元，非正式入境（电子/人工/海关人员准备）2.77、8.30、12.45 美元，从价费率 0.3464% 不变，与论坛帖一致；联邦公报未列调整前金额，调整前金额取论坛帖。",
+    "title": "美国海关用户费 10 月 1 日起上调：商品处理费每票最低 $33.58→$34.58、最高 $651.50→$670.86，非正式入境费也小涨——往美国进口货物的卖家留意报关费用",
+    "regions": [
+      "US"
+    ],
+    "category": "费用",
+    "status": "已生效",
+    "announced": "2026-12-08",
+    "effective": "2026-10-01",
+    "dateNote": "美国论坛官方帖北京时间 2026-12-08 21:02 发布（上一轮 12-08 06:15 之后），announced 取发帖日；正文与联邦公报均写明调整后的费用自 2026 年 10 月 1 日起适用。联邦公报本身发布于 2026-07-31。",
+    "zh": "亚马逊美国站卖家论坛官方账号 News_Amazon 公告：如果你往美国进口货物，无论是通过亚马逊全球物流（AGL）作为进口商（importer of record），还是通过其他进口商或报关行，自 2026 年 10 月 1 日起，进入美国的货物所涉及的海关费用已经上调。美国海关与边境保护局（CBP）按通胀调整了 2027 财年《综合预算协调法》（COBRA）下的部分海关用户费及费用上下限。每票上调情况：商品处理费（MPF）最低从 33.58 美元升至 34.58 美元，最高从 651.50 美元升至 670.86 美元（从价费率 0.3464% 不变）；非正式入境或放行费：由进口商或报关行电子提交、非海关人员准备的从 2.69 美元升至 2.77 美元，人工提交、非海关人员准备的从 8.06 美元升至 8.30 美元，人工提交、由海关人员准备的从 12.09 美元升至 12.45 美元。官方提醒：请确保你的自动清算所（ACH）账户里有足够资金，支付 2026 年 10 月 1 日起进入美国的货物的较高费用。",
+    "orig": "News_Amazon (US Seller Forums, 8 December 2026): “If you import goods into the US, whether through Amazon Global Logistics (AGL) as your importer of record or through any other importer of records or customs broker, your customs fees have increased for goods that enter into the US, as of October 1, 2026.” “Merchandise processing fee — Minimum: increased from $33.58 to $34.58; Maximum: increased from $651.50 to $670.86 (the ad valorem rate of 0.3464% remains the same)” “Informal entry or release fees — Submitted electronically by an importer or customs broker, not prepared by US Customs and Border Protection personnel: increased from $2.69 to $2.77; Manual and not prepared by US Customs and Border Protection personnel: increased from $8.06 to $8.30; Manual and prepared by US Customs and Border Protection personnel: increased from $12.09 to $12.45” “Make sure that you have enough funds in your Automated Clearing House to cover the higher fees for shipments entering the US as of October 1, 2026.” Federal Register 2026-15530 (CBP, 07/31/2026): “The adjusted amounts of customs COBRA user fees and their corresponding limitations set forth in this notice for Fiscal Year 2027 are required as of October 1, 2026.”",
+    "plain": "这是啥：美国海关每年按通胀调一次「海关用户费」，2027 财年的新标准从 2026 年 10 月 1 日起用。可以理解成：货进美国时海关收的「手续费」小涨了一点，比如商品处理费每票最低从 33.58 美元涨到 34.58 美元，最高从 651.50 美元涨到 670.86 美元。\n跟你有没有关系：把货进口到美国的卖家有关系（包括用亚马逊全球物流 AGL 当进口商、或自己找报关行的）。每票只多几毛到十几美元，货值大的整柜最多多约 19 美元，影响不大但会计入成本。\n你要做的事：看看你付海关费用的自动扣款（ACH）账户余额够不够；算成本时把这点上调算进去。不进口到美国的卖家不用管。",
+    "outlook": "服务对象：主要是美国政府（CBP 按法律规定每年随通胀调整海关用户费）；对卖家是小幅成本上升。推测：这类年度通胀调整幅度很小，不会改变进口决策，但叠加关税和其他进口规则后，往美国进口的综合成本仍在上升。库内相关：《美国外国进口商（IOR）新规落地：2027 年 1 月 5 日起须自己通过 CTPAT 认证，或指定 CTPAT 认证报关行报关》《美国 H.R.4930（海关通知法）11 月 23 日已签署成为法律：海关可把可疑假冒货的发货资料（含电商平台、货代提供给海关的非公开信息）分享给品牌方》。",
+    "sourceName": "Amazon Seller Forums（美国，官方公告 News_Amazon）：Higher US customs fees started October 1, 2026（帖内链接美国联邦公报 2026-15530）",
+    "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/cd43133e-9db7-41de-b9b7-26ec10ce07a8"
+  },
+  {
+    "id": "nl-epr-batteries-pay-on-behalf-2026-12-08",
+    "sourceTier": "B",
+    "verifiedAt": "2026-12-09",
+    "verifyNote": "200；荷兰站卖家论坛官方公告帖（News_Amazon）《Blijf voldoen aan de EU-batterijvereisten in Nederland met EPR Pay on Behalf》curl 取 __NEXT_DATA__ 可读，发帖时间北京时间 2026-12-08 18:08；正文写明在 Amazon.nl 销售电池或含电池产品须有荷兰电池 EPR 注册号（ERN），亚马逊自动为你报名 EPR Pay on Behalf，代缴环境贡献费后从卖家账户扣，2027 年不收年度服务费；想自行合规须在 2026-12-31 前向 Stichting OPEN 申请 ERN 并在账户状况提交，否则继续留在代缴服务。帖内链接的《EPR Pay on Behalf Service Policy for Third-Party Sellers》（G2P7Q6J8F9NT3C5T）经 headless Chrome 渲染：表 1 列 Netherlands — Batteries。英/德/法《Changes to program policies》顶部「EPR Pay on Behalf 扩至荷兰电池、比利时包装」仍无日期；比利时包装本次未见带日期的官方论坛帖，未入库。",
+    "title": "荷兰站电池 EPR 启用「亚马逊代缴」：在 Amazon.nl 卖电池或含电池产品、没有荷兰电池注册号的，亚马逊自动替你报名代缴并代付环保费（2027 年不收年度服务费）；想自己合规须在 12 月 31 日前提交注册号",
+    "regions": [
+      "EU"
+    ],
+    "category": "税务与包装",
+    "status": "已生效",
+    "announced": "2026-12-08",
+    "effective": null,
+    "dateNote": "荷兰论坛官方帖北京时间 2026-12-08 18:08 发布（上一轮 12-08 06:15 之后），announced 取发帖日；正文未写自动报名的起始日，故生效日留空；正文写明想自行合规须在 2026 年 12 月 31 日前提交荷兰电池 ERN。",
+    "zh": "亚马逊荷兰站卖家论坛官方账号 News_Amazon 公告：根据 2025 年 8 月 18 日生效的欧盟电池法规（2023/1542），在荷兰销售的电池和含电池产品适用生产者延伸责任（EPR）要求。如果你在 Amazon.nl 销售这类产品，必须持有有效的荷兰电池 EPR 注册号（ERN）。为了让你不中断销售，亚马逊会自动为你报名「EPR Pay on Behalf」（亚马逊代缴）服务：你无需操作即可继续合规，该服务会申报你在 Amazon.nl 的相关销售，并向生产者责任组织支付相应的环境贡献费，这些金额随后从你的卖家账户扣除；按第三方卖家 EPR Pay on Behalf 政策，2027 年不收年度服务费。如果你更想自己履行欧盟电池法规义务，请在 2026 年 12 月 31 日前：向荷兰电池生产者责任组织 Stichting OPEN 注册并申请 ERN；进入「账户状况」的「合规」；点击「提交合规信息」；如果你不是生产者，向供应商索取 ERN 并勾选确认你不是生产者；输入 ERN 并提交。如果 2026 年 12 月 31 日前没有提交 ERN，你将继续留在 EPR Pay on Behalf。",
+    "orig": "News_Amazon (Amazon.nl Seller Forums, 8 December 2026): “Volgens de EU-batterijverordening (2023/1542), die op 18 augustus 2025 in werking is getreden, zijn de vereisten voor uitgebreide producentenverantwoordelijkheid (EPR, Extended Producer Responsibility) van toepassing op batterijen en producten waarin batterijen zitten die in Nederland worden verkocht.” “Als je deze producten op Amazon.nl verkoopt, moet je beschikken over een geldig EPR-registratienummer (ERN) voor batterijen in Nederland.” “Om ervoor te zorgen dat je zonder onderbrekingen kunt blijven verkopen, melden we je automatisch aan voor de dienst EPR Pay on Behalf. … Deze bedragen worden vervolgens afgeschreven van je verkopersaccount, zonder de jaarlijkse servicekosten in 2027” “Als je liever zelf voldoet aan de EU-batterijverordening, volg dan uiterlijk op 31 december 2026 deze stappen: Meld je aan bij Stichting OPEN voor batterijen in Nederland en vraag je ERN aan. …” “Als je je ERN niet uiterlijk op 31 december 2026 indient … blijf je aangemeld voor EPR Pay on Behalf.”",
+    "plain": "这是啥：在荷兰站卖电池或带电池的产品，按欧盟电池法规要有荷兰的电池「生产者延伸责任」注册号。亚马逊现在会自动把没有注册号的卖家报名「亚马逊代缴」：亚马逊替你向荷兰的回收组织交环保费，再从你的卖家账户扣回来，2027 年不收这项服务的年费。\n跟你有没有关系：在荷兰站（Amazon.nl）卖电池、充电宝、带电池的电子产品或玩具等的有关系。没有注册号也能继续卖，只是环保费由亚马逊代缴后再扣你。\n你要做的事：接受亚马逊代缴就不用做任何事。想自己合规的，在 2026 年 12 月 31 日前去荷兰 Stichting OPEN 申请注册号，再到账户状况的合规页面提交。",
+    "outlook": "服务对象：主要是荷兰/欧盟监管（落实欧盟电池法规的生产者责任）和卖家（不中断销售、省去自己注册的麻烦）；亚马逊借此履行平台合规义务，帖中写明 2027 年不收年度服务费。推测：欧盟电池法规和包装法规推动平台代缴扩大，后续比利时包装等类别也可能有类似的带日期公告；环境贡献费金额帖中未写，需以代缴账单为准。库内相关：《法国、西班牙、意大利、比利时 EPR「亚马逊代缴」服务费改扣法：12 月起分批改为报名后 30 天内直接从卖家账户扣，不再预留储备金（仍是每类每年 25 欧元）》《欧盟包装与包装废弃物：生产者责任仍按成员国执行》。",
+    "sourceName": "Amazon Seller Forums（荷兰，官方公告 News_Amazon）：Blijf voldoen aan de EU-batterijvereisten in Nederland met EPR Pay on Behalf",
+    "sourceUrl": "https://sellercentral.amazon.nl/seller-forums/discussions/t/73854151-59a5-4f95-9bd6-7485d058fb50"
+  },
+  {
+    "id": "eu-uk-fba-customised-grading-2026-12-01",
+    "sourceTier": "B",
+    "verifiedAt": "2026-12-09",
+    "verifyNote": "200；英国站卖家论坛官方公告帖（News_Amazon）《Customise how your FBA returns are graded for resale》curl 取 __NEXT_DATA__ 可读，发帖时间北京时间 2026-12-08 17:37；正文写明 Effective as of 1 December 2026，可自定义 FBA 退货再售评级标准；德/法/意/西/爱站同时间同题帖，美/加/墨及荷/波/瑞/比站公告列表未见同题帖。与库内美国站条目 fba-return-grading-2026-10-14（美国论坛 2026-10-20）为同一功能在英国/欧洲的推出，因站点与生效日不同另立条目。帖内链接的帮助页 GTMNACMKQ4Y4JHXE 跳转登录页，未能公开读取。",
+    "title": "英国和欧洲（德/法/意/西/爱）FBA 退货 12 月 1 日起可自定义「算不算全新」的评级标准：按封口包装、配件、真伪、功能等设规则，还能设二手售价比例",
+    "regions": [
+      "UK",
+      "EU"
+    ],
+    "category": "FBA与物流",
+    "status": "已生效",
+    "announced": "2026-12-08",
+    "effective": "2026-12-01",
+    "dateNote": "英国论坛官方帖北京时间 2026-12-08 17:37 发布（上一轮 12-08 06:15 之后），announced 取发帖日；正文写明 Effective as of 1 December 2026。",
+    "zh": "亚马逊英国及德国、法国、意大利、西班牙、爱尔兰站卖家论坛官方账号 News_Amazon 公告：自 2026 年 12 月 1 日起，你可以提供自己的标准，让亚马逊据此评估你的 FBA 买家退货能否再售。通过自定义评级，你可以告诉亚马逊对你的产品来说什么叫「可当全新出售」，包括什么时候可以恢复为全新、什么时候按二手出售，使结果更符合你的品牌标准。你的标准可与 Grade and Resell 等项目配合，帮助你从退货库存中回收价值。你可以：按类别提交标准（封口和包装、随附配件、产品真伪标识、设备功能及其他要求）；把规则应用到特定 ASIN 或整个目录；用 CSV 文件上传规则；设置恢复为全新或按二手出售的说明，包括按成色设定二手售价百分比。亚马逊把你的标准作为参考，与标准流程一起用于规则覆盖的 ASIN 退货评级；没有规则覆盖的 ASIN 使用默认评级流程。你的标准在 24 小时内生效，适用于生效后收到的下一件退货，不适用于已在处理中的退货。入口在「Customised grading settings」。",
+    "orig": "News_Amazon (UK Seller Forums, 8 December 2026): “Effective as of 1 December 2026, you can provide your own criteria for how we evaluate your Fulfilment by Amazon (FBA) customer returns for resale.” “With customised grading, you tell us what ‘sellable as new’ means for your products, including when items can be restored to new or when to sell them as used.” “Submit criteria by category: seal and packaging, included accessories, product authenticity indicators, device capabilities and other requirements.” “Set instructions for restoring items to new or reselling them as used, including used-price percentages by condition.” “Your criteria takes effect within 24 hours and applies to the next return received after they are active, not to returns already in process.”",
+    "plain": "这是啥：买家退回英国/欧洲 FBA 仓的货，亚马逊要判断它还能不能当全新卖。现在你可以自己定这个判断标准，比如包装拆没拆、配件全不全、功能好不好，还能规定按二手卖时打几折。\n跟你有没有关系：在英国、德国、法国、意大利、西班牙、爱尔兰用 FBA 的卖家可以用，12 月 1 日起生效。不设就按亚马逊原来的标准判。美国站早就有这个功能。\n你要做的事：退货多、容易被误判的商品，去「Customised grading settings」写清楚标准（可按 ASIN、全店或上传 CSV），设置后 24 小时内生效，只影响之后收到的退货。",
+    "outlook": "服务对象：主要是卖家（减少好货被判成不可售的损失，按品牌标准处理退货）和亚马逊（提高退货再售比例）；也间接服务消费者（买到的「全新」更符合品牌标准）。推测：这是美国站 10 月推出的自定义评级扩展到英国和欧洲，后续可能覆盖更多欧洲站；亚马逊只把你的标准当参考，结果不一定完全照你的标准。库内相关：《FBA 退货可以自己定「算不算全新」的标准》《FBA 退货翻新改名扩容：10 月 21 日起「Restore to New」翻新当新品卖，「Sell as Used」按二手卖》《欧洲 10 国 10 月 28 日起：没设置「不可售库存自动处理」的，亚马逊通知 14 天后直接销毁或捐掉（比利时、爱尔兰新加入）》。",
+    "sourceName": "Amazon Seller Forums（英国，官方公告 News_Amazon）：Customise how your FBA returns are graded for resale（德/法/意/西/爱站同时间同题帖）",
+    "sourceUrl": "https://sellercentral.amazon.co.uk/seller-forums/discussions/t/f3c9e94b-69e6-43df-b719-8c7332d65047"
+  },
+  {
     "id": "ca-rpaa-trust-account-terms-2026-12-31",
     "sourceTier": "B",
     "verifiedAt": "2026-12-08",
@@ -246,8 +310,8 @@
   {
     "id": "us-bundling-30day-grace-2026-11-26",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-26",
-    "verifyNote": "200；Seller Central 美国论坛 News_Amazon 官方帖可打开（curl 获取 __NEXT_DATA__，createdAt 2026-11-25T18:32:53Z，北京时间 2026-11-26 02:32）；2027-01-11 起新捆绑规则、违规通知后 30 天宽限期扩至亚马逊检测到的所有捆绑 ASIN、宽限期内账户状况显示 Listing at risk of removal、品牌方举报时可能不适用宽限期、多件装不适用本政策、每个品牌只需一封授权信，均与原文一致。原文未给受影响链接数量，本条不写。",
+    "verifiedAt": "2026-12-09",
+    "verifyNote": "200；Seller Central 美国论坛 News_Amazon 官方帖可打开（curl 获取 __NEXT_DATA__，createdAt 2026-11-25T18:32:53Z，北京时间 2026-11-26 02:32）；2027-01-11 起新捆绑规则、违规通知后 30 天宽限期扩至亚马逊检测到的所有捆绑 ASIN、宽限期内账户状况显示 Listing at risk of removal、品牌方举报时可能不适用宽限期、多件装不适用本政策、每个品牌只需一封授权信，均与原文一致。原文未给受影响链接数量，本条不写。 2026-12-09 复查：200；美国论坛官方帖可打开，原文引文 8/8 命中；事实修正 0。",
     "title": "美国捆绑新规（2027 年 1 月 11 日起）加 30 天宽限期：收到违规通知后还有 30 天补授权信或清货，每个品牌只要一封授权信",
     "regions": [
       "US"
@@ -396,8 +460,8 @@
   {
     "id": "eu-gpsr-account-health-bulk-upload-2026-11-17",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-27",
-    "verifyNote": "200；德国公告论坛 News_Amazon 帖可打开（curl 获取 __NEXT_DATA__，createdAt 2026-11-17T13:43:54Z）；GPSR 批量上传、预填模板（Vorlage）、保持原模板格式与表头等要点仍在，与原文一致；事实修正 0。对应帮助页未单独核对。",
+    "verifiedAt": "2026-12-09",
+    "verifyNote": "200；德国公告论坛 News_Amazon 帖可打开（curl 获取 __NEXT_DATA__，createdAt 2026-11-17T13:43:54Z）；GPSR 批量上传、预填模板（Vorlage）、保持原模板格式与表头等要点仍在，与原文一致；事实修正 0。对应帮助页未单独核对。 2026-12-09 复查：200；德国论坛 News_Amazon 帖可打开，GPSR 批量上传、预填模板等要点与库内一致；事实修正 0。",
     "title": "欧洲账户状况看板新增 GPSR 批量上传：一次可补多个 SKU 的制造商、责任人和安全信息（按站点分别提交）",
     "regions": [
       "EU"
@@ -461,8 +525,8 @@
   {
     "id": "us-brand-store-peak-wording-2026-11-13",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-26",
-    "verifyNote": "200；advertising.amazon.com 官方 BFCM 指南页 curl 可打开，核对：促销信息只能配合 Featured Deals 组件、活动开始前不超过 7 天上线、结束后 24 小时内下线或更新、至少 4 个 ASIN、至少提前 48 小时提交，与库内一致；该页无更新日期，2026-11-13 仍据 PPC Land 对 Amazon Ads 支持页的报道，未能独立核实；事实修正 0。",
+    "verifiedAt": "2026-12-09",
+    "verifyNote": "200；advertising.amazon.com 官方 BFCM 指南页 curl 可打开，核对：促销信息只能配合 Featured Deals 组件、活动开始前不超过 7 天上线、结束后 24 小时内下线或更新、至少 4 个 ASIN、至少提前 48 小时提交，与库内一致；该页无更新日期，2026-11-13 仍据 PPC Land 对 Amazon Ads 支持页的报道，未能独立核实；事实修正 0。 2026-12-09 复查：200；Amazon Ads 官方指南可打开，原文引文 3/3 命中；事实修正 0。",
     "title": "品牌旗舰店（Brand Store）大促期新规矩：店里不能写 Prime Day、Save 50% 这类词，促销只能走 Featured Deals 组件，黑五版要提前 48 小时提交",
     "regions": [
       "US"
@@ -482,8 +546,8 @@
   {
     "id": "us-customs-notification-act-hr4930-2026-11-10",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-26",
-    "verifyNote": "govinfo.gov 官方法案文本（H.R.4930 enrolled）curl 200，条文已核对；白宫官网声明《Congressional Bills H.R. 1550, H.R. 4930, and H.R. 8552 Signed into Law》（curl 200）写明总统于 2026-11-23（周一）签署 H.R.4930；congress.gov 公法列表（经搜索结果读到，本机 curl 403）显示为 Public Law No. 119-148，日期 11/23/2026。法案文本未另设生效日。修正：标题、status、effective、zh、plain 由“待总统签署”改为“已签署成为法律”。",
+    "verifiedAt": "2026-12-09",
+    "verifyNote": "govinfo.gov 官方法案文本（H.R.4930 enrolled）curl 200，条文已核对；白宫官网声明《Congressional Bills H.R. 1550, H.R. 4930, and H.R. 8552 Signed into Law》（curl 200）写明总统于 2026-11-23（周一）签署 H.R.4930；congress.gov 公法列表（经搜索结果读到，本机 curl 403）显示为 Public Law No. 119-148，日期 11/23/2026。法案文本未另设生效日。修正：标题、status、effective、zh、plain 由“待总统签署”改为“已签署成为法律”。 2026-12-09 复查：200；govinfo 法案文本可打开，原文引文命中；事实修正 0。",
     "title": "美国 H.R.4930（海关通知法）11 月 23 日已签署成为法律：海关可把可疑假冒货的发货资料（含电商平台、货代提供给海关的非公开信息）分享给品牌方",
     "regions": [
       "US"
@@ -695,8 +759,8 @@
   {
     "id": "ca-cross-border-returns-2026-11-23",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-27",
-    "verifyNote": "200；加拿大论坛 News_Amazon 帖可打开（curl 获取 __NEXT_DATA__，createdAt 2026-11-06）；November 23, 2026、CAD 25 自动退款不退货、CAD 25 以上建议 48 小时内给预付退货标签等要点与原文一致；事实修正 0。",
+    "verifiedAt": "2026-12-09",
+    "verifyNote": "200；加拿大论坛 News_Amazon 帖可打开（curl 获取 __NEXT_DATA__，createdAt 2026-11-06）；November 23, 2026、CAD 25 自动退款不退货、CAD 25 以上建议 48 小时内给预付退货标签等要点与原文一致；事实修正 0。 2026-12-09 复查：200；加拿大论坛官方帖可打开，原文引文命中；事实修正 0。",
     "title": "加拿大 11 月 23 日起：从加拿大境外发货、没设加拿大退货地址的，CAD 25 以下退货直接退款不退货；同日可设自动“退款不退货”规则",
     "regions": [
       "CA"
@@ -929,8 +993,8 @@
   {
     "id": "uk-bfcm-deal-deadline-2026-11-18",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-26",
-    "verifyNote": "200（本次 curl 直接取到英国论坛官方帖）；Lightning Deals / Best Deals 黑五网一提报 18 November 截止等与库内一致；事实修正 0。",
+    "verifiedAt": "2026-12-09",
+    "verifyNote": "200（本次 curl 直接取到英国论坛官方帖）；Lightning Deals / Best Deals 黑五网一提报 18 November 截止等与库内一致；事实修正 0。 2026-12-09 复查：200；英国论坛官方帖可打开，Lightning Deals / Best Deals 黑五网一提报 18 November 截止与库内一致；事实修正 0。",
     "title": "英国/欧洲黑五周促销提报截止 11 月 18 日：Lightning 与 Best Deals，还可报企业购专属 Deal",
     "regions": [
       "UK",
@@ -951,8 +1015,8 @@
   {
     "id": "sp-api-listing-attrs-2026-10-26",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-26",
-    "verifyNote": "200；SP-API changelog 官方页仍可打开、该公告仍在列（最新公告为 2026-11-18 Release），内容未见变动；事实修正 0。",
+    "verifiedAt": "2026-12-09",
+    "verifyNote": "200；SP-API changelog 官方页仍可打开、该公告仍在列（最新公告为 2026-11-18 Release），内容未见变动；事实修正 0。 2026-12-09 复查：200；SP-API changelog 官方页可打开，Effective October 26,2026、属性用法与枚举值更新与库内一致（差异仅为空格）；事实修正 0。",
     "title": "SP-API 10 月 26 日起：多站点 Listing 属性用法与枚举值更新，新建/改带报价的链接可能要填新必填项",
     "regions": [
       "GLOBAL"
@@ -1660,8 +1724,8 @@
     "sourceName": "About Amazon",
     "sourceUrl": "https://www.aboutamazon.com/news/small-business/amazon-seller-central-multichannel-selling-tools",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-27",
-    "verifyNote": "200；aboutamazon 多渠道工具页可打开；eBay/Shopify/TikTok/Walmart、no additional cost、coming months 分批推出等表述仍在；事实修正 0。"
+    "verifiedAt": "2026-12-09",
+    "verifyNote": "200；aboutamazon 多渠道工具页可打开；eBay/Shopify/TikTok/Walmart、no additional cost、coming months 分批推出等表述仍在；事实修正 0。 2026-12-09 复查：200；About Amazon 官方新闻可打开，原文引文命中；事实修正 0。"
   },
   {
     "id": "claude-plugin",
@@ -2307,8 +2371,8 @@
     "sourceName": "The Conveyor",
     "sourceUrl": "https://www.theconveyor.co/p/amazon-ltl-labels-bulky-sellers",
     "sourceTier": "C",
-    "verifiedAt": "2026-11-26",
-    "verifyNote": "curl 200；仍为 C 级（第三方媒体 The Conveyor，引亚马逊供应链服务副总裁 Accelerate 2026 发言；Supply Chain Dive 同期报道一致）。本次再搜官方原文（sell.amazon.com / Seller Central 公告 / aboutamazon）仍未找到，官方原文未找到，保留 C；事实修正 0。"
+    "verifiedAt": "2026-12-09",
+    "verifyNote": "curl 200；仍为 C 级（第三方媒体 The Conveyor，引亚马逊供应链服务副总裁 Accelerate 2026 发言；Supply Chain Dive 同期报道一致）。本次再搜官方原文（sell.amazon.com / Seller Central 公告 / aboutamazon）仍未找到，官方原文未找到，保留 C；事实修正 0。 2026-12-09 复查：200；The Conveyor 第三方文章可打开，10 月起 Buy Shipping 可购 LTL 面单、协议价、延误保护、2027 年初区域配送定价与库内一致；仍为 C 级，未再找到官方 A/B 原文；事实修正 0。"
   },
   {
     "id": "lending-2026",
@@ -2391,8 +2455,8 @@
     "sourceName": "About Amazon 新闻稿：MCF Prime delivery 与 MCF Preferred Pricing",
     "sourceUrl": "https://press.aboutamazon.com/2026/9/merchants-can-now-add-fast-free-prime-delivery-to-their-websites-and-save-up-to-25-on-fulfillment-fees-with-amazon-supply-chain-services",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-26",
-    "verifyNote": "200；press.aboutamazon.com 官方新闻稿（2026-09-24）逐条核对：MCF 商户可在自有网站免费加 Prime 标和配送、MCF Preferred Pricing 首 6 个月节省 15–25% 履约费（折扣+FBA 积分组合）均与原文一致；修正：zh/orig 原引自 SellerKit，改为直接引用官方新闻稿原文（事实不变）。"
+    "verifiedAt": "2026-12-09",
+    "verifyNote": "200；press.aboutamazon.com 官方新闻稿（2026-09-24）逐条核对：MCF 商户可在自有网站免费加 Prime 标和配送、MCF Preferred Pricing 首 6 个月节省 15–25% 履约费（折扣+FBA 积分组合）均与原文一致；修正：zh/orig 原引自 SellerKit，改为直接引用官方新闻稿原文（事实不变）。 2026-12-09 复查：200；press.aboutamazon.com 官方新闻稿可打开，原文引文 2/2 命中；事实修正 0。"
   },
   {
     "id": "multichannel-tools-2026",

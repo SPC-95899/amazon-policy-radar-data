@@ -1,5 +1,79 @@
 [
   {
+    "id": "seller-central-coupon-builder-2026-12-10",
+    "sourceTier": "B",
+    "verifiedAt": "2026-12-10",
+    "verifyNote": "200；美/加/墨/英/德/法/意/西/荷/波/瑞/比/爱 13 站卖家论坛官方公告帖（News_Amazon）《Create coupons faster this holiday season》（英国/爱尔兰题为 Create vouchers faster…，其余站为当地语言同题）curl 可打开，__NEXT_DATA__ 可读。美国帖北京时间 2026-12-10 05:02 发布，英/欧约 05:09–05:10。正文为新版 Seller Central 优惠券创建器改版：草稿自动保存、步骤进度、提交前汇总、复制旧券、一次设置多店铺。帖内 Create Coupon 链接 curl 200。",
+    "title": "新版 Seller Central 优惠券创建改版：草稿自动保存、提交前可总览、能复制旧券，一次设置还能同步到多个店铺——旺季做优惠券更快",
+    "regions": [
+      "US",
+      "CA",
+      "MX",
+      "UK",
+      "EU"
+    ],
+    "category": "平台工具",
+    "status": "已生效",
+    "announced": "2026-12-10",
+    "effective": "2026-12-10",
+    "dateNote": "美国论坛官方帖北京时间 2026-12-10 05:02 发布（上一轮 2026-12-09 06:18 之后），英/欧约 05:09–05:10。正文用现在时介绍已改版的创建器，按已上线处理，生效日取发帖日（北京时间）。",
+    "zh": "亚马逊美、加、墨、英及欧洲各站卖家论坛官方账号 News_Amazon 公告：新版 Seller Central 里的优惠券创建器重新设计，会保存进度，提交前可以检查全部设置，让旺季创建优惠券更快。变化包括：草稿自动保存，中途被打断或关掉浏览器也不会丢，操作卡片（Action Card）还会提醒你有没做完的优惠券草稿；步骤进度条显示做到哪一步、还剩什么；提交前有汇总页，列出完整优惠券设置和促销里的每一件商品，方便上线前发现错误；可以复制以前的优惠券，不用每次从头建；如果你在多个店铺销售，设置一次即可应用到其他店铺。入口：新版 Seller Central 的 Create Coupon。",
+    "orig": "News_Amazon (US Seller Forums, 10 December 2026): “A redesigned coupon builder in the new Seller Central saves your progress, lets you review everything before you submit, and makes setup faster during the holiday season.” “Continue your saved drafts. Your draft saves automatically, so you won't lose your work if you're interrupted or close your browser. An Action Card also reminds you about unfinished coupon drafts, so you can finish them before the holidays.” “Review before you submit. A summary screen shows your full coupon setup, including every product in the promotion, so you can catch mistakes before your coupon goes live.” “Clone previous coupons. Start from a past coupon instead of building a new one each time.” “Set up once for multiple stores. If you sell in more than one store, you can set up your coupon once and apply it to the other stores where you sell.”",
+    "plain": "这是啥：新版卖家后台的「创建优惠券」流程改版了。像填表时自动存草稿：做到一半关掉也不丢，提交前能看一张总表，还能复制以前做过的优惠券，一次设置可以同步到你的多个店铺。\n跟你有没有关系：在美、加、墨、英或欧洲站、用新版 Seller Central 做优惠券的卖家有关系，旺季想多做几张券的更明显。优惠券的费用和规则本身没说变。\n你要做的事：下次做优惠券走新版「Create Coupon」，看看有没有没做完的草稿；多店铺的可以一次设好再同步。不用改价格或费用设置。",
+    "outlook": "服务对象：主要是亚马逊（把卖家迁到新版 Seller Central，并推动旺季促销）和卖家（少丢草稿、少重复设置）。推测：这是操作体验优化，不是优惠券收费或资格政策变化；旺季前后类似的后台工具改版还会继续。库内相关：《美国优惠券可变费用单券上限 2000 美元》《新版 Seller Central「管理退货」已上线全店铺：可筛选、查看状态并处理自发货退货，也可切到 FBA 退货（退货规则本身没变）》。",
+    "sourceName": "Amazon Seller Forums（美/加/墨/英/欧，官方公告 News_Amazon）：Create coupons faster this holiday season",
+    "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/a1f350c8-902c-4a95-aa33-aa03f8cbf1c9"
+  },
+  {
+    "id": "listing-edit-shoppable-video-2026-12-10",
+    "sourceTier": "B",
+    "verifiedAt": "2026-12-10",
+    "verifyNote": "200；美/加/墨/英/德/法/意/西/荷/波/瑞/比/爱 13 站卖家论坛官方公告帖（News_Amazon）《Add videos while you edit your listings》curl 可打开，__NEXT_DATA__ 可读。美国帖北京时间 2026-12-10 00:32 发布，英/欧 00:40。正文：编辑商品时可直接上传可购物视频，审核最多 7 个工作日，通过后通常 3 天内出现在商品详情页。帖内 Shoppable video guide 帮助页需登录，未单独核对；帖末有脚注“Amazon internal historical data, US, January through June 2026”，正文未给出对应数字。",
+    "title": "编辑商品时可以直接上传可购物视频：不用再切到单独工具，视频会出现在商品图片旁边；审核最多 7 个工作日，通过后通常 3 天内上线",
+    "regions": [
+      "US",
+      "CA",
+      "MX",
+      "UK",
+      "EU"
+    ],
+    "category": "Listing与目录",
+    "status": "已生效",
+    "announced": "2026-12-10",
+    "effective": "2026-12-10",
+    "dateNote": "美国论坛官方帖北京时间 2026-12-10 00:32 发布（上一轮 2026-12-09 06:18 之后），英/欧 00:40。正文写 You can now，按已上线处理，生效日取美国站发帖日（北京时间）。",
+    "zh": "亚马逊美、加、墨、英及欧洲各站卖家论坛官方账号 News_Amazon 公告：现在可以在编辑商品链接时直接上传可购物视频（shoppable videos），不用再切换到单独的工具。视频会出现在商品图片旁边，也就是买家做购买决定的位置。开始方法：进入「管理商品」（Manage Products），编辑要加视频的链接。仍可用「上传和管理视频」工具管理视频库、查看视频数据。亚马逊会审核视频，最长可能需要 7 个工作日；审核通过后，视频通常会在 3 天内出现在商品详情页。视频要求和分步说明见 Shoppable video guide。",
+    "orig": "News_Amazon (US Seller Forums, 10 December 2026): “You can now upload shoppable videos while you edit a listing, without switching to a separate tool. The videos appear next to your product images, right where customers make buying decisions.” “To get started, go to Manage Products and edit the listing you want to add a video to.” “You can still use the Upload and manage videos tool to manage your video library and view video metrics.” “We'll review your video, which can take up to seven business days. Once approved, videos typically appear on your product detail page within three days.”",
+    "plain": "这是啥：以前给商品加视频要去另一个视频工具，现在编辑商品链接时就能直接上传「可购物视频」。视频会排在商品图片旁边，买家看图的地方就能看到。\n跟你有没有关系：想用视频介绍商品、在美加墨英或欧洲站卖货的有关系。不加视频的链接不受影响，也没有说必须加。\n你要做的事：想加视频的，到「管理商品」打开要编辑的链接上传。留出审核时间：最多 7 个工作日，通过后通常 3 天内出现在详情页。视频库和数据仍在原来的「上传和管理视频」里看。",
+    "outlook": "服务对象：主要是卖家（上传路径更短）和消费者（在图片旁看到视频，更容易决定买不买）；亚马逊也受益于详情页内容更丰富。推测：视频入口并进编辑页后，有视频的链接会变多，但审核仍要时间，旺季赶节点的要提前传。库内相关：《写实 AI 生成人物的图片和视频必须打 IPTC 标记》《美加墨欧「管理商品」现可拆开或取消变体族：单个子体可分离成独立链接并保留销量和评论；取消整个族会永久删除父 SKU》。",
+    "sourceName": "Amazon Seller Forums（美/加/墨/英/欧，官方公告 News_Amazon）：Add videos while you edit your listings",
+    "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/d34c63ed-a9ec-4f2c-8c2a-824a3ea51628"
+  },
+  {
+    "id": "sp-api-listing-attrs-2026-12-14",
+    "sourceTier": "A",
+    "verifiedAt": "2026-12-10",
+    "verifyNote": "200；SP-API 官方 changelog《December Updates to Listing Attribute Usage and Enumeration Values》curl 可打开，页面标注 December 9th, 2026 by AntonioM_Amazon，写明 Effective December 14, 2026。受影响对象为 Listings Items API v2021-08-01 与 JSON_LISTINGS_FEED。官方元数据变更清单页（updatedAt 2026-11-12）表格最新一行仍是 November 16, 2026，尚未列出 12 月 14 日这一行，故未写具体站点清单。",
+    "title": "SP-API 12 月 14 日起：多站点 Listing 属性与枚举值再次更新，用 API / JSON 表格新建或修改带报价链接可能要补新必填项",
+    "regions": [
+      "US",
+      "CA",
+      "MX",
+      "EU"
+    ],
+    "category": "Listing与目录",
+    "status": "即将生效",
+    "announced": "2026-12-09",
+    "effective": "2026-12-14",
+    "dateNote": "官方 changelog 标注 2026-12-09 发布，2026-12-14 生效。原文写 across Amazon stores；官方元数据变更清单尚未补上 12 月这一行，具体站点未在该清单核实。",
+    "zh": "SP-API 官方更新（2026-12-09）：自 2026-12-14 起，亚马逊将更新多个站点大量商品类型（product type）的属性用法与枚举值，完整清单见“SP-API product metadata changes”。受影响的是用 Listings Items API v2021-08-01 和 JSON_LISTINGS_FEED 新建或编辑带报价商品的开发者（含使用第三方铺货/ERP 工具的卖家）；仅商品信息（无报价）的上传、XSD 与 XML 上传不受影响。新建或编辑时须为新增的必填属性填值；可选属性可自愿填写；若新枚举值更贴切可改用新的下拉值。",
+    "orig": "SP-API changelog, December 9th, 2026: “Effective December 14, 2026, Amazon will update the attribute usage and enumeration values of numerous product types across Amazon stores.” “Both private and public developers who use the Listings Items API v2021-08-01 and JSON_LISTINGS_FEED feed type to create and edit products with offers are affected by this change. Product-only listings, XSD feed uploads, and XML feed uploads are not affected by this change.” “It requires you to provide values for the newly added attributes with required usage.”",
+    "plain": "这是啥：12 月 14 日起，亚马逊又一次调整很多品类的上架字段——有的字段变成必填，下拉选项也换一批，影响用 API 或 JSON 表格批量上架。\n跟你有没有关系：铺货卖家很有关系，尤其用 ERP / 铺货软件或 AI 流水线通过 API 批量上新、改链接；纯手动在后台一个个建链接的影响小一些。\n你要做的事：14 号后批量上新报错，先看是不是缺了新必填字段；让 ERP / 开发更新品类模板，把上新模板里的下拉值按新清单核一遍。",
+    "outlook": "服务对象：主要是亚马逊和消费者（商品属性更全、搜索筛选更准），代价是卖家和开发者要不断跟进模板。推测：这类属性更新已是每月例行，铺货流程宜把“拉最新品类定义”做成固定步骤。库内相关：《SP-API 11 月 16 日起：多站点 Listing 属性与枚举值再次更新，用 API / JSON 表格新建或修改带报价链接可能要补新必填项》《SP-API 10 月 26 日起：多站点 Listing 属性用法与枚举值更新，新建/改带报价的链接可能要填新必填项》《标题 75 字符 + Item Highlights 125 字符》。",
+    "sourceName": "Amazon SP-API Changelog：December Updates to Listing Attribute Usage and Enumeration Values",
+    "sourceUrl": "https://developer-docs.amazon.com/sp-api/changelog/december-updates-to-listing-attribute-usage-and-enumeration-values"
+  },
+  {
     "id": "us-customs-user-fees-fy2027-2026-10-01",
     "sourceTier": "B",
     "verifiedAt": "2026-12-09",
@@ -289,8 +363,8 @@
   {
     "id": "us-ny-ai-chatbot-toy-ban-2027-02-22",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-27",
-    "verifyNote": "200；纽约州州长官网新闻稿（2026-11-24）curl 可打开，写明州长当天签署 S.9408A/A.11144B、对内置或集成 AI 聊天机器人的儿童玩具在纽约的制造、分销和销售实施五年暂停、签署后 90 天生效、违者每天每次违规最高 1.5 万美元民事罚款由州检察长执行；纽约州议会官网法案页（curl 200）显示 11/24/2026 SIGNED CHAP.416，法案第 2 节写明“第 90 天生效、生效 5 年后自动废止”，儿童玩具定义引用联邦 CPSIA（15 USC §2057c(g)，12 岁及以下）。生效日 2027-02-22 为按签署日加 90 天推算，与美国玩具协会公告一致，州官方页未直接写出该日期。亚马逊尚未就此发布卖家公告。",
+    "verifiedAt": "2026-12-10",
+    "verifyNote": "200；纽约州州长官网新闻稿（2026-11-24）curl 可打开，写明州长当天签署 S.9408A/A.11144B、对内置或集成 AI 聊天机器人的儿童玩具在纽约的制造、分销和销售实施五年暂停、签署后 90 天生效、违者每天每次违规最高 1.5 万美元民事罚款由州检察长执行；纽约州议会官网法案页（curl 200）显示 11/24/2026 SIGNED CHAP.416，法案第 2 节写明“第 90 天生效、生效 5 年后自动废止”，儿童玩具定义引用联邦 CPSIA（15 USC §2057c(g)，12 岁及以下）。生效日 2027-02-22 为按签署日加 90 天推算，与美国玩具协会公告一致，州官方页未直接写出该日期。亚马逊尚未就此发布卖家公告。 2026-12-10 复查：curl 403（Cloudflare 人机验证，被拦截，非 404）；经网页抓取可读，纽约州州长官网 2026-11-24 新闻稿仍写明签署 S.9408A/A.11144B、五年暂停、签署后 90 天生效；事实修正 0。",
     "title": "美国纽约州 2027 年 2 月 22 日起禁卖内置 AI 聊天机器人的儿童玩具（会说话的毛绒、娃娃、机器人等），禁 5 年，违者每天最高罚 1.5 万美元",
     "regions": [
       "US"
@@ -339,7 +413,7 @@
       "EU"
     ],
     "category": "自发货",
-    "status": "即将生效",
+    "status": "已生效",
     "announced": "2026-11-25",
     "effective": "2026-12-10",
     "dateNote": "英国论坛帖 2026-11-25T06:09:31Z（北京时间 2026-11-25 14:09）发布，德/法/意/西论坛同时发布；原文写 2026 年 12 月 10 日开始自动退款。",
@@ -481,8 +555,8 @@
   {
     "id": "eu-uk-b2b-pallet-delivery-2026-11-17",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-28",
-    "verifyNote": "200；英国论坛 News_Amazon 帖可打开（__NEXT_DATA__ 解析），2026-10-07 起、45 kg / 0.28 立方米、商业地址、5 国范围与库内一致；事实修正 0（2026-11-28 复查）",
+    "verifiedAt": "2026-12-10",
+    "verifyNote": "200；英国论坛 News_Amazon 帖可打开（__NEXT_DATA__ 解析），2026-10-07 起、45 kg / 0.28 立方米、商业地址、5 国范围与库内一致；事实修正 0（2026-11-28 复查） 2026-12-10 复查：200；英国论坛官方帖（News_Amazon）可读；2026-10-07 起、45 kg / 0.28 立方米、商业地址、英德法意西与库内一致；事实修正 0。",
     "title": "英国和欧洲五国企业购自发货可开通托盘配送：10 月 7 日起，够重量或体积的 B2B 订单可按托盘报价（英/德/法/意/西）",
     "regions": [
       "UK",
@@ -909,8 +983,8 @@
   {
     "id": "eu-uk-holiday-returns-2026-11-01",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-28",
-    "verifyNote": "200；英国论坛 News_Amazon 帖可打开，11/1–12/25 可退至 2027-01-31、西班牙至 2027-02-06、德意法部分品类 2027-01-15 等与库内一致；事实修正 0（2026-11-28 复查）",
+    "verifiedAt": "2026-12-10",
+    "verifyNote": "200；英国论坛 News_Amazon 帖可打开，11/1–12/25 可退至 2027-01-31、西班牙至 2027-02-06、德意法部分品类 2027-01-15 等与库内一致；事实修正 0（2026-11-28 复查） 2026-12-10 复查：200；英国论坛官方帖（News_Amazon）可读；11/1–12/25 可退至 2027-01-31、西班牙至 2027-02-06、德意法部分品类至 2027-01-15 与库内一致；事实修正 0。",
     "title": "欧洲/英国假日延长退货：11/1–12/25 买的多数可退到 2027-01-31（西班牙更长，德意法部分类目更短）",
     "regions": [
       "UK",
@@ -1162,8 +1236,8 @@
   {
     "id": "seller-central-passkey-required-2026-09-18",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-27",
-    "verifyNote": "200；韩国官方页「아마존 계정 패스키 적용 안내」可打开；通行密钥（패스키）分批强制、密码仅作恢复（복구용）的表述仍在；无统一全网截止日；事实修正 0。",
+    "verifiedAt": "2026-12-10",
+    "verifyNote": "200；韩国官方页「아마존 계정 패스키 적용 안내」可打开；通行密钥（패스키）分批强制、密码仅作恢复（복구용）的表述仍在；无统一全网截止日；事实修正 0。 2026-12-10 复查：200；韩国官方页「아마존 계정 패스키 적용 안내」（2026/09/18）可打开；通行密钥分批强制、密码仅作恢复的表述仍在；事实修正 0。",
     "title": "卖家后台登录逐步强制用通行密钥（Passkey）：密码不能再用来登录，共用一个账号的员工要各开子账号",
     "regions": [
       "US",
@@ -1408,8 +1482,8 @@
     "sourceName": "Amazon 英国卖家论坛 News_Amazon：Update to UK Seller Fulfilled Prime eligibility criteria",
     "sourceUrl": "https://sellercentral.amazon.co.uk/seller-forums/discussions/t/f9935dd5-33d3-4f0a-80cc-c3edf4528291",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-27",
-    "verifyNote": "200；英国论坛官方帖可打开（curl 获取 __NEXT_DATA__，createdAt 2026-10-14）；30 October 2026、标准件 25% 一日达、超大件准时率 97%、6 January 2027 等与原文一致；事实修正 0。"
+    "verifiedAt": "2026-12-10",
+    "verifyNote": "200；英国论坛官方帖可打开（curl 获取 __NEXT_DATA__，createdAt 2026-10-14）；30 October 2026、标准件 25% 一日达、超大件准时率 97%、6 January 2027 等与原文一致；事实修正 0。 2026-12-10 复查：200；英国论坛官方帖（News_Amazon）可读；30 October 2026、三档、标准件 25% 一日达、超大件准时率 97%、宽限至 6 January 2027 与库内一致；事实修正 0。"
   },
   {
     "id": "nsp-2026-confirm-2026-10-31",
@@ -1852,8 +1926,8 @@
     "sourceName": "Seller Central Help：欧洲 VAT 与包装；ppc.land 综述",
     "sourceUrl": "https://sellercentral.amazon.com/help/hub/reference/external/201468410?locale=en-US",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-27",
-    "verifyNote": "200；美国帮助页 201468410 经 headless Chrome 渲染可读；“Packaged products you sell in the EU must comply with the European Packaging and Packaging Waste regulations”、加入包装 collection and recycling scheme 等原文仍在；事实修正 0。适用日 2026-08-12 来自法规本身（Regulation (EU) 2025/40），帮助页未写日期。"
+    "verifiedAt": "2026-12-10",
+    "verifyNote": "200；美国帮助页 201468410 经 headless Chrome 渲染可读；“Packaged products you sell in the EU must comply with the European Packaging and Packaging Waste regulations”、加入包装 collection and recycling scheme 等原文仍在；事实修正 0。适用日 2026-08-12 来自法规本身（Regulation (EU) 2025/40），帮助页未写日期。 2026-12-10 复查：curl 200，正文需 headless Chrome 渲染；渲染后仍有“Packaged products you sell in the EU must comply with the European Packaging and Packaging Waste regulations.”；事实修正 0。"
   },
   {
     "id": "inform",
@@ -2203,8 +2277,8 @@
     "sourceName": "Amazon 帮助：Remote fulfilment with FBA 费用",
     "sourceUrl": "https://sellercentral.amazon.ca/help/hub/reference/external/GZPT8XN3YNMRXFEZ?locale=en-CA",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-27",
-    "verifyNote": "200；加拿大帮助页经 headless Chrome 渲染可读；旺季履约费 2026-10-15 至 2027-01-14、适用 FBA、远程履约到加/墨、MCF、Buy with Prime 与库内一致。修正 1 项：页面现写作“Multichannel Fulfilment (MCF)”，orig 引文按当前原文更新（事实不变）。"
+    "verifiedAt": "2026-12-10",
+    "verifyNote": "200；加拿大帮助页经 headless Chrome 渲染可读；旺季履约费 2026-10-15 至 2027-01-14、适用 FBA、远程履约到加/墨、MCF、Buy with Prime 与库内一致。修正 1 项：页面现写作“Multichannel Fulfilment (MCF)”，orig 引文按当前原文更新（事实不变）。 2026-12-10 复查：curl 200，正文需 headless Chrome 渲染；渲染后仍有“Holiday peak fulfilment fees apply from October 15, 2026, to January 14, 2027, for FBA, Remote Fulfilment with FBA into Canada and Mexico, Multichannel Fulfilment (MCF) and Buy with Prime.”，与库内一致；事实修正 0。"
   },
   {
     "id": "lithium-air-2026",
@@ -2245,8 +2319,8 @@
     "sourceName": "Amazon Seller Forums (News_Amazon)：How to address multiple account policy violations",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/c6536ec9-400e-488f-88dc-2bd73ac7becc",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-27",
-    "verifyNote": "200；美国论坛官方帖可打开（curl 获取 __NEXT_DATA__，createdAt 2026-03-26）；关联账户须先就责任账户（underlying account）逐项申诉、恢复后再申诉关联账户，与库内一致；事实修正 0。"
+    "verifiedAt": "2026-12-10",
+    "verifyNote": "200；美国论坛官方帖可打开（curl 获取 __NEXT_DATA__，createdAt 2026-03-26）；关联账户须先就责任账户（underlying account）逐项申诉、恢复后再申诉关联账户，与库内一致；事实修正 0。 2026-12-10 复查：200；美国论坛官方帖（News_Amazon）可读；关联账户须先就责任账户逐项申诉、恢复后再申诉关联账户，与库内一致；事实修正 0。"
   },
   {
     "id": "account-id-roles",
@@ -2308,8 +2382,8 @@
     "sourceName": "Amazon 英国卖家论坛：Pan-EU FBA to require Netherlands and Belgium offer",
     "sourceUrl": "https://sellercentral.amazon.co.uk/seller-forums/discussions/t/61296686-3581-4d1a-b3c2-dacbef755b22",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-27",
-    "verifyNote": "200；英国论坛官方帖可打开（curl 获取 __NEXT_DATA__）；3 September 2026 荷兰报价、26 February 2027 比利时报价、无须在荷兰/比利时存货等与原文一致。修正 1 项：帖子 createdAt 为 2026-08-21T02:08Z（北京时间 2026-08-21 10:08），announced 由 2026-09-03（实为生效日）改为 2026-08-21，dateNote 同步说明。"
+    "verifiedAt": "2026-12-10",
+    "verifyNote": "200；英国论坛官方帖可打开（curl 获取 __NEXT_DATA__）；3 September 2026 荷兰报价、26 February 2027 比利时报价、无须在荷兰/比利时存货等与原文一致。修正 1 项：帖子 createdAt 为 2026-08-21T02:08Z（北京时间 2026-08-21 10:08），announced 由 2026-09-03（实为生效日）改为 2026-08-21，dateNote 同步说明。 2026-12-10 复查：200；英国论坛官方帖（News_Amazon）curl 获取 __NEXT_DATA__ 可读；荷兰 2026-09-03、比利时 2027-02-26、无须在荷兰/比利时存货与原文一致；事实修正 0。"
   },
   {
     "id": "bundles-2027",
@@ -2476,8 +2550,8 @@
     "sourceName": "About Amazon",
     "sourceUrl": "https://www.aboutamazon.com/news/small-business/amazon-seller-central-multichannel-selling-tools",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-27",
-    "verifyNote": "200；与 multichannel 同源 aboutamazon 页可打开，内容一致；事实修正 0。"
+    "verifiedAt": "2026-12-10",
+    "verifyNote": "200；与 multichannel 同源 aboutamazon 页可打开，内容一致；事实修正 0。 2026-12-10 复查：200；About Amazon 页可打开，标题“Amazon Seller Central now supports multichannel selling across Amazon, eBay, Shopify, TikTok, and Walmart”与原文一致；事实修正 0。"
   },
   {
     "id": "at-parcel-tax-2026-10-01",

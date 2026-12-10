@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-11",
+    "status": "完成",
+    "finishedAt": "2026-12-11 06:12",
+    "summary": "检索 2026-12-03–2026-12-11：Seller Central 美/加/墨/英/德/法/意/西/荷/波/瑞/比/爱公告论坛（curl 获取 __NEXT_DATA__，13 站全部取到）；自上轮（2026-12-10 06:13）以来新官方帖 3 件，均入库：①美/加/墨/英/欧 13 站 12-10 06:33（北京时间，英/欧 06:40）「Image compliance checks available at upload starting Jan 19」——2027-01-19 起新建或编辑链接时对图片实时反馈合规问题，主图非白底或带文字/logo/图案/水印时尝试提供 AI 修正图（B 级；帖内官方帮助页 Image suppression 已核对）；②13 站 12-10 15:02「Keep track of your program enrollments in one place」——2026-11-18 起 Seller Central「账户设置」页 Active Enrollments 可一览所有已报名项目（B 级，后台查看入口整合）；③西班牙站 12-10 18:40「Llega a nuevos clientes en Amazon.pt desde tu cuenta actual」——亚马逊计划 2027 年推出葡萄牙站 Amazon.pt，从西班牙卖家后台管理（A 级；About Amazon 欧洲官方新闻 12-10 已核对，上线具体日期未公布，生效日留空）。另核官方帮助页《Changes to program policies》美/加/墨/英/德/法及 sellercentral-europe：与昨日相比仅页面语言差异，无新增带日期条目；英/欧页顶部「EPR Pay on Behalf 扩至荷兰电池、比利时包装」仍无日期，比利时包装仍无带日期官方公告，未入库。SP-API changelog 最新仍为 12 月 Listing 属性更新（已入库）。sellingpartners / About Amazon / press / Marketplace Pulse / Daily Heads Up（页面标注更新至 12-09）未见其他尚未入库的官方新政策。第三方线索未入库：部分卖家 12-08 起收到要求 12 月 22 日前补交供应链文件的通知（多家第三方报道，称亚马逊方面回应部分通知可能误发，未找到官方公开公告）；Amazon Ads「监管广告费 2027-01-01 起计入 DVA 预算」（仅第三方转述 Ads 帮助页，页面 12-02 更新，未直接取得官方页）；Amazon.nl 新卖家 6 个月免推荐费（11 月初已公布，不在本窗口）。状态自动更新 0 条。轮换复查 10 条（verifiedAt 最旧优先：mx-isr-per-order-2026-11-07, review-requests-2026, safe-t, sc-provider-2026-09-01, tic-direct, uk-vat-marketplace-liability-2027-10, us-fee-category-reassign-2026-10-31, us-foreign-ior-import-rule-2026-10-19, account-id-roles, ads-agent-2026），失效 0；其中联邦公报网页版返回拦截页，改用联邦公报官方 API 核对一致；C 级 us-fee-category-reassign-2026-10-31 仍未找到官方 A/B 来源。事实修正 0。",
+    "addedCount": 3,
+    "items": [
+      {
+        "id": "image-compliance-checks-upload-2027-01-19",
+        "title": "2027 年 1 月 19 日起上传图片当场查合规：新建或编辑链接时实时提示图片问题；主图背景不白或带文字、logo、图案、水印的，亚马逊会尽量给一张 AI 修正图，你可接受或另传"
+      },
+      {
+        "id": "seller-central-program-enrollments-account-settings-2026-11-18",
+        "title": "Seller Central「账户设置」页可一览所有已报名的项目：2026 年 11 月 18 日起在 Active Enrollments 集中查看，还能通过「Discover more to enroll」发现没加入的项目"
+      },
+      {
+        "id": "amazon-pt-launch-2027-2026-12-10",
+        "title": "亚马逊宣布 2027 年推出葡萄牙独立站 Amazon.pt：已在西班牙站卖货的用现有西班牙卖家后台就能准备，不用新开账户；欧洲仓 FBA 和泛欧报名覆盖葡萄牙，但葡萄牙费率和 EPR、VAT 要求要单独看（上线日期待公布）"
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "status": "完成",
     "finishedAt": "2026-12-10 06:13",

@@ -1,5 +1,26 @@
 [
   {
+    "id": "us-ai-enabled-toys-pre-approval-2026-12-03",
+    "sourceTier": "A",
+    "verifiedAt": "2026-12-12",
+    "verifyNote": "200；美国 Seller Central 帮助页《Children's toys》（GKJRA3FRPRKVBJJS，headless Chrome 渲染）已核对：AI 玩具定义（给 14 岁以下孩子、用生成式 AI 产生不重复回应）、须经亚马逊预先批准、批准须证明符合隐私法和适龄设计规范并具备儿童内容过滤/家长控制/家长查看和删除数据、面向 16 岁以下的 AI 玩具不得卖给加州顾客、未获批 AI 玩具列入禁售清单，均与原文一致。帮助页无发布日期；首发日期取 Ars Technica 2026-12-03 报道（引亚马逊发言人对 NBC 的确认）。页面未写申请入口和审核时长。可开关的 AI 功能：Ars 称排除，官方页写明包含，以官方页为准。",
+    "title": "美国站 AI 玩具改为「先批准后上架」：给 14 岁以下孩子用、会用生成式 AI 跟孩子对话或创作的玩具，须先证明隐私合规和儿童安全功能获亚马逊批准才能卖；面向 16 岁以下的 AI 玩具不得卖给加州顾客",
+    "regions": [
+      "US"
+    ],
+    "category": "合规与安全",
+    "status": "已生效",
+    "announced": "2026-12-03",
+    "effective": null,
+    "dateNote": "官方帮助页没有写发布或生效日期，页面现行文本已要求预先批准；announced 取首个公开报道 Ars Technica 2026-12-03（引亚马逊发言人本周对 NBC 的确认）。加州禁售条款官方页未写日期（Ars 称对应加州新法自 2027 年初生效）。",
+    "zh": "亚马逊美国站 Seller Central 帮助页《儿童玩具》（Children's toys）政策更新：AI 玩具必须经亚马逊预先批准（pre-approved）才能在美国站销售。AI 玩具指使用生成式 AI、根据孩子的声音、文字、绘画、照片或手势产生新的、不重复的回应或内容的玩具，适用于 14 岁以下儿童（168 个月）；包括 AI 陪伴毛绒玩具和娃娃、AI 机器人和机器宠物、AI 语音盒和外挂模块、AI 讲故事/辅导/伴读、AI 创作工具（如语音生成贴纸、语音生成图片）、带 AI 聊天或生成功能的儿童智能手表和掌机，以及需要搭配带 AI 功能 App 的玩具；带可选或可开关 AI 功能的产品、不说明回应是生成还是预设的 AI 产品、标注 14 岁以上但实际面向 14 岁以下孩子设计或营销的产品、含 AI 玩具的捆绑套装也都算。预先批准需要证明：①玩具符合适用的隐私法和适龄设计规范；②具备儿童安全和隐私功能，例如为儿童设计的内容过滤、家长对活动/使用限制/内容的控制、家长可查看和删除孩子的数据。另外，面向 16 岁以下儿童设计或营销的 AI 玩具不得卖给加州顾客。未获预先批准的 AI 玩具已列入该政策的禁售商品示例。",
+    "orig": "Amazon Seller Central (US) help page “Children's toys”: “For AI-enabled toys, the above criteria apply to products intended for use by a child under 14 years of age (168 months).” “AI-enabled toys use generative artificial intelligence (AI) to create new, non-repeating responses or content based on a child's voice, text, drawings, photos, or gestures.” “Products with optional or toggleable AI features, AI products that do not disclose whether responses are generated or scripted, products labeled for ages 14 and over that are otherwise designed or marketed to children under 14 years of age, and bundles containing any AI-enabled toys are also included in this policy.” “AI-enabled toys must be pre-approved by Amazon to be sold in our store. Pre-approval requires evidence that the toy (1) complies with applicable privacy laws and age-appropriate design codes, and (2) includes child safety and privacy features such as content filtering designed for children, parental controls over activity, limits, and content, and parental review and deletion of their child's data.” “AI-enabled toys designed or marketed for children under 16 years of age can't be sold to customers in California.” Products you can't sell: “AI-enabled toys that are not pre-approved”.",
+    "plain": "这是啥：在美国站卖会用 AI 跟孩子聊天、讲故事、画画的玩具，现在得先拿到亚马逊批准才能卖；要拿出隐私合规证明，还要有儿童内容过滤、家长控制、家长能看和删孩子数据这些功能。面向 16 岁以下的 AI 玩具还不能卖给加州买家。\n跟你有没有关系：卖 14 岁以下儿童用的 AI 玩具、AI 机器宠物、带 AI 聊天的儿童手表等才有关系，AI 功能能关掉的、或是含 AI 玩具的套装也算；普通玩具和宠物用品不受影响。\n你要做的事：没卖这类货就不用管。卖的话先盘点哪些算 AI 玩具，备好隐私合规和家长控制等证明去申请批准；没批准的当作不能卖，别再补货，也别发往加州。",
+    "outlook": "服务对象：主要是消费者（保护儿童安全和隐私）和政府（配合加州、纽约州立法）；亚马逊借此降低监管和舆论风险。推测：申请入口和审核时长官方尚未公开，短期内这类玩具会大量下架或被拦，合规成本会让小卖家退出这个品类；其他州跟进立法后，地区限售范围可能扩大。库内相关：《美国纽约州 2027 年 2 月 22 日起禁卖内置 AI 聊天机器人的儿童玩具（会说话的毛绒、娃娃、机器人等），禁 5 年，违者每天最高罚 1.5 万美元》《受管制类目第三方检测（TIC）可同时找多家机构报价比价：12 月 3 日起在账户状况一次发请求，7 天内收报价，复核一份第三方报告最多收 200 美元（美/加/英/欧）》《受管制类目检测报告须由认可实验室直接回传》。",
+    "sourceName": "Amazon Seller Central（美国）帮助页：Children's toys",
+    "sourceUrl": "https://sellercentral.amazon.com/help/hub/reference/external/GKJRA3FRPRKVBJJS?locale=en-US"
+  },
+  {
     "id": "image-compliance-checks-upload-2027-01-19",
     "sourceTier": "B",
     "verifiedAt": "2026-12-11",
@@ -862,8 +883,8 @@
   {
     "id": "uk-seller-wallet-gbp-2026-11-05",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-29",
-    "verifyNote": "200；About Amazon UK 官方页可达，Seller Wallet 支持 GBP、发布日 2026-11-05、转英国银行免费、可换 20 多种货币与原文一致；事实修正 0（2026-11-29 复查）",
+    "verifiedAt": "2026-12-12",
+    "verifyNote": "2026-12-12 复查：200；About Amazon UK 官方新闻可达，引文 3 段与原文一致；事实修正 0。",
     "title": "英国站 Seller Wallet 支持英镑（GBP）：英国站回款可留在亚马逊钱包里，转英国银行免费，也能换 20 多种货币转出",
     "regions": [
       "UK"
@@ -925,8 +946,8 @@
   {
     "id": "uk-ireland-local-fba-lane-2026-11-05",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-29",
-    "verifyNote": "200；英国论坛 News_Amazon 帖可达，爱尔兰本地 FBA、需爱尔兰 VAT、AVASK、2026-12-31 前注册费由亚马逊承担与原文一致；事实修正 0（2026-11-29 复查）",
+    "verifiedAt": "2026-12-12",
+    "verifyNote": "2026-12-12 复查：200；英国论坛 News_Amazon 帖可达，英国发货可送爱尔兰本地 FBA、需爱尔兰 VAT 号、2026-12-31 前 VAT 注册费用由亚马逊承担等引文一致；事实修正 0。",
     "title": "英国卖家可把货送到爱尔兰本地 FBA：拿爱尔兰站 Prime 标和本地费率，需爱尔兰 VAT 号，注册费 2026 年底前由亚马逊承担",
     "regions": [
       "UK",
@@ -1033,8 +1054,8 @@
   {
     "id": "ads-dva-onscreen-impressions-2027-01-01",
     "sourceTier": "C",
-    "verifiedAt": "2026-11-30",
-    "verifyNote": "curl 403（Cloudflare “Just a moment”）；WebFetch 仍可打开 PPC Land 原文，2027-01-01、约 63%、count-on-download 改 on-screen 与库内一致。今日检索 advertising.amazon.com 等仍未找到亚马逊公开官方页，保留 C 级。事实修正 0。",
+    "verifiedAt": "2026-12-12",
+    "verifyNote": "2026-12-12 复查：curl 403（Cloudflare “Just a moment” 拦截，非 404）；WebFetch 可读 PPC Land 原文，2027-01-01、约 63%、count-on-download 改为出现在屏幕上才计曝光等引文与库内一致。检索 advertising.amazon.com 仍未找到公开官方页，官方原文未找到，保留 C 级；事实修正 0。",
     "title": "DVA 展示广告曝光改成「出现在屏幕上才算」：2027-01-01 起，站内展示曝光量预计平均少约 63%",
     "regions": [
       "US"
@@ -1246,8 +1267,8 @@
   {
     "id": "us-bfcm-deal-deadline-extended-2026-10-22",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-29",
-    "verifyNote": "200；美国论坛帖可达，黑五网一提报截止延至 November 13 与原文一致；事实修正 0（2026-11-29 复查）",
+    "verifiedAt": "2026-12-12",
+    "verifyNote": "2026-12-12 复查：200；美国论坛官方帖可达，黑五网一提报截止延至 11 月 13 日等引文一致（活动已结束）；事实修正 0。",
     "title": "美国黑五网一促销提报截止从 10 月 20 日延到 11 月 13 日：还能补报，但入仓截止没延",
     "regions": [
       "US"
@@ -1475,8 +1496,8 @@
   {
     "id": "us-holiday-returns-2026-11-01",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-29",
-    "verifyNote": "200；美国论坛帖可达，11–12 月购买可退至 2027 年 1 月 31 日与原文一致；事实修正 0（2026-11-29 复查）",
+    "verifiedAt": "2026-12-12",
+    "verifyNote": "2026-12-12 复查：200；美国论坛官方帖可达，2026-11-01 至 12-31 购买可退至 2027-01-31 的引文一致；事实修正 0。",
     "title": "美国假日延长退货：11–12 月买的东西可退到 2027 年 1 月 31 日",
     "regions": [
       "US"
@@ -1495,10 +1516,10 @@
   },
   {
     "id": "us-fbm-prepaid-return-2026-12-18",
-    "sourceTier": "C",
-    "verifiedAt": "2026-11-29",
-    "verifyNote": "原 C 级 PPC Land 链接 curl 403（Cloudflare 挑战页）。已改为美国卖家论坛帖 b765c206（HTTP 200，发帖人 Seller_NpCTTKHemfADL 于 2026-10-19/20 转贴 The Amazon Services team 邮件全文），12/18、7 个自然日、大件重货暂时例外、未在 Manage seller-fulfilled returns 上传预付标签或未退款则可能自动退款、站外私信标签不算数，与邮件一致。检索官方 News_Amazon 公告及可打开的帮助页原文仍未找到，保留 C 级（2026-11-29 复查）",
-    "title": "美国自发货：12 月 18 日起所有退货都要给预付退货标签，7 天不处理自动退款",
+    "sourceTier": "A",
+    "verifiedAt": "2026-12-12",
+    "verifyNote": "2026-12-12 复查：原卖家转贴邮件论坛帖 HTTP 200、引文一致；新找到美国官方帮助页《Upload a prepaid return label》（G201711740，curl 200，headless Chrome 渲染）与《Manage seller-fulfilled returns》（G200708210）已写明 12/18 起、7 个自然日、APRL/MPRL、仅地址标签不再接受、大件重货定义（>90 磅/最长边≥86 英寸/长+周长≥130 英寸）暂时例外、不得通过消息发标签、未处理时亚马逊“可能”代办退款不退货——升级为 A 级并改用帮助页为 sourceUrl，orig/zh 按官方原文补全；“从卖家账户扣款”仅见于邮件，帮助页未写。日期与关键数字无误。",
+    "title": "美国自发货：12 月 18 日起所有退货都要给预付退货标签，7 天内不上传标签也不退款，亚马逊可能直接给买家退款",
     "regions": [
       "US"
     ],
@@ -1507,12 +1528,12 @@
     "announced": "2026-10-19",
     "effective": "2026-12-18",
     "dateNote": "2026-10-19 是报道和卖家贴出邮件的日期，亚马逊邮件本身没有显示发送日期，实际通知可能略早。",
-    "zh": "据 PPC Land 报道及卖家在美国论坛贴出的亚马逊邮件：自 2026 年 12 月 18 日起，美国站所有自发货订单的退货（大件重货除外）都必须提供预付退货运单；要求买家自付运费的“仅地址”退货标签不再符合要求，大件重货暂时例外。收到退货请求后 7 个自然日内，卖家必须在“管理自发货退货”流程里上传预付退货标签，或直接全额退款且不要求退货；否则亚马逊可能自动给买家退款（不退货）并从卖家账户扣款。通过买家卖家消息等其他渠道发送的标签不算数。此前（2026 年初）亚马逊已取消高价商品的预付标签豁免。",
-    "orig": "Email from The Amazon Services team (as posted by a seller on the Amazon.com forums and reported by PPC Land, 19 October 2026): “Starting December 18, 2026, all US returns for seller-fulfilled orders (excluding heavy and bulky items) will require a prepaid return shipping label. Address-only labels that require customers to pay for return shipping will no longer meet the requirement, except temporarily for heavy and bulky items.” “Within seven calendar days of a return request, you must either: Upload a prepaid return shipping label … Issue a full refund without requiring customer to return the item.”",
+    "zh": "亚马逊美国站 Seller Central 帮助页《上传预付退货标签》及《管理自发货退货》（此前卖家在论坛贴出的 The Amazon Services team 邮件同此，PPC Land 2026-10-19 报道）：自 2026 年 12 月 18 日起，美国站所有自发货订单的退货（大件重货除外）都必须附预付退货运单；亚马逊为符合条件的退货提供亚马逊预付退货标签（APRL），没有 APRL 时卖家可自行购买并上传卖家预付退货标签（MPRL）；要求买家自付运费的“仅地址”标签不再被接受。收到国内退货请求后 7 个自然日内，卖家必须在“管理自发货退货”流程里上传预付退货标签，或直接全额退款且不要求退货；未提供预付标签或退款不退货时，亚马逊可能代卖家给买家办理退款不退货（卖家收到的邮件称金额会从卖家账户扣除）。买家过错的退货可在退款流程中扣除退货运费。标签不得通过买家卖家消息或其他渠道发送。大件重货（重量超过 90 磅、最长边 86 英寸及以上，或长+周长 130 英寸及以上）暂时可继续用仅地址标签。此变更不改变手工、定制等商品类型原有的退货资格政策。此前（2026 年初）亚马逊已取消高价商品的预付标签豁免。",
+    "orig": "Amazon Seller Central (US) help page “Upload a prepaid return label”: “Starting December 18, 2026, all US seller-fulfilled returns (excluding Heavy and Bulky items) must include a prepaid return shipping label.” “Address-only labels will no longer be accepted. Within 7 calendar days of a domestic return request, you must either upload a prepaid return shipping label in the Manage seller-fulfilled returns workflow or issue a full refund without requiring the customer to return the item (returnless refund).” “Labels must not be shared via Buyer-Seller Messaging (BSM) or any other channels.” “Temporary exception: Heavy and Bulky items may continue to use address-only labels until further notice. A package qualifies as Heavy & Bulky if its weight is over 90 lbs, the longest side is 86 inches or more, or the length plus girth (L + 2H + 2W) is 130 inches or more.” Help page “Manage seller-fulfilled returns”: “In cases, where a prepaid return label or returnless refund was not provided, we may issue a returnless refund on your behalf.”",
     "plain": "这是啥：美国站自己发货的订单，从 12 月 18 日起买家退货一律要由你出预付运单，不能再让买家自付运费；7 天内不上传标签也不退款，亚马逊就直接给买家退钱、从你账上扣。\n跟你有没有关系：只影响美国站自发货（FBM）订单，大件重货暂时例外；纯 FBA 的不受影响。\n你要做的事：有自发货的，12 月 18 日前确认后台退货地址、开好亚马逊预付退货标签（Buy Shipping），安排人每天看“管理自发货退货”，7 天内处理；低价商品可以考虑直接退款不退货更省。",
     "outlook": "主要服务消费者：退货不用掏运费、流程和 FBA 一样省心；也服务亚马逊：统一退货体验、减少客服纠纷。推测：自发货卖家退货成本上升，变相推动更多卖家转 FBA。库内相关：《美国自发货 SAFE-T 索赔窗口改为 30 天》《美国假日延长退货：11–12 月买的东西可退到 2027 年 1 月 31 日》《重货可用 Buy Shipping 购买 LTL 面单》。",
-    "sourceName": "Amazon.com 卖家论坛（卖家转贴 The Amazon Services team 邮件，非 News_Amazon 官方账号）：Seller-fulfilled returns to require prepaid labels as of Dec 18",
-    "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/b765c206-6f84-4baf-9388-3f33a614454c"
+    "sourceName": "Amazon Seller Central（美国）帮助页：Upload a prepaid return label（另见《Manage seller-fulfilled returns》G200708210）",
+    "sourceUrl": "https://sellercentral.amazon.com/help/hub/reference/external/G201711740?locale=en-US"
   },
   {
     "id": "us-fee-category-reassign-2026-10-31",
@@ -1746,8 +1767,8 @@
     "sourceName": "Amazon.com 卖家论坛（News_Amazon）：Answers to your product title update questions",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/302aaac6-6f2b-4d86-bcd2-36fe24f0e6cd",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-29",
-    "verifyNote": "200；美国论坛 News_Amazon 帖可达，标题 75 + Item Highlights 125、8/10 展示、9.84 亿条已更新与原文一致；事实修正 0（2026-11-29 复查）"
+    "verifiedAt": "2026-12-12",
+    "verifyNote": "2026-12-12 复查：200；美国论坛 News_Amazon 帖可达，984 million 已更新、标题 75 + Item highlights 125、2026-08-10 展示、品牌方 14 天审核等引文与原帖一致；事实修正 0。"
   },
   {
     "id": "ai-people-tag",
@@ -1766,8 +1787,8 @@
     "sourceName": "Amazon Seller Forums：You must now tag AI-generated people in listings and A+ content",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/aa0aee06-aff4-497a-a4b6-9b2ebe06f715",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-30",
-    "verifyNote": "200；美国论坛官方帖可达（标题 You must now tag AI-generated people in listings and A+ content，createdAt 2026-07-27T20:47:07Z）。zh/orig 原引自第三方追踪，改为直接引用官方帖原文；announced/effective 由追踪页的 2026-07-22 改为官方帖北京时间 2026-07-28（正文写 must now，未给更早日期）。事实要点（全球站点、IPTC contains-synthetic-performer、豁免范围）与原文一致。",
+    "verifiedAt": "2026-12-12",
+    "verifyNote": "2026-12-12 复查：200；美国论坛官方帖可达，全球站点、IPTC contains-synthetic-performer 关键词、给顾客加提示等引文一致；事实修正 0。",
     "dateNote": "官方帖创建于 2026-07-27T20:47:07Z（北京时间 2026-07-28 04:47），标题与正文均写 must now，未另给更早生效日。此前记载的 2026-07-22 来自第三方追踪，本次按官方帖发帖日更正 announced/effective。"
   },
   {
@@ -2099,8 +2120,8 @@
     "sourceName": "Amazon Selling Partners：2024 年美国推荐费与 FBA 费用",
     "sourceUrl": "https://sellingpartners.aboutamazon.com/Update%20to%20US%20referral%20and%20Fulfillment%20by%20Amazon%20fees",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-29",
-    "verifyNote": "200；Selling Partners 官方费用页可达，美国服装 20 美元以下推荐费相关表述与原文一致；事实修正 0（2026-11-29 复查）"
+    "verifiedAt": "2026-12-12",
+    "verifyNote": "2026-12-12 复查：200；sellingpartners.aboutamazon.com 官方费用公告可达，引文与原文一致；事实修正 0。"
   },
   {
     "id": "us-sipp-2024",
@@ -2304,8 +2325,8 @@
     "sourceName": "Amazon Global Selling 官方新闻：2026年亚马逊美国站销售佣金和亚马逊物流费用变更",
     "sourceUrl": "https://globalselling.amazon.com/en/news/news-notices-251016",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-29",
-    "verifyNote": "200；亚马逊全球开店官方新闻页可达（标题为 2026 年美国站费用变更），自 2025-11-05 起创建的优惠券可变费用上限每张 $2,000 与原文一致；事实修正 0（2026-11-29 复查）"
+    "verifiedAt": "2026-12-12",
+    "verifyNote": "2026-12-12 复查：200；亚马逊全球开店官方新闻页可达（curl 返回英文版），“自 2025-11-05 起创建的优惠券可变费用上限每张 $2,000”与库内一致；事实修正 0。"
   },
   {
     "id": "ca-fees-2026",

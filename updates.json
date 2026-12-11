@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-12",
+    "status": "完成",
+    "finishedAt": "2026-12-12 06:09",
+    "summary": "检索 2026-12-04–2026-12-12：Seller Central 美/加/墨/英/德/法/意/西/荷/波/瑞/比/爱公告论坛（curl 获取 __NEXT_DATA__，13 站全部取到）：自上轮（2026-12-11 06:12）以来无新官方帖，最新仍为 12-10 的 4 件（已入库）。官方帮助页《Changes to program policies》美/加/墨/英/德/法及 sellercentral-europe 与昨日无变化；SP-API changelog 最新仍为 12 月 Listing 属性更新（已入库）；sellingpartners / About Amazon（12-11 Nordic Seller Circle 为卖家社群活动，非政策）/ press / Ads What's new / Marketplace Pulse 未见新的官方卖家政策。新入库 1 件：美国站 AI 玩具须经亚马逊预先批准、面向 16 岁以下的 AI 玩具不得卖给加州（A 级；美国 Seller Central 帮助页《Children's toys》已用 headless Chrome 渲染核对。12-03 起已有媒体报道，此前各轮因未找到官方原文未入库，本轮找到官方帮助页后补录；帮助页无日期，announced 取 Ars Technica 12-03 报道，effective 留空）。线索未入库：西班牙站要求存货或发货在西班牙的卖家 12 月 24 日前更新为 VIES 有效的 VAT 号（仅第三方转述卖家通知，西班牙论坛无官方帖）；部分卖家须 12 月 22 日前补交供应链文件（仍无官方公开公告）；Amazon Ads 监管广告费 2027-01-01 起计入 DVA 预算（Ads 帮助页 12-02 更新，不在本窗口，且未直接取得官方页）；AWD 自动补货 ≥70% 享最低库龄档（属 11-05 美国 2027 费用公告内容，已有费用条目覆盖）；亚马逊印度出口新模式（非美/加/墨/欧站点）。状态自动更新 0 条。轮换复查 10 条（verifiedAt 最旧优先：title-75, uk-ireland-local-fba-lane-2026-11-05, uk-seller-wallet-gbp-2026-11-05, us-apparel-ref-2024, us-bfcm-deal-deadline-extended-2026-10-22, us-coupon-cap-2025, us-fbm-prepaid-return-2026-12-18, us-holiday-returns-2026-11-01, ads-dva-onscreen-impressions-2027-01-01, ai-people-tag），失效 0（ads-dva-onscreen-impressions 的 PPC Land 链接 curl 403 为 Cloudflare 拦截，WebFetch 可读，仍未找到官方页，保留 C 级）；修正 1 项：us-fbm-prepaid-return-2026-12-18 找到美国官方帮助页《Upload a prepaid return label》，由 C 级升级为 A 级并替换 sourceUrl，按官方原文补全 orig/zh（APRL/MPRL、大件重货定义），标题中“自动退款”改为官方措辞“可能”退款；其余 8 条引文与原文一致，事实修正 0。",
+    "addedCount": 1,
+    "items": [
+      {
+        "id": "us-ai-enabled-toys-pre-approval-2026-12-03",
+        "title": "美国站 AI 玩具改为「先批准后上架」：给 14 岁以下孩子用、会用生成式 AI 跟孩子对话或创作的玩具，须先证明隐私合规和儿童安全功能获亚马逊批准才能卖；面向 16 岁以下的 AI 玩具不得卖给加州顾客"
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "status": "完成",
     "finishedAt": "2026-12-11 06:12",

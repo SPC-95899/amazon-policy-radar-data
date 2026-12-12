@@ -1,5 +1,69 @@
 [
   {
+    "id": "us-awd-removal-disposal-2026-12-15",
+    "sourceTier": "C",
+    "verifiedAt": "2026-12-13",
+    "verifyNote": "官方原文未找到：Broadi（2026-12-07，curl 200）、DIGSOHO（2026-12-09）、Niceggie（2026-12-12，curl 200）均称来源为美国 Seller Central AWD 移除与销毁帮助页/公告，三家所述 12 月 15 日开放、销毁 2027-02-28 前免费、3 月 1 日起每箱 4.80 美元、2027-02-01 起出库处理费每箱 1.55 美元、运费另计、可选整托 LTL 或小包裹一致；美国论坛公告区 12-04 以来无此帖，帮助页编号未取得。DIGSOHO 所称“不提供单件重新贴标”仅一家提到，本条不写进标题。",
+    "title": "美国 AWD 12 月 15 日起可直接退回或销毁库存：销毁到 2027 年 2 月 28 日免费、3 月 1 日起每箱 4.80 美元；退回的出库处理费 2027 年 2 月 1 日起每箱 1.55 美元，运费另算",
+    "regions": [
+      "US"
+    ],
+    "category": "FBA与物流",
+    "status": "即将生效",
+    "announced": "2026-12-07",
+    "effective": "2026-12-15",
+    "dateNote": "亚马逊官方公告日期未取得；2026-12-07 为已核实的最早第三方报道（Broadi）日期，搜索结果显示 12-03 已有中文媒体提及。",
+    "zh": "据 Broadi（2026-12-07）、DIGSOHO（2026-12-09）、Niceggie（2026-12-12）援引美国 Seller Central：自 2026 年 12 月 15 日起，亚马逊仓储与分销（AWD）开放库存移除与销毁服务，卖家可把 AWD 库存退回指定地址，或在仓内直接销毁，按箱或托盘批量操作、可只选部分箱数。移除费用 = AWD 出库处理费 + 运输费，运输费按重量、距离和运输方式（整托 LTL 或小包裹）计算；自 2027 年 2 月 1 日起出库处理费为每箱 1.55 美元。销毁在 2026-12-15 至 2027-02-28 期间免费，2027 年 3 月 1 日起每箱 4.80 美元。与 FBA 按件计的移除/弃置费不同，AWD 按箱计费。",
+    "orig": "Broadi (2026-12-07, citing Amazon Seller Central — AWD removal and disposal): “Amazon schedules AWD inventory removal and disposal services to open December 15, 2026.” “From February 1, 2027, AWD removal outbound processing is $1.55 per box, with transportation charged separately.” “From March 1, 2027, disposal is $4.80 per box.” “Disposal is free from December 15, 2026 through February 28, 2027.” Niceggie (2026-12-12): “Outbound processing fees are charged per carton, with transportation fees charged separately.” “Sellers can choose palletized LTL or small-parcel shipping.”",
+    "plain": "这是啥：放在美国 AWD（亚马逊大仓）里的货，12 月 15 日起可以直接叫亚马逊退回给你或就地销毁，销毁到明年 2 月底都免费。\n跟你有没有关系：只跟用美国 AWD 存货的卖家有关；只用 FBA、不用 AWD 的不受影响。\n你要做的事：用 AWD 的，把滞销、旧包装、过季的货列个清单，确定不要的趁 2 月 28 日前免费销毁；要退回的先比一比 AWD 退回（每箱处理费+运费）和 FBA 移除、降价清货哪个更划算。",
+    "outlook": "服务于卖家和亚马逊：卖家多了一条清掉 AWD 死库存的路，亚马逊则在 2027 年 1 月 7 日 AWD 容量上限检查前腾出仓位。推测：免费销毁期刻意放在容量上限生效前后，是为了让卖家主动清仓、减少超容量的纠纷；3 月起收费后，AWD 清货会和 FBA 移除一样变成要算账的成本。相关政策：《美国 AWD 2027 年 1 月 7 日起按容量额度卡新货件》《2027 年美国 FBA 费平均每件上调约 0.19 美元》（含 AWD 费用调整）、《美国「FBA 库存」页已改名为「管理亚马逊库存」》。",
+    "sourceName": "Broadi Fulfillment（引述美国 Seller Central，非官方）",
+    "sourceUrl": "https://www.broadi.com/news/amazon-awd-removal-disposal-december-2026/"
+  },
+  {
+    "id": "us-awd-capacity-limits-2027-01-07",
+    "sourceTier": "A",
+    "verifiedAt": "2026-12-13",
+    "verifyNote": "200；亚马逊全球开店韩国官方站（sell.amazon.co.kr）资讯页，页面日期 2026/11/20，原文韩文。按容量额度分“整托（palletizable）设施/标准设施”两类、2027-01-07 起新货件超总容量不能创建、只对新货件生效但现有库存和在途货计入使用量、额度按季度更新提前 6 周显示、保管预约 4–26 周且至少提前 3 周申请，均与原文一致。12 月 4 日前邮件申请调整额度的窗口已过。第三方称预约容量 2027-02-01 起按基础仓储费 +5% 计费，官方页未见，本条不写。",
+    "title": "美国 AWD 2027 年 1 月 7 日起按容量额度卡新货件：额度分“整托设施”和“标准设施”两类，超过总容量的新货件建不了；可提前至少 3 周申请 4–26 周的保管预约",
+    "regions": [
+      "US"
+    ],
+    "category": "FBA与物流",
+    "status": "即将生效",
+    "announced": "2026-11-20",
+    "effective": "2027-01-07",
+    "dateNote": "2026-11-20 为亚马逊韩国官方资讯页发布日期；美国 Seller Central 原始公告日期未取得。补录：发布于本轮检索窗口之前，此前各轮未入库。",
+    "zh": "亚马逊全球开店韩国官方资讯（2026-11-20）：美国 AWD 改版容量管理，卖家现在可在“容量管理器（Capacity Manager）”查看 AWD 容量额度并申请保管预约；新货件的容量上限检查自 2027 年 1 月 7 日起执行，仅适用于美国 AWD。上限检查只针对新建 AWD 货件，不影响已在库库存，但在库库存和在途库存都计入使用量。每个活跃 AWD 卖家按历史使用情况获得额度，“AWD 整托设施”和“AWD 标准设施”分开计算；额度每季度更新、提前 6 周显示，最多可看 14 个月。使用率 =（在库库存体积 + 未完成入库货件体积）÷（额度 + 有效预约容量）。2027 年 1 月 7 日起，新货件若超过该设施类型的总容量将无法创建，可等库存卖掉腾出空间、调整未完成采购单或申请额外容量。预计超额时可申请保管预约：期限 4–26 周、至少提前 3 周，按先到先审、视设施余量批准。",
+    "orig": "아마존 글로벌셀링 코리아 (2026/11/20): “신규 배송에 대한 용량 상한 검사는 2027년 1월 7일부터 시행됩니다. 이번 용량 관리 조정은 미국 AWD에만 적용됩니다.” “용량 상한 검사는 AWD 신규 배송 생성에 적용되며, 이미 보관 중인 재고에는 영향을 주지 않습니다. 다만 보유 재고와 운송 중인 재고는 용량 사용량에 포함됩니다.” “2027년 1월 7일부터 신규 배송이 해당 시설 유형의 AWD 총 용량을 초과하면 그 배송은 생성할 수 없습니다.” “보관 예약은 4~26주 동안 신청할 수 있으며 최소 3주 전에 신청해야 합니다.”",
+    "plain": "这是啥：美国 AWD 大仓不再随便进货了，每个卖家按以前用量分到一个“仓位额度”，2027 年 1 月 7 日起新货件超过额度就建不了。\n跟你有没有关系：只跟用美国 AWD 的卖家有关；只发 FBA 的不受影响。\n你要做的事：用 AWD 的，去容量管理器看两类额度和使用率；1 月要大批进货的，最晚提前 3 周申请保管预约，同时把卖不动的货清出去腾仓位。",
+    "outlook": "主要服务于亚马逊：把 AWD 从先到先得改成按额度分配，好让入库和补货排期可预测、旺季不爆仓；对卖家的好处是排期更稳，代价是灵活性变小。推测：额度按历史用量给，新卖家或增长快的卖家会更依赖付费预约，AWD 正在从“便宜随便放”转向“按计划付费占仓”。相关政策：《美国 AWD 12 月 15 日起可直接退回或销毁库存》《2027 年美国 FBA 费平均每件上调约 0.19 美元》《美国 FBA 新增「预计低库存」提前预警》。",
+    "sourceName": "Amazon Global Selling Korea（亚马逊全球开店韩国官方资讯）",
+    "sourceUrl": "https://sell.amazon.co.kr/update/amazon-new-updates/us-awd-capacity-management"
+  },
+  {
+    "id": "fbm-ssa-auto-transit-2027-04-01",
+    "sourceTier": "A",
+    "verifiedAt": "2026-12-13",
+    "verifyNote": "200；亚马逊全球开店韩国官方站资讯页，页面日期 2026/11/27，原文韩文。美国站即日起至 2027-04-01 为过渡期、所有卖家手动设置的标准配送运输时间升级为自动、之后不能手动设置、升级前 14 天邮件通知、欧洲站同样过渡到 2027 年 4 月、OTDR 保护条件（SSA + 自动处理时间 + Buy Shipping 受保护标签，仅限从美国和中国发货的专业卖家），均与原文一致。欧洲站具体日期原文只写到“2027 年 4 月”。",
+    "title": "自发货运输时间改由系统自动算：美国站 2027 年 4 月 1 日前所有卖家的标准配送运输时间会被强制切换成“配送设置自动化（SSA）”，之后不能再手动设；欧洲站同样 2027 年 4 月前过渡",
+    "regions": [
+      "US",
+      "EU"
+    ],
+    "category": "自发货",
+    "status": "灰度推广",
+    "announced": "2026-11-27",
+    "effective": "2027-04-01",
+    "dateNote": "2026-11-27 为亚马逊韩国官方资讯页发布日期；美国/欧洲 Seller Central 原始公告日期未取得。过渡期内各账户分批升级，升级前 14 天邮件通知；2027-04-01 为美国站过渡期截止日。补录：发布于本轮检索窗口之前。",
+    "zh": "亚马逊全球开店韩国官方资讯（2026-11-27）：配送设置自动化（Shipping Settings Automation, SSA）根据卖家实际使用的物流服务，自动计算从仓库到各买家地址的运输时间，显示更准确的预计送达日。即日起至 2027 年 4 月 1 日为过渡期，美国站所有卖家手动设置的标准配送运输时间将升级为自动运输时间，此后不能再手动设置标准配送运输时间；账户升级前 14 天会收到邮件通知。欧洲站同样过渡到 2027 年 4 月；日本站已于 2026 年 10 月 20 日起对标准配送默认启用 SSA。同时使用开启 SSA 的配送模板、自动处理时间（AHT）和亚马逊购买配送的“准时送达率受保护”标签时，标准配送订单的延迟不计入准时送达率（OTDR）；该保护目前仅适用于从美国和中国发货的专业卖家。",
+    "orig": "아마존 글로벌셀링 코리아 (2026/11/27): “지금부터 2027년 4월 1일까지는 전환 기간이며, 이 기간에 미국 마켓플레이스에서 모든 셀러가 수동으로 설정한 표준 배송 운송 시간이 자동 운송 시간으로 업그레이드됩니다. 이후에는 표준 배송 운송 시간을 직접 설정할 수 없으며, 계정이 업그레이드되기 14일 전에 이메일 알림을 받습니다. 유럽 마켓플레이스는 2027년 4월까지 같은 전환 기간이 적용되고, 일본 마켓플레이스는 2026년 10월 20일부터 표준 배송에 SSA가 기본 적용되었습니다.” “정시 배송률 보호는 현재 미국과 중국에서 배송하는 프로페셔널 셀러에게만 적용되며”",
+    "plain": "这是啥：自发货订单“路上要走几天”以后由亚马逊按你实际用的快递自动算，美国站 2027 年 4 月 1 日前会把所有人的手动设置强制换掉，欧洲站也差不多同时。\n跟你有没有关系：做美国或欧洲自发货（FBM）的都会被切换；纯 FBA 不受影响。\n你要做的事：有自发货的，别等被强制切换，现在就在配送模板里开 SSA，再配合自动处理时间和 Buy Shipping 买标签，这样送晚了也不扣准时送达率；收到切换邮件后检查前台送达日是否合理。",
+    "outlook": "服务于消费者和亚马逊：送达日承诺更准，买家体验更好，亚马逊也能统一控制配送承诺。卖家用全套 SSA+AHT+Buy Shipping 可以换来准时送达率保护，算是交换条件。推测：手动设置取消后，送达日更多由亚马逊的数据决定，物流慢的卖家前台显示的送达时间会变长、可能影响转化。相关政策：《自发货处理时间、黄金购物车资格门、变体向导下线》《美国自发货：企业买家营业时间送达率须达 90%》《欧洲自发货：准时送达率与企业营业时间送达率须达 90%》《加拿大自发货可设「卖家自定义休息日」》。",
+    "sourceName": "Amazon Global Selling Korea（亚马逊全球开店韩国官方资讯）",
+    "sourceUrl": "https://sell.amazon.co.kr/update/amazon-new-updates/fbm-shipping-settings-automation"
+  },
+  {
     "id": "us-ai-enabled-toys-pre-approval-2026-12-03",
     "sourceTier": "A",
     "verifiedAt": "2026-12-12",
@@ -605,8 +669,8 @@
   {
     "id": "ca-fbm-seller-holidays-2026-11-20",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-30",
-    "verifyNote": "200；Seller Central 加拿大论坛官方帖可打开（curl 获取 __NEXT_DATA__，createdAt 2026-11-19T18:47:23Z）。自定义休息日、不用假期模式、链接仍展示、送达日期自动调整、FBM 订单报告新增备货/运输时间列，与原文一致。事实修正 0。",
+    "verifiedAt": "2026-12-13",
+    "verifyNote": "2026-12-13 复查：HTTP 200，页面可打开，引文与关键数字（日期/金额/比例）与原文一致，无需修正。｜上次：200；Seller Central 加拿大论坛官方帖可打开（curl 获取 __NEXT_DATA__，createdAt 2026-11-19T18:47:23Z）。自定义休息日、不用假期模式、链接仍展示、送达日期自动调整、FBM 订单报告新增备货/运输时间列，与原文一致。事实修正 0。",
     "title": "加拿大自发货可设「卖家自定义休息日」：不用开假期模式，链接照常在售，发货和送达日自动顺延",
     "regions": [
       "CA"
@@ -904,8 +968,8 @@
   {
     "id": "us-fba-estimated-lead-times-2026-11",
     "sourceTier": "C",
-    "verifiedAt": "2026-11-30",
-    "verifyNote": "200；SellersAskSellers 转贴仍可打开。今日检索 Seller Central / sellingpartners / sell.amazon.com 仍未找到对应官方公开页，保留 C 级。关键限定（美国、Manage Shipments、直发/AWD/GWD 可分拣货件、非保证）与转贴一致，事实修正 0。",
+    "verifiedAt": "2026-12-13",
+    "verifyNote": "2026-12-13 复查：HTTP 200，页面可打开，引文与关键数字（日期/金额/比例）与原文一致，无需修正。｜上次：200；SellersAskSellers 转贴仍可打开。今日检索 Seller Central / sellingpartners / sell.amazon.com 仍未找到对应官方公开页，保留 C 级。关键限定（美国、Manage Shipments、直发/AWD/GWD 可分拣货件、非保证）与转贴一致，事实修正 0。",
     "title": "美国 FBA 货件开始显示「预计入仓时长」：11 月起在 Manage Shipments 里看货多久能上架、拿到 Prime（逐步开放）",
     "regions": [
       "US"
@@ -1681,8 +1745,8 @@
     "sourceName": "Amazon Seller Forums（US）：New business hour delivery requirement for seller-fulfilled shipments",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/57222b70-40df-4574-aa0f-9f815c197987",
     "sourceTier": "B",
-    "verifiedAt": "2026-11-30",
-    "verifyNote": "200；美国论坛官方帖可达（标题 New business hour delivery requirement for seller-fulfilled shipments）。90% 营业时间送达率、9/30 起考核、10/30 起可能对企业买家下架、FBA 不受影响、三件套保证达标，与原文一致。事实修正 0。"
+    "verifiedAt": "2026-12-13",
+    "verifyNote": "2026-12-13 复查：HTTP 200，页面可打开，引文与关键数字（日期/金额/比例）与原文一致，无需修正。｜上次：200；美国论坛官方帖可达（标题 New business hour delivery requirement for seller-fulfilled shipments）。90% 营业时间送达率、9/30 起考核、10/30 起可能对企业买家下架、FBA 不受影响、三件套保证达标，与原文一致。事实修正 0。"
   },
   {
     "id": "li-device-tic-2026-09-30",
@@ -2161,8 +2225,8 @@
     "sourceName": "Amazon Selling Partners：2024 年美国推荐费与 FBA 费用",
     "sourceUrl": "https://sellingpartners.aboutamazon.com/Update%20to%20US%20referral%20and%20Fulfillment%20by%20Amazon%20fees",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-30",
-    "verifyNote": "200；sellingpartners 2024 费用页可达（与履约费下调等同页）。入库配置费自 2024-03-01 起适用、收货后 45 天收取，平均标准件 $0.27、大件 $1.58，与原文一致。事实修正 0。"
+    "verifiedAt": "2026-12-13",
+    "verifyNote": "2026-12-13 复查：HTTP 200，页面可打开，引文与关键数字（日期/金额/比例）与原文一致，无需修正。｜上次：200；sellingpartners 2024 费用页可达（与履约费下调等同页）。入库配置费自 2024-03-01 起适用、收货后 45 天收取，平均标准件 $0.27、大件 $1.58，与原文一致。事实修正 0。"
   },
   {
     "id": "us-low-inventory-2024",
@@ -2221,8 +2285,8 @@
     "sourceName": "Amazon Selling Partners：2024 年美国推荐费与 FBA 费用",
     "sourceUrl": "https://sellingpartners.aboutamazon.com/Update%20to%20US%20referral%20and%20Fulfillment%20by%20Amazon%20fees",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-30",
-    "verifyNote": "200；sellingpartners 2024 费用页可达。标准件履约费平均降 $0.20、大件降 $0.61、自 2024-04-15 起，低于 $10 商品继续每件 $0.77 折扣，与原文一致。事实修正 0。"
+    "verifiedAt": "2026-12-13",
+    "verifyNote": "2026-12-13 复查：HTTP 200，页面可打开，引文与关键数字（日期/金额/比例）与原文一致，无需修正。｜上次：200；sellingpartners 2024 费用页可达。标准件履约费平均降 $0.20、大件降 $0.61、自 2024-04-15 起，低于 $10 商品继续每件 $0.77 折扣，与原文一致。事实修正 0。"
   },
   {
     "id": "us-returns-fee-2024",
@@ -2262,8 +2326,8 @@
     "sourceName": "Amazon Seller Forums：Updated Product Bundling policy for consumables",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/44a087bd-f831-4635-9c46-21a153705af9",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-01",
-    "verifyNote": "200；美国论坛官方帖《Updated Product Bundling policy for consumables》curl 可读。事实修正：zh/orig 原引自第三方转述（且引文把 Effective 写成 Beginning），改为官方原文，并补充“现有捆绑 2024 年 Q4 末才执行、提前 30 天通知”；日期与站点范围（美国）与库内一致。"
+    "verifiedAt": "2026-12-13",
+    "verifyNote": "2026-12-13 复查：HTTP 200，页面可打开，引文与关键数字（日期/金额/比例）与原文一致，无需修正。｜上次：200；美国论坛官方帖《Updated Product Bundling policy for consumables》curl 可读。事实修正：zh/orig 原引自第三方转述（且引文把 Effective 写成 Beginning），改为官方原文，并补充“现有捆绑 2024 年 Q4 末才执行、提前 30 天通知”；日期与站点范围（美国）与库内一致。"
   },
   {
     "id": "us-fees-2025",
@@ -2283,8 +2347,8 @@
     "sourceName": "Amazon Selling Partners：2025 年美国推荐费与 FBA 费用",
     "sourceUrl": "https://sellingpartners.aboutamazon.com/update-to-us-referral-and-fulfillment-by-amazon-fees-for-2025",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-30",
-    "verifyNote": "200；sellingpartners 2025 费用页可达。不提高美国推荐费和 FBA 费、不新增费种、大件最少分仓入库配置费平均每件降 $0.58（2025-01-15）、新选品计划新父 ASIN 在 2024-12-01 至 2025-03-31 货件前 100 件免入库配置费，与原文一致。事实修正 0。"
+    "verifiedAt": "2026-12-13",
+    "verifyNote": "2026-12-13 复查：HTTP 200，页面可打开，引文与关键数字（日期/金额/比例）与原文一致，无需修正。｜上次：200；sellingpartners 2025 费用页可达。不提高美国推荐费和 FBA 费、不新增费种、大件最少分仓入库配置费平均每件降 $0.58（2025-01-15）、新选品计划新父 ASIN 在 2024-12-01 至 2025-03-31 货件前 100 件免入库配置费，与原文一致。事实修正 0。"
   },
   {
     "id": "us-fees-2026",
@@ -2304,8 +2368,8 @@
     "sourceName": "Amazon Selling Partners：Update to U.S. Referral and Fulfillment by Amazon fees for 2026（2025-10-15）",
     "sourceUrl": "https://sellingpartners.aboutamazon.com/update-to-u-s-referral-and-fulfillment-by-amazon-fees-for-2026",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-30",
-    "verifyNote": "200；sellingpartners 2026 费用页可达。FBA 费平均每件上调约 $0.08、不到均价 0.5%、不新增费种、除非另有说明自 2026-01-15 生效，与原文一致。事实修正 0。"
+    "verifiedAt": "2026-12-13",
+    "verifyNote": "2026-12-13 复查：HTTP 200，页面可打开，引文与关键数字（日期/金额/比例）与原文一致，无需修正。｜上次：200；sellingpartners 2026 费用页可达。FBA 费平均每件上调约 $0.08、不到均价 0.5%、不新增费种、除非另有说明自 2026-01-15 生效，与原文一致。事实修正 0。"
   },
   {
     "id": "us-coupon-cap-2025",
@@ -2495,8 +2559,8 @@
     "sourceName": "Amazon Seller Forums：New requirements for product bundles starting January 11",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/da850a57-839d-4e38-a96f-298dbc450b69",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-01",
-    "verifyNote": "200；美国论坛官方帖《New requirements for product bundles starting January 11》curl 可读，发帖时间北京时间 2026-09-11 01:02。事实修正：zh/orig 原引自第三方（Seller Essentials）转述，改为直接引用官方帖原文，announced 由 2026-09-14 改为 2026-09-11；2027-01-11 生效、例外与下架规则与库内一致。"
+    "verifiedAt": "2026-12-13",
+    "verifyNote": "2026-12-13 复查：HTTP 200，页面可打开，引文与关键数字（日期/金额/比例）与原文一致，无需修正。｜上次：200；美国论坛官方帖《New requirements for product bundles starting January 11》curl 可读，发帖时间北京时间 2026-09-11 01:02。事实修正：zh/orig 原引自第三方（Seller Essentials）转述，改为直接引用官方帖原文，announced 由 2026-09-14 改为 2026-09-11；2027-01-11 生效、例外与下架规则与库内一致。"
   },
   {
     "id": "listing-protection-2026",
@@ -2663,8 +2727,8 @@
     "sourceName": "奥地利财政部包裹税说明",
     "sourceUrl": "https://www.bmf.gv.at/en/topics/taxation/parcel_delivery_tax_overview_and_faq.html",
     "sourceTier": "A",
-    "verifiedAt": "2026-11-30",
-    "verifyNote": "200；奥地利 BMF 官方页可打开（Parcel Delivery Tax: Overview and FAQs）。2026-10-01 起每包裹 €2.00（也可改按每单）、经平台成交由平台承担、仅 B2C，与库内一致。€2.40（含 20% 增值税）仍为顾客端报道金额，官方页未写此数。事实修正 0。"
+    "verifiedAt": "2026-12-13",
+    "verifyNote": "2026-12-13 复查：HTTP 200，页面可打开，引文与关键数字（日期/金额/比例）与原文一致，无需修正。｜上次：200；奥地利 BMF 官方页可打开（Parcel Delivery Tax: Overview and FAQs）。2026-10-01 起每包裹 €2.00（也可改按每单）、经平台成交由平台承担、仅 B2C，与库内一致。€2.40（含 20% 增值税）仍为顾客端报道金额，官方页未写此数。事实修正 0。"
   },
   {
     "id": "fba-meltable-2026-08-31",

@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-13",
+    "status": "完成",
+    "finishedAt": "2026-12-13 06:14",
+    "summary": "检索 2026-12-05–2026-12-13：Seller Central 美/加/墨/英/德/法/意/西/荷/波/瑞/比/爱公告论坛（curl 获取 __NEXT_DATA__，13 站全部取到）：自上轮以来无新官方帖，最新仍为 12-10 的帖子（已入库）。官方帮助页《Changes to program policies》美/加/墨/英/德/法及 sellercentral-europe 与昨日无变化；SP-API changelog 最新仍为 12 月 Listing 属性更新（已入库）；sellingpartners / About Amazon / press / Ads What's new / Marketplace Pulse 未见新的官方卖家政策。新入库 3 件：① 美国 AWD 12 月 15 日起开放库存退回与销毁（C 级，官方原文未找到，Broadi/DIGSOHO/Niceggie 三家一致）；② 美国 AWD 2027-01-07 起按容量额度卡新货件（A 级，亚马逊全球开店韩国官方资讯 11-20，补录）；③ 美/欧自发货运输时间 2027 年 4 月前强制切换为配送设置自动化 SSA（A 级，韩国官方资讯 11-27，补录）。线索未入库：美国法院支持 CPSC 要求亚马逊召回 40 万件 FBA 危险品的裁定（11-25，监管诉讼，非卖家政策变更）；西班牙站 12 月 24 日前更新 VIES 有效 VAT 号（仍仅第三方转述）；新品加速器、评论请求广告等已有条目覆盖或属工具介绍。状态自动更新 0 条。轮换复查 10 条（verifiedAt 最旧优先：at-parcel-tax-2026-10-01, ca-fbm-seller-holidays-2026-11-20, us-fba-estimated-lead-times-2026-11, us-fbm-business-hour-2026, us-fees-2025, us-fees-2026, us-fulfillment-cut-2024, us-inbound-placement-2024, bundles-2027, bundles-consumable-2024），失效 0，修正 0（全部 HTTP 200，引文与关键数字一致）。",
+    "addedCount": 3,
+    "items": [
+      {
+        "id": "us-awd-removal-disposal-2026-12-15",
+        "title": "美国 AWD 12 月 15 日起可直接退回或销毁库存：销毁到 2027 年 2 月 28 日免费、3 月 1 日起每箱 4.80 美元；退回的出库处理费 2027 年 2 月 1 日起每箱 1.55 美元，运费另算"
+      },
+      {
+        "id": "us-awd-capacity-limits-2027-01-07",
+        "title": "美国 AWD 2027 年 1 月 7 日起按容量额度卡新货件：额度分“整托设施”和“标准设施”两类，超过总容量的新货件建不了；可提前至少 3 周申请 4–26 周的保管预约"
+      },
+      {
+        "id": "fbm-ssa-auto-transit-2027-04-01",
+        "title": "自发货运输时间改由系统自动算：美国站 2027 年 4 月 1 日前所有卖家的标准配送运输时间会被强制切换成“配送设置自动化（SSA）”，之后不能再手动设；欧洲站同样 2027 年 4 月前过渡"
+      }
+    ]
+  },
+  {
     "date": "2026-12-12",
     "status": "完成",
     "finishedAt": "2026-12-12 06:09",

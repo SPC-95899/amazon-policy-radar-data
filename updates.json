@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-14",
+    "status": "完成",
+    "finishedAt": "2026-12-14 06:11",
+    "summary": "检索 2026-12-06–2026-12-14：Seller Central 美/加/墨/英/德/法/意/西/荷/波/瑞/比/爱公告论坛（curl 获取 __NEXT_DATA__，13 站全部取到）：自上轮以来无新官方帖，最新仍为 12-10 的帖子（已入库）。官方帮助页《Changes to program policies》美/加/墨/英/德/法及 sellercentral-europe 与昨日相比仅页面语言差异，无新增带日期条目；sellingpartners / About Amazon / press / Ads What's new / SP-API changelog / sell.amazon.com 定价页与昨日无实质变化。新入库 2 件：① 美国 2027 FBA 超大件费率更正（亚马逊 12-10 卖家通知；A 级，美国帮助页《2027 US FBA fulfillment fee changes》已核对：大号超大件 2027-01-15 起比 11-05 公布的低，小号/中号超大件 2027-02-17 起比 11-05 公布的高，2-16 前仍按原低价）；② 美国海关 CSMS #70652318（12-11）外国进口商（IOR）新规起步期灵活执行（A 级：2027-01-05 照常生效，ACE 到 2027-05-05 只警告不拒收；外国 IOR 暂可用 CTPAT certified 报关行，申请截止日待公布）。线索未入库：Amazon Ads 旧版广告报表页关闭（官方页 11 月已改为 2027-01-31，公告在本窗口前，第三方所述只读日期 12-17/1-18 不一致，官方页未直接取得）；部分卖家需在 12 月 22 日前为牧田/微软/联想/大疆补交供应链文件（仍只有第三方报道，客服称可能误发）；FedEx/UPS 2027 年调价（承运商，非亚马逊政策）；欧盟《欧洲产品法》提案（12-10，仅提案）、Omnibus IV 理事会通过（12-11，数字化合规文件，非直接卖家义务）、欧盟包装授权代表规则暂停至 2032 年（12-01 临时协议，在窗口前且未正式通过）；USTR 延长 301 关税豁免至 2027-01-09（12-04，在窗口前）。状态自动更新 1 条（sp-api-listing-attrs-2026-12-14 → 已生效）。轮换复查 10 条（verifiedAt 最旧优先：ca-fees-2026, commingle, de-awd-without-pan-eu-2026-11-20, eu-epr-pay-on-behalf-fee-billing-2026-12, eu-ioss-150-threshold-removal-2028-07-01, eu-uk-premium-shipping-opt-in-2026-11-21, mx-customs-valuation-reform-2027-01-01, sp-api-ivp-eu-jp-ca-2026-10-29, sp-api-settlement-report-v1-removal-2026-11-11, us-fba-projected-low-stock-alerts-2026-11-30），失效 0，修正 0；其中墨西哥 DOF 页本机 curl 超时，改用 WebFetch 取得 200 并核对一致。",
+    "addedCount": 2,
+    "items": [
+      {
+        "id": "us-fba-oversize-fee-correction-2027-02-17",
+        "title": "美国 2027 FBA 超大件费用更正：大号超大件 1 月 15 日起比原先公布的便宜；小号、中号超大件 2 月 17 日起比原先公布的贵（2 月 16 日前仍按 11 月 5 日公布的低价收）"
+      },
+      {
+        "id": "us-cbp-foreign-ior-phased-enforcement-2027-05-05",
+        "title": "美国海关给外国进口商（IOR）新规留缓冲：2027 年 1 月 5 日照常生效，但到 2027 年 5 月 5 日前系统对不合规报关只发警告、不直接拒收；外国 IOR 暂时也能用 CTPAT「已认证（certified）」的报关行"
+      }
+    ]
+  },
+  {
     "date": "2026-12-13",
     "status": "完成",
     "finishedAt": "2026-12-13 06:14",

@@ -1,5 +1,47 @@
 [
   {
+    "id": "us-fba-oversize-fee-correction-2027-02-17",
+    "sourceTier": "A",
+    "verifiedAt": "2026-12-14",
+    "verifyNote": "200；美国 Seller Central 帮助页《2027 US FBA fulfillment fee changes》（GABBX6GZPA8MSZGW，headless Chrome 渲染）已核对：页首写明超大件费率卡已更正；正文写明大号超大件更正费率 2027-01-15 生效、小号/中号超大件 2027-02-17 生效、2027-02-16 前仍按 11 月 5 日公布的较低费率；本条所列小号/中号/大号超大件费率与“显示器”示例金额均摘自该页（不含燃油与物流附加费，不含服装）。帮助页未写更正发布日期；2026-12-10 来自亚马逊卖家通知《Corrected 2027 US FBA oversize fees》（第三方论坛 SellersAskSellers 12-10 转贴全文、EcomGuru 12-11 报道），“三档更正后平均费用仍低于 2026 年”一句也只见于该通知转贴，帮助页未直接写。",
+    "title": "美国 2027 FBA 超大件费用更正：大号超大件 1 月 15 日起比原先公布的便宜；小号、中号超大件 2 月 17 日起比原先公布的贵（2 月 16 日前仍按 11 月 5 日公布的低价收）",
+    "regions": [
+      "US"
+    ],
+    "category": "费用",
+    "status": "即将生效",
+    "announced": "2026-12-10",
+    "effective": "2027-01-15",
+    "dateNote": "亚马逊卖家通知《Corrected 2027 US FBA oversize fees》日期为 2026-12-10（美国时间）。大号超大件更正费率 2027-01-15 起生效；小号、中号超大件更正费率 2027-02-17 起生效，2027-01-15 至 2027-02-16 仍按 2026-11-05 公布的较低费率。其他 2027 费用不变。",
+    "zh": "亚马逊 2026 年 12 月 10 日通知卖家：11 月 5 日年度费用公告里的 FBA 超大件（oversize）费率写错了，小号、中号、大号超大件的费率没有反映原本打算的收费结构，已在帮助页《2027 US FBA fulfillment fee changes》里改正。变化：① 大号超大件（large oversize）——2027 年 1 月 15 日起，平均履约费比 11 月 5 日公布的低；② 小号、中号超大件（small / medium oversize）——2027 年 2 月 17 日起，平均履约费比 11 月 5 日公布的高；1 月 15 日至 2 月 16 日仍按 11 月 5 日公布的较低费率收。通知称更正后三档平均费用仍低于 2026 年（未含附加费）；本次只改这三档，其他费用不变。帮助页非旺季费率（不含服装，不含燃油与物流附加费）：小号超大件（0–50 磅，原 Extra-large 0–50 lb）售价 10–50 美元：1/15–2/16 为 14.22 美元 + 首磅以上每磅 0.28 美元，2/17 起为 30.75 美元 + 每磅 0.05 美元（售价低于 10 美元：13.44 美元+0.28 → 29.97 美元+0.05）；中号超大件（0–70 磅）售价 10–50 美元：28.15 美元 + 51 磅以上每磅 0.56 美元 → 2/17 起 33.21 美元 + 每磅 0.29 美元；大号超大件（0–150 磅）售价 10–50 美元两段均为 38.74 美元 + 71 磅以上每磅 0.72 美元。帮助页示例：一台显示器（54×34×3.5 英寸，计费重 46–47 磅，售价 10–50 美元）2026 年非旺季 43.81 美元，2027-01-15 至 02-16 为 27.10 美元，2027-02-17 起 33.05 美元。可在 Profit Analytics 的「费用变化对比」看板或收入计算器查看对自己商品的影响。",
+    "orig": "Seller Central help, 2027 US FBA fulfillment fee changes: “Fee rate cards for extra-large (oversize) have been corrected.” “The 2027 US FBA extra-large (oversize) fee rates announced on November 5, 2026, have been updated. Compared with the previously announced rates, average fulfillment fees for large oversize products will decrease, while average fulfillment fees for small and medium oversize products will increase.” “Updated large oversize fees will take effect on January 15, 2027, while updated small and medium oversize fees will take effect on February 17, 2027. Through February 16, 2027, you’ll continue to pay the lower rates communicated on November 5 for products in the small and medium oversize tiers, giving you time to plan for the updated rates.” Seller notice “Corrected 2027 US FBA oversize fees” (Dec 10, 2026, as reposted): “After the updated rates take effect, average fulfillment fees for all three tiers will still be lower than in 2026, before applicable surcharges.” “This correction applies only to small, medium, and large oversize fees. All other fees are unchanged.”",
+    "plain": "这是啥：亚马逊承认 11 月公布的 2027 年美国超大件 FBA 费算错了并改正：特别大的“大号超大件”1 月 15 日起比原来说的便宜，“小号、中号超大件”2 月 17 日起比原来说的贵。\n跟你有没有关系：只有卖特别大、特别重的货（超出“大件 bulky”那一档，比如电视、大显示器，大号狗笼、宠物家具也可能落在这档）才有关；普通小件、标准件的费用一点没变。\n你要做的事：打开后台 Profit Analytics 的“费用变化对比”看一眼有没有超大件；有的话用 2 月 17 日起的新费率重算利润，不够赚就提前调价，或趁 2 月 16 日前按低费率多卖一些。",
+    "outlook": "服务于亚马逊：让超大件收费回到它原本打算的结构（大号超大件比 11 月公布的降、小号/中号升），亚马逊说延到 2 月 17 日是给卖家时间规划。按帮助页，小号超大件（售价 10–50 美元）起步价从 14.22 美元变成 30.75 美元。推测：轻一点的超大件受影响最大，部分卖家会改包装尺寸争取落到大件（bulky）档。相关政策：《2027 年美国 FBA 费平均每件上调约 0.19 美元；2 月起仓储并成按库龄一价、低库存费改 28 天供需》《2026 年旺季履约费：10 月 15 日至 1 月 14 日》《FBA 等履约费加收 3.5% 燃油与物流附加费》。",
+    "sourceName": "Amazon Seller Central 帮助：2027 US FBA fulfillment fee changes（超大件费率已更正）",
+    "sourceUrl": "https://sellercentral.amazon.com/help/hub/reference/external/GABBX6GZPA8MSZGW"
+  },
+  {
+    "id": "us-cbp-foreign-ior-phased-enforcement-2027-05-05",
+    "sourceTier": "A",
+    "verifiedAt": "2026-12-14",
+    "verifyNote": "200；CBP 官方 CSMS #70652318（GovDelivery 公告页，2026-12-11 02:54 PM EST 发布）已核对：外国 IOR 暂可用 CTPAT certified 或 validated 的持牌报关行报关、报关行须在 CBP 日后公布的截止日前提交 CTPAT 申请才可享此临时豁免；2027-01-05 起须声明美国/外国 IOR，阶段性执法期内 ACE 到 2027-05-05 只发警告不拒收。截止日期本身尚未公布。",
+    "title": "美国海关给外国进口商（IOR）新规留缓冲：2027 年 1 月 5 日照常生效，但到 2027 年 5 月 5 日前系统对不合规报关只发警告、不直接拒收；外国 IOR 暂时也能用 CTPAT「已认证（certified）」的报关行",
+    "regions": [
+      "US"
+    ],
+    "category": "合规与安全",
+    "status": "即将生效",
+    "announced": "2026-12-11",
+    "effective": "2027-01-05",
+    "dateNote": "CBP 于美国东部时间 2026-12-11 14:54（北京时间 12-12 03:54）发布 CSMS #70652318。规则本身仍于 2027-01-05 生效；ACE 只发警告的阶段性执法期到 2027-05-05。报关行申请 CTPAT 以享受临时豁免的截止日期 CBP 尚未公布。",
+    "zh": "美国海关与边境保护局（CBP）2026 年 12 月 11 日发布 CSMS #70652318，宣布《外国进口商（IOR）强化要求》暂行最终规则（2026-11-06 发布、2027-01-05 生效）起步阶段的灵活安排：① 报关行 CTPAT 临时豁免——外国 IOR 暂时可以用“CTPAT 已认证（certified）”或“CTPAT 已验证（validated）”的持牌报关行报关（原规则要求 validated）；CBP 会另行公布一个合理的截止日期，报关行须在该日期前提交 CTPAT 申请才能享受这项临时豁免。② 阶段性执法——2027 年 1 月 5 日起，进口商仍须在报关时声明自己属于美国 IOR 还是外国 IOR；但在阶段性执法期内，自动化商业环境系统（ACE）到 2027 年 5 月 5 日只会发出警告信息，而不是直接拒收报关单。CBP 表示会继续发布指引和常见问题。",
+    "orig": "CBP CSMS #70652318 (Dec 11, 2026): “CBP is adopting a flexible approach during the initial implementation of this rule to support a smooth transition for the trade community while maintaining supply chain security.” “Foreign importers of record (IORs) will be temporarily permitted to enter goods into the United States using either a CTPAT certified or CTPAT validated licensed customs broker. CBP will establish and publicly announce a reasonable cutoff date by which a broker must submit a CTPAT application to be eligible for this temporary exemption.” “Beginning January 5, 2027, IORs must declare whether they qualify as a U.S. or foreign IOR. During the phased enforcement period, the Automated Commercial Environment (ACE) will generate warning messages until May 5, 2027, instead of rejecting entries.”",
+    "plain": "这是啥：美国海关说，外国进口商新规 1 月 5 日照样开始，但到明年 5 月 5 日前，报关资料不合规时系统先“黄牌警告”，不会直接把报关退回；报关行的认证要求也暂时放宽一点。\n跟你有没有关系：货从中国发到美国 FBA 仓、货代用外国公司当进口商的，都有关系——等于多给了大约 4 个月改正时间，但规则没取消。\n你要做的事：别因为有缓冲就拖，现在就问货代：“我的进口商算美国还是外国？报关行有没有 CTPAT 认证或已在申请？”1 月 5 日起报关单要勾选身份，收到警告马上改，5 月 5 日以后不合规就可能被拒收。",
+    "outlook": "服务于美国政府（海关执法、收税、供应链安全），同时照顾进口商和报关行平稳过渡。推测：5 月 5 日前货代会集中补 CTPAT 申请、调整 IOR 结构，之后执法会明显收紧；报关行申请截止日公布后，没赶上的小报关行可能退出，头程报价可能上浮。相关政策：《美国外国进口商（IOR）新规落地：2027 年 1 月 5 日起须自己通过 CTPAT 认证，或指定 CTPAT 认证报关行报关》《美国海关用户费 10 月 1 日起上调：商品处理费每票最低 $33.58→$34.58、最高 $651.50→$670.86，非正式入境费也小涨——往美国进口货物的卖家留意报关费用》《美国高销量卖家 INFORM 消费者法信息核验》。",
+    "sourceName": "U.S. Customs and Border Protection：CSMS #70652318 – Flexibility for Initial Implementation of the IFR for Heightened Requirements for Foreign Importers of Record（2026-12-11）",
+    "sourceUrl": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/436119e"
+  },
+  {
     "id": "us-awd-removal-disposal-2026-12-15",
     "sourceTier": "C",
     "verifiedAt": "2026-12-13",
@@ -218,7 +260,7 @@
       "EU"
     ],
     "category": "Listing与目录",
-    "status": "即将生效",
+    "status": "已生效",
     "announced": "2026-12-09",
     "effective": "2026-12-14",
     "dateNote": "官方 changelog 标注 2026-12-09 发布，2026-12-14 生效。原文写 across Amazon stores；官方元数据变更清单尚未补上 12 月这一行，具体站点未在该清单核实。",
@@ -435,8 +477,8 @@
   {
     "id": "us-fba-projected-low-stock-alerts-2026-11-30",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-01",
-    "verifyNote": "200；美国卖家论坛官方公告帖《Get early alerts for inventory projected to go low stock》curl 取 __NEXT_DATA__ 可读，发帖时间北京时间 2026-12-01 01:03，正文写 Effective November 30, 2026、预测窗口 42 天、四类原因、三个提醒位置、No action is required；帮助页《Minimum Inventory Level overview》未单独核对。",
+    "verifiedAt": "2026-12-14",
+    "verifyNote": "200；美国卖家论坛官方公告帖《Get early alerts for inventory projected to go low stock》curl 取 __NEXT_DATA__ 可读，发帖时间北京时间 2026-12-01 01:03，正文写 Effective November 30, 2026、预测窗口 42 天、四类原因、三个提醒位置、No action is required；帮助页《Minimum Inventory Level overview》未单独核对。 2026-12-14 复查：200；页面可打开（论坛 __NEXT_DATA__），orig 引文与关键数字/日期与原文一致；事实修正 0。",
     "title": "美国 FBA 新增「预计低库存」提前预警：11 月 30 日起，健康库存若预计 42 天内跌破建议最低库存，系统会提前标出哪天不够、为什么",
     "regions": [
       "US"
@@ -456,8 +498,8 @@
   {
     "id": "mx-customs-valuation-reform-2027-01-01",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-01",
-    "verifyNote": "200；墨西哥官方公报 DOF 2026-10-23《DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Aduanera》页面 curl 可读：第一过渡条款 2027-01-01 生效；申报价低于相同或类似商品成交价时海关“依职权启动核查”；预防性扣押适用的商品、比例和程序须由海关主管部门最迟 2026-12-31 在 DOF 公布；差额 <20% 可用现金押金或海关担保账户替换扣押、≥20% 只能用现金押金。墨西哥站卖家论坛官方帖《Revisar las declaraciones aduaneras de México antes del 1 de enero de 2027》（北京时间 2026-11-30 18:17）同样可读，“取消原 50% 差额扣押门槛”一句仅据亚马逊帖，未在 DOF 正文逐条核对旧条文。",
+    "verifiedAt": "2026-12-14",
+    "verifyNote": "200；墨西哥官方公报 DOF 2026-10-23《DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Aduanera》页面 curl 可读：第一过渡条款 2027-01-01 生效；申报价低于相同或类似商品成交价时海关“依职权启动核查”；预防性扣押适用的商品、比例和程序须由海关主管部门最迟 2026-12-31 在 DOF 公布；差额 <20% 可用现金押金或海关担保账户替换扣押、≥20% 只能用现金押金。墨西哥站卖家论坛官方帖《Revisar las declaraciones aduaneras de México antes del 1 de enero de 2027》（北京时间 2026-11-30 18:17）同样可读，“取消原 50% 差额扣押门槛”一句仅据亚马逊帖，未在 DOF 正文逐条核对旧条文。 2026-12-14 复查：DOF 页从本机 curl 超时（000），改用 WebFetch 取得 200，法令正文第 144 条 XII、过渡条款“1 de enero de 2027”及“a más tardar el 31 de diciembre de 2026”与库内引文一致；事实修正 0。",
     "title": "墨西哥海关 2027 年 1 月 1 日起严查低报货值：申报价低于同类商品成交价就会被核查，可能被查验、延误甚至扣货（亚马逊提醒年前自查报关单）",
     "regions": [
       "MX"
@@ -477,8 +519,8 @@
   {
     "id": "eu-epr-pay-on-behalf-fee-billing-2026-12",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-01",
-    "verifyNote": "200；法国站卖家论坛官方公告帖《Mise à jour de la facturation des frais du service REP : nous payons en votre nom》curl 取 __NEXT_DATA__ 可读（北京时间 2026-12-01 05:40），西班牙、意大利、比利时站同时间发布同内容帖；写明 2026 年 12 月起分阶段推行、上线前会通知、费用仍为每个 EPR 类别每年 25 欧元、不再为服务费预留储备金、服务费与生态费分开开票。具体到每个账户的生效日未公布。",
+    "verifiedAt": "2026-12-14",
+    "verifyNote": "200；法国站卖家论坛官方公告帖《Mise à jour de la facturation des frais du service REP : nous payons en votre nom》curl 取 __NEXT_DATA__ 可读（北京时间 2026-12-01 05:40），西班牙、意大利、比利时站同时间发布同内容帖；写明 2026 年 12 月起分阶段推行、上线前会通知、费用仍为每个 EPR 类别每年 25 欧元、不再为服务费预留储备金、服务费与生态费分开开票。具体到每个账户的生效日未公布。 2026-12-14 复查：200；页面可打开（论坛 __NEXT_DATA__），orig 引文与关键数字/日期与原文一致；事实修正 0。",
     "title": "法国、西班牙、意大利、比利时 EPR「亚马逊代缴」服务费改扣法：12 月起分批改为报名后 30 天内直接从卖家账户扣，不再预留储备金（仍是每类每年 25 欧元）",
     "regions": [
       "EU"
@@ -625,8 +667,8 @@
   {
     "id": "eu-uk-premium-shipping-opt-in-2026-11-21",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-01",
-    "verifyNote": "200；英国论坛官方帖《Enrol for Premium Shipping Options in Seller Central》curl 可读，英/德/法/意/西新达标卖家改为自行开通等引文与库内一致；事实修正 0。",
+    "verifiedAt": "2026-12-14",
+    "verifyNote": "200；英国论坛官方帖《Enrol for Premium Shipping Options in Seller Central》curl 可读，英/德/法/意/西新达标卖家改为自行开通等引文与库内一致；事实修正 0。 2026-12-14 复查：200；页面可打开（论坛 __NEXT_DATA__），orig 引文与关键数字/日期与原文一致；事实修正 0。",
     "title": "英国和欧洲四国「优质配送选项」改为自行开通：新达标卖家不再自动开通，须在账户状况里报名（英/德/法/意/西）",
     "regions": [
       "UK",
@@ -647,8 +689,8 @@
   {
     "id": "de-awd-without-pan-eu-2026-11-20",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-01",
-    "verifyNote": "200；英国论坛官方帖《Your products listed in Germany no longer need Pan-EU FBA enrolment for AWD》curl 可读，引文与库内一致；事实修正 0。",
+    "verifiedAt": "2026-12-14",
+    "verifyNote": "200；英国论坛官方帖《Your products listed in Germany no longer need Pan-EU FBA enrolment for AWD》curl 可读，引文与库内一致；事实修正 0。 2026-12-14 复查：200；页面可打开（论坛 __NEXT_DATA__），orig 引文与关键数字/日期与原文一致；事实修正 0。",
     "title": "德国站商品入 AWD 不再要求先报名泛欧 FBA：没加入 Pan-EU 也能把德国在售商品大宗存进 AWD，再自动补到 FBA",
     "regions": [
       "EU",
@@ -905,8 +947,8 @@
   {
     "id": "eu-ioss-150-threshold-removal-2028-07-01",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-01",
-    "verifyNote": "200；欧盟委员会税务与海关总司新闻页（2026-11-09）curl 可打开，理事会就取消 IOSS €150 门槛达成一致、2028-07-01 起适用等引文与库内一致；事实修正 0。",
+    "verifiedAt": "2026-12-14",
+    "verifyNote": "200；欧盟委员会税务与海关总司新闻页（2026-11-09）curl 可打开，理事会就取消 IOSS €150 门槛达成一致、2028-07-01 起适用等引文与库内一致；事实修正 0。 2026-12-14 复查：200；页面可打开（官方页），orig 引文与关键数字/日期与原文一致；事实修正 0。",
     "title": "欧盟计划取消进口一站式申报（IOSS）€150 上限：2028 年 7 月起，从欧盟外卖给欧盟消费者的货不论多贵，都由亚马逊等平台代收增值税（成员国已达成一致，尚未正式通过）",
     "regions": [
       "EU"
@@ -926,8 +968,8 @@
   {
     "id": "sp-api-settlement-report-v1-removal-2026-11-11",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-01",
-    "verifyNote": "200；SP-API changelog 官方页（2026-03-09 发布）curl 可读，2026-11-11 下线 XML 与旧版 Flat File 结算报告、改用 Flat File V2、适用所有站点与库内一致；事实修正 0。",
+    "verifiedAt": "2026-12-14",
+    "verifyNote": "200；SP-API changelog 官方页（2026-03-09 发布）curl 可读，2026-11-11 下线 XML 与旧版 Flat File 结算报告、改用 Flat File V2、适用所有站点与库内一致；事实修正 0。 2026-12-14 复查：200；页面可打开（官方页），orig 引文与关键数字/日期与原文一致；事实修正 0。",
     "title": "旧版结算报告 11 月 11 日起下线：XML 结算报告和旧版 Flat File 结算报告停用，统一改用 Flat File V2（所有站点）",
     "regions": [
       "GLOBAL"
@@ -1094,8 +1136,8 @@
   {
     "id": "sp-api-ivp-eu-jp-ca-2026-10-29",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-01",
-    "verifyNote": "200；SP-API changelog 官方页（2026-10-28 发布）curl 可读，2026-10-29 起 Listings Items API 接受 IVP 受众值、7 个站点、需加入 IVP 计划等与库内一致；事实修正 0。",
+    "verifiedAt": "2026-12-14",
+    "verifyNote": "200；SP-API changelog 官方页（2026-10-28 发布）curl 可读，2026-10-29 起 Listings Items API 接受 IVP 受众值、7 个站点、需加入 IVP 计划等与库内一致；事实修正 0。 2026-12-14 复查：200；页面可打开（官方页），orig 引文与关键数字/日期与原文一致；事实修正 0。",
     "title": "企业购行业垂直定价（IVP）扩到加/欧/日：10 月 29 日起可用 API 按教育/医疗/政府等行业设 B2B 价",
     "regions": [
       "CA",
@@ -2142,8 +2184,8 @@
     "sourceName": "Amazon Seller Forums：Commingling practices will end effective March 31, 2026",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/106d0747-e5c6-44d8-86f3-7669f11238fe",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-01",
-    "verifyNote": "200；美国论坛官方帖《Commingling practices will end effective March 31, 2026》curl 可读。事实修正：zh/orig 原引自第三方追踪页，改为直接引用官方帖原文；announced 按官方帖北京时间由 2025-12-08 改为 2025-12-09；3/31 生效与条码规则与库内一致。",
+    "verifiedAt": "2026-12-14",
+    "verifyNote": "200；美国论坛官方帖《Commingling practices will end effective March 31, 2026》curl 可读。事实修正：zh/orig 原引自第三方追踪页，改为直接引用官方帖原文；announced 按官方帖北京时间由 2025-12-08 改为 2025-12-09；3/31 生效与条码规则与库内一致。 2026-12-14 复查：200；页面可打开（论坛 __NEXT_DATA__），orig 引文与关键数字/日期与原文一致；事实修正 0。",
     "dateNote": "美国论坛官方帖北京时间 2025-12-09 02:12 发布（美国时间 12-08），2026-03-31 及之后发出的库存适用新规则。"
   },
   {
@@ -2410,8 +2452,8 @@
     "sourceName": "Amazon.ca 卖家论坛官方公告（News_Amazon）：2026 Updates to Canada referral and Fulfilment by Amazon fees",
     "sourceUrl": "https://sellercentral.amazon.ca/seller-forums/discussions/t/a9383e96-87ef-484e-bbe7-cc07584331bb",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-01",
-    "verifyNote": "200；加拿大论坛 News_Amazon 官方帖《2026 Updates to Canada referral and Fulfilment by Amazon fees》curl 可读，发帖时间北京时间 2025-10-16。事实修正：announced 由 2025-11-05 改为 2025-10-16；orig 中 MCF 2026-01-15 一句并不在论坛帖内，改标为来自此前核对的费用帮助页（本次未重新打开）。不上调费率、优惠券封顶 CAD 500、清算 15% 推荐费加处理费 CAD 0.25–1.90（超 5 kg 每公斤加 CAD 0.20）与库内一致。"
+    "verifiedAt": "2026-12-14",
+    "verifyNote": "200；加拿大论坛 News_Amazon 官方帖《2026 Updates to Canada referral and Fulfilment by Amazon fees》curl 可读，发帖时间北京时间 2025-10-16。事实修正：announced 由 2025-11-05 改为 2025-10-16；orig 中 MCF 2026-01-15 一句并不在论坛帖内，改标为来自此前核对的费用帮助页（本次未重新打开）。不上调费率、优惠券封顶 CAD 500、清算 15% 推荐费加处理费 CAD 0.25–1.90（超 5 kg 每公斤加 CAD 0.20）与库内一致。 2026-12-14 复查：200；加拿大论坛官方帖可打开，“no increases”、2025-11-05、优惠券费上限 CAD 500 与原文一致（MCF 2026-01-15 引文来自帮助页，前次已核）；事实修正 0。"
   },
   {
     "id": "peak-fees-2026",

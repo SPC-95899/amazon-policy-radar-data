@@ -1,5 +1,89 @@
 [
   {
+    "id": "us-fba-multi-unit-fee-discount-2027-01-15",
+    "sourceTier": "A",
+    "verifiedAt": "2026-12-17",
+    "verifyNote": "200；美国 Seller Central 帮助页《FBA Multi-unit fulfillment fee discount》（G3CSP9ZZELUPETQS，headless Chrome 渲染）已核对：2027-01-15 起同一 ASIN 多件订单、比单件标准价至少便宜 5%（须通过虚拟多件装、配送中心整箱、数量折扣或买 X 送 Y 创建）可减 FBA 履约费，仅限标准件（大件/超大件不适用），企业购原有多件折扣同日结束；本条所列每件减免金额摘自该页表格。帮助页《Quantity discounts》（GMCGQQ62T7H5X5L4）写明 2027-01-15 起普通买家可见数量折扣。公告日期来自美国论坛 News_Amazon 帖《Save on FBA fees with expanded quantity discounts》（createdAt 2026-12-15T21:32:35Z，北京时间 2026-12-16 05:32），“平均每件减 0.61 美元”“2026 年企业购带数量折扣商品销售增速约为不带的 2.9 倍”只见于论坛帖。SP-API 2026-12-16 版本说明：Listings Items API 的 quantity_discount_plan 现可用于 ALL（面向所有买家）受众。",
+    "title": "美国 2027 年 1 月 15 日起数量折扣对所有买家开放：同一商品多件下单、比单件价便宜至少 5%，FBA 配送费每件平均少约 0.61 美元（仅标准件）",
+    "regions": [
+      "US"
+    ],
+    "category": "费用",
+    "status": "即将生效",
+    "announced": "2026-12-16",
+    "effective": "2027-01-15",
+    "dateNote": "美国论坛帖 2026-12-15T21:32:35Z（北京时间 2026-12-16 05:32）发布；数量折扣对普通买家可见及新的多件履约费折扣均自 2027-01-15 起；用 Automate Pricing 设的数量折扣 2027 年第一季度才扩到普通买家（具体时间待通知）。",
+    "zh": "亚马逊美国卖家论坛 News_Amazon（北京时间 2026-12-16）：2027 年 1 月 15 日起，数量折扣（quantity discounts，如“买 2 件 95 折、10 件以上更便宜”）不再只给企业购（Amazon Business）买家，可以给所有美国买家看；之后不能再设“只给企业买家”的数量折扣（想按行业给企业买家单独价可用行业垂直定价 IVP）。同时推出新的「FBA 多件配送费折扣」：同一 ASIN 一单买多件、且价格比单件标准价至少低 5% 的标准件订单，每件 FBA 履约费自动减免，平均约 0.61 美元/件；多件报价须通过数量折扣、虚拟多件装（virtual multipack）、配送中心整箱（distribution center case pack）或「买 X 送 Y」促销创建。它取代现有的企业购多件配送费折扣（企业购报价今后也要满足 5% 要求，平均折扣比现在更大）；企业购大宗订单推荐费折扣继续，资格有更新。帮助页减免表（每件）：小号标准件 2 盎司以下，买 2 件减 0.35 美元、3 件 0.38、4–9 件 0.53、10–24 件 0.67、25 件以上 0.77 美元；大号标准件 4 盎司以下依次为 0.52/0.61/0.81/0.95/1.04 美元，越重、件数越多减得越多；大件和超大件不适用。已有的企业购数量折扣（通过管理商品、添加商品、批量模板或 SP-API 设置）1 月 15 日起会自动对所有买家可见，不想给普通买家看要在 1 月 15 日前删掉（删除对所有买家生效）；通过 Automate Pricing 设的 2027 年第一季度扩展；属于多件装或多件装变体族的商品，普通买家看不到其数量折扣。",
+    "orig": "News_Amazon (US Seller Forums, Dec 15, 2026 PT): “Starting January 15, 2027, quantity discounts reach more customers and cost less to fulfill: Offer them to every US Amazon customer and pay lower Fulfillment by Amazon (FBA) fulfillment fees on qualifying multi-unit orders.” “Multi-unit orders of eligible standard-size products that are priced at least 5% below the single-unit standard price will get an average fulfillment fee discount of $0.61 per unit.” “This discount applies to all eligible customer orders and replaces the current Amazon Business multi-unit fee discount.” “If you'd rather not show quantity discounts to all customers, remove them before January 15… Quantity discounts can no longer be offered for Amazon Business customers only.” Help page, FBA Multi-unit fulfillment fee discount: “Products in the bulky and oversize size tiers aren't eligible.”",
+    "plain": "这是啥：明年 1 月 15 日起，“买 2 件打 95 折”这类数量折扣所有美国买家都能看到；只要同一个商品一单买多件、比单件便宜至少 5%，亚马逊每件少收你一点 FBA 配送费（平均约 0.61 美元）。\n跟你有没有关系：有，你是美国站 FBA，小件标准件多，像狗项圈这种常被一次买 2 个的货最合适；大件、超大件不享受。\n你要做的事：挑几款复购高、利润够的标准件，在“管理商品”里设“2 件 95 折”这类阶梯试一试；先算清打折后加上省下的配送费还赚不赚；以前给企业买家设过数量折扣、不想让普通买家看到的，1 月 15 日前删掉。",
+    "outlook": "服务于亚马逊和消费者：亚马逊想让买家一单多买几件（一次配送装更多货，单件物流成本更低），把省下的一部分让给卖家；消费者拿到多件优惠。推测：会有更多卖家用“2 件 95 折”抢转化，价格竞争会从单价延伸到多件价；多件折扣可能成为后续活动或流量的考核项（推测）。相关政策：《2027 年美国 FBA 费平均每件上调约 0.19 美元；2 月起仓储并成按库龄一价、低库存费改 28 天供需》《FBA 虚拟多件装：11 月 10 日前审核，11 月 11 日自动上架》《企业购 Business Discount 徽章：单件企业价满 5% 即可展示（美国、加拿大）》《2027 年欧洲站费用调整：1 月 15 日起低价 FBA 扩到更多类目、家纺地毯 20 欧以下佣金 15%→8%、多件装每件少约 €0.44、英国配送费下调，但其他欧洲站（瑞典除外）低价/信封/小包配送费小涨；4 月 1 日起仓储费改按库龄一价》。",
+    "sourceName": "Amazon Seller Central 帮助：FBA Multi-unit fulfillment fee discount（另见美国论坛 News_Amazon《Save on FBA fees with expanded quantity discounts》）",
+    "sourceUrl": "https://sellercentral.amazon.com/help/hub/reference/external/G3CSP9ZZELUPETQS"
+  },
+  {
+    "id": "mx-fees-2027-2027-03-01",
+    "sourceTier": "A",
+    "verifiedAt": "2026-12-17",
+    "verifyNote": "200；墨西哥 Seller Central 帮助页《2027 Amazon.com.mx fee changes》（G201411300，external 路径 headless Chrome 渲染）已核对：两张 FBA 配送费表均写明 2027-03-01 起生效，一张为健康个护、食品、酒类，一张为其他类目；本条示例金额摘自表 2。公告日期来自墨西哥论坛官方帖《Actualizaciones de 2027 sobre las tarifas de México》（createdAt 2026-12-14T15:32:32Z，北京时间 2026-12-14 23:32）；“平均降 5.50 / 5.10 比索”为论坛帖原话。帖子只提 FBA 配送费，未提佣金变化。",
+    "title": "墨西哥站 2027 年 3 月 1 日起降 FBA 配送费：售价 150–999 比索的商品平均每件少约 5.50 比索（健康个护、食品、酒类为 299–999 比索的平均少约 5.10 比索）",
+    "regions": [
+      "MX"
+    ],
+    "category": "费用",
+    "status": "即将生效",
+    "announced": "2026-12-14",
+    "effective": "2027-03-01",
+    "dateNote": "墨西哥论坛帖 2026-12-14T15:32:32Z（北京时间 2026-12-14 23:32）发布；新费率 2027-03-01 起生效；利润分析“费用变化对比”与收入计算器最晚 2027-01-01 更新为新费率。",
+    "zh": "亚马逊墨西哥卖家论坛官方帖（北京时间 2026-12-14）：2027 年继续降费，2027 年 3 月 1 日起：① 售价 150–999 墨西哥比索的商品，FBA 配送费平均每件降约 5.50 比索，适用于除健康个护、食品、酒类以外的所有类目；② 健康个护、食品、酒类中售价 299–999 比索的商品，平均每件降约 5.10 比索。帮助页按售价段与重量给出新旧费率（含增值税），例：其他类目信封件 0–0.10 公斤，售价 150–299 比索的从 33.00 降到 28.50 比索，299–499 比索的从 49.00 降到 43.50 比索，499–999 比索的从 60.00 降到 52.00 比索；150 比索以下和 999 比索及以上不变。可在利润分析（Profit Analytics）的“费用变化对比”看板和收入计算器查看影响，这两个工具最晚 2027 年 1 月 1 日更新。",
+    "orig": "Amazon Mexico Seller Forums (14 Dec 2026): “Las compartimos ahora para que tengas más de dos meses para planificar antes de que los siguientes cambios entren en vigencia el 1 de marzo de 2027: Reduciremos las tarifas de gestión logística de Logística de Amazon de los productos con un precio entre MXN 150 y MXN 999 en un promedio de MXN 5.50 en todas las categorías de productos, excepto en Salud y cuidado personal, Alimentación y Bebidas alcohólicas. Reduciremos las tarifas… de los productos con un precio entre MXN 299 y MXN 999 en un promedio de MXN 5.10 en Salud y cuidado personal, Alimentación y Bebidas alcohólicas.” Help page: “The following changes will apply on March 1, 2027…”",
+    "plain": "这是啥：墨西哥站明年 3 月 1 日起降 FBA 配送费，卖 150–999 比索（约 8–55 美元）的货平均每件少收约 5.5 比索（约 0.3 美元）。\n跟你有没有关系：只有在墨西哥站卖 FBA 才有关；只做美国站的话跟你没关系。\n你要做的事：只做美国站就不用管；以后想试墨西哥站，可以把这次降费算进利润，150–999 比索价位的小件更划算。",
+    "outlook": "服务于亚马逊：用降费吸引更多卖家把货放进墨西哥 FBA、扩充本地选品，买家间接得到更低价格和更多选择。推测：墨西哥站会继续用降费和新卖家补贴拉卖家，和美国站 2027 年 FBA 费小涨形成对比（推测）。相关政策：《墨西哥新卖家推荐费与部分物流费减免，每家上限 20 万比索》《墨西哥海关 2027 年 1 月 1 日起严查低报货值：申报价低于同类商品成交价就会被核查，可能被查验、延误甚至扣货（亚马逊提醒年前自查报关单）》《墨西哥所得税（ISR）预提 11 月 7 日起按订单自动计算并展示（不再只看月度一笔）》《2027 年美国 FBA 费平均每件上调约 0.19 美元；2 月起仓储并成按库龄一价、低库存费改 28 天供需》。",
+    "sourceName": "Amazon Seller Central 墨西哥帮助：2027 Amazon.com.mx fee changes（另见墨西哥论坛《Actualizaciones de 2027 sobre las tarifas de México》）",
+    "sourceUrl": "https://sellercentral.amazon.com.mx/help/hub/reference/external/G201411300"
+  },
+  {
+    "id": "de-b2b-e-invoicing-2027-01-01",
+    "sourceTier": "A",
+    "verifiedAt": "2026-12-17",
+    "verifyNote": "200；Seller Central 德国站帮助页《Amazon VAT e-invoices in Germany》（GXRDRXG92ZCWPL75，英文页，headless Chrome 渲染）已核对：德国境内 B2B 结构化电子发票 2026 年营业额超 80 万欧元的 2027-01-01 起、80 万欧元及以下的 2028-01-01 起；VCS 可代开 XRechnung/ZUGFeRD；发票上传工具与 SP-API 目前只支持上传 ZUGFeRD、不支持 XRechnung。公告日期来自德国论坛官方帖《Bereiten Sie sich bis 2027 auf die Anforderungen an die elektronische Rechnungsstellung in Deutschland vor》（createdAt 2026-12-14T17:40:06Z，北京时间 2026-12-15 01:40）；“营业额指全部年营业额”“不合规可能被罚、不开票影响发票缺陷率”见论坛帖。法规原文（德国增值税法）未单独核对。",
+    "title": "德国 B2B 电子发票：2027 年 1 月 1 日起（2026 年营业额超 80 万欧元）给德国企业买家开的境内发票必须是 XRechnung/ZUGFeRD 等结构化电子发票，其余卖家 2028 年 1 月 1 日起；开了亚马逊 VCS 代开发票的不用动",
+    "regions": [
+      "EU"
+    ],
+    "category": "税务与包装",
+    "status": "即将生效",
+    "announced": "2026-12-15",
+    "effective": "2027-01-01",
+    "dateNote": "德国论坛帖 2026-12-14T17:40:06Z（北京时间 2026-12-15 01:40）发布；合规日期按 2026 年全年营业额：超 80 万欧元 2027-01-01，80 万欧元及以下 2028-01-01。",
+    "zh": "亚马逊德国卖家论坛官方帖（北京时间 2026-12-15）：德国对境内 B2B 交易强制结构化电子发票，影响你给 Amazon Business 企业买家的德国境内销售开票。若你的企业在德国设立（ansässig），发票须符合欧洲标准 EN 16931 的结构化格式；合规日期看 2026 年全年营业额：超过 80 万欧元的 2027 年 1 月 1 日起，80 万欧元及以下的 2028 年 1 月 1 日起。已使用增值税计算服务（VCS）、选由亚马逊开票、且为每个发货国家提供了有效且已验证 VAT 号的，无需操作（VCS 不论营业额都会开合规发票，默认 ZUGFeRD，企业买家选了的话开 XRechnung）。否则须自行开 XRechnung 或 ZUGFeRD（PDF 内嵌结构化数据）并带税号（如 VAT 号）；目前发票上传工具和 SP-API 只能上传 ZUGFeRD，不支持 XRechnung。过了期限仍不合规的发票，买家可能无法用于税务，卖家有被德国法律处罚的风险；不提供发票会影响发票缺陷率。",
+    "orig": "Amazon.de Seller Forums (14 Dec 2026, translated from German): “In Germany, e-invoicing will become mandatory for domestic business-to-business (B2B) transactions… if your business is established in Germany, invoices must be issued in a structured electronic format that complies with the European standard (EN 16931). The compliance date depends on your total annual turnover in 2026: January 1, 2027 if your turnover exceeds €800,000, and January 1, 2028 if it is €800,000 or less.” Help page (GXRDRXG92ZCWPL75): “Germany's e-invoicing mandate requires structured e-invoices for domestic business-to-business (B2B) sales from January 1, 2027, if your 2026 turnover is over €800,000, and from January 1, 2028, if your turnover is €800,000 or less.” “Invoice Document Uploader does not currently support XRechnung uploads, but you can upload a ZUGFeRD invoice…”",
+    "plain": "这是啥：德国要求给德国企业买家开的境内发票改成机器能读的电子发票（XRechnung/ZUGFeRD），营业额大的 2027 年 1 月起、其他 2028 年 1 月起，开 PDF 不再算数。\n跟你有没有关系：主要管在德国设立的企业；你是美国站卖家、没在德国站卖给企业买家的话基本没关系。\n你要做的事：只做美国站不用管；将来做德国站，直接开通亚马逊的增值税计算服务（VCS）让亚马逊代开发票最省事，拿不准问税务师。",
+    "outlook": "服务于政府：德国税务机关用结构化电子发票自动核对增值税、打击逃税；亚马逊顺势推 VCS 代开发票，把卖家留在自家工具里。推测：其他欧盟国家会陆续跟进 B2B 电子发票（欧盟 ViDA 方向），对欧洲站卖家的开票和 VAT 合规要求会越来越自动化（推测）。相关政策：《欧洲 VAT 交易报告（AVTR）11 月 3 日起月中随时可下，不用再等下月 3 号，还多两列》《英国 2027 年 10 月起：亚马逊等平台要替达标英国卖家代收 VAT（VAT 注册或单平台年销超 £90,000）》《欧盟计划取消进口一站式申报（IOSS）€150 上限：2028 年 7 月起，从欧盟外卖给欧盟消费者的货不论多贵，都由亚马逊等平台代收增值税（成员国已达成一致，尚未正式通过）》。",
+    "sourceName": "Amazon Seller Central 德国帮助：Amazon VAT e-invoices in Germany（另见德国论坛官方帖）",
+    "sourceUrl": "https://sellercentral.amazon.de/help/hub/reference/external/GXRDRXG92ZCWPL75"
+  },
+  {
+    "id": "us-fba-returns-recovery-insights-home-2026-12-16",
+    "sourceTier": "B",
+    "verifiedAt": "2026-12-17",
+    "verifyNote": "200；Seller Central 美国论坛 News_Amazon 官方帖《New ways to track and grow your returns recovery》可打开（curl 获取 __NEXT_DATA__，createdAt 2026-12-16T14:48:03Z，北京时间 2026-12-16 22:48）；帖内链接的帮助页《Returns and Recovery insights》（GJZZMPZRJ3M2LREK，headless Chrome 渲染）可打开，介绍退货与回收数据工具，但未直接写首页新卡片与组件。原文未写生效日，按发帖日计已上线。",
+    "title": "美国 FBA 退货回收上了新首页：「行动中心」直接推荐可报名「按二手卖（Sell as Used）」的 ASIN 并可当场报名；订单工作区新增「回收表现」组件看净回收额和费用",
+    "regions": [
+      "US"
+    ],
+    "category": "平台工具",
+    "status": "已生效",
+    "announced": "2026-12-16",
+    "effective": "2026-12-16",
+    "dateNote": "美国论坛帖 2026-12-16T14:48:03Z（北京时间 2026-12-16 22:48）发布，帖中写“you can now”，按发帖日计已上线。",
+    "zh": "亚马逊美国卖家论坛 News_Amazon（北京时间 2026-12-16）：FBA 卖家现在可以在新版 Seller Central 首页直接看退货回收数据并操作。① 「提高退货回收」推荐卡：出现在首页行动中心（Action Center）和订单工作区，列出可报名「按二手卖（Sell as Used）」的合格 ASIN，点开即可设置回收比例并直接报名；② 「回收表现」组件：在订单工作区显示所选时间段的净回收额和总费用、净回收趋势和不同时段对比，点“View recovery performance”进入完整的「退货与回收洞察」页面。",
+    "orig": "News_Amazon (US Seller Forums, Dec 16, 2026): “If you sell with FBA, you can now see returns recovery insights and act on recovery opportunities directly from the new Seller Central home page.” “Increase Returns Recovery recommendation card: The new card in the Action Center and Order workspace on your Seller Central home page shows eligible ASINs you can enroll in Sell as Used to recover potential value.” “Recovery Performance widget: A new widget in your Orders workspace shows how your returns recovery is performing… See your net recovery and total fees for the selected time period.”",
+    "plain": "这是啥：后台新首页多了两个退货小工具：一个告诉你哪些商品的退货可以“当二手货再卖”回点钱，并能一键报名；一个显示退货回收了多少钱、花了多少手续费。\n跟你有没有关系：有，你做美国站 FBA，铺货多、退货零散，这个能帮你少亏点退货的钱。\n你要做的事：节后退货高峰前打开首页“行动中心”看推荐卡，挑售价高一点、退货多的商品报名“按二手卖”；之后每月看一眼“回收表现”，手续费比回收额还高的就别再报。",
+    "outlook": "服务于亚马逊和卖家：亚马逊想让更多退货重新上架卖掉、少销毁（也能多收处理费），卖家能回收一部分退货损失，消费者多了便宜的二手选择。推测：退货回收相关入口会越来越多地默认推荐给卖家，未来可能和库存健康、退货率指标挂钩（推测）。相关政策：《FBA 退货翻新改名扩容：10 月 21 日起「Restore to New」翻新当新品卖，「Sell as Used」按二手卖》《FBA 退货可以自己定「算不算全新」的标准》《新版 Seller Central「管理退货」已上线全店铺：可筛选、查看状态并处理自发货退货，也可切到 FBA 退货（退货规则本身没变）》《FBA 部分退款可以按退货原因来设》。",
+    "sourceName": "Amazon Seller Forums（US）News_Amazon：New ways to track and grow your returns recovery",
+    "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/1dd188e6-16fa-4ee5-b9a5-0e17792537c0"
+  },
+  {
     "id": "us-fba-oversize-fee-correction-2027-02-17",
     "sourceTier": "A",
     "verifiedAt": "2026-12-14",
@@ -51,7 +135,7 @@
       "US"
     ],
     "category": "FBA与物流",
-    "status": "即将生效",
+    "status": "已生效",
     "announced": "2026-12-07",
     "effective": "2026-12-15",
     "dateNote": "亚马逊官方公告日期未取得；2026-12-07 为已核实的最早第三方报道（Broadi）日期，搜索结果显示 12-03 已有中文媒体提及。",
@@ -453,8 +537,8 @@
   {
     "id": "manage-products-detach-ungroup-variations-2026-12-02",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-03",
-    "verifyNote": "200；美/加/墨/英/德/法/意/西/荷/波/瑞/比/爱 13 站卖家论坛官方公告帖（News_Amazon）《You can now detach or ungroup variations in Manage Products》curl 列表页 __NEXT_DATA__ 可读。美国/加拿大/墨西哥帖北京时间 2026-12-02 19:17，英/欧帖 19:37，正文一致。帮助页《Create and manage product variations》跳转登录，未单独核对。",
+    "verifiedAt": "2026-12-17",
+    "verifyNote": "200；Seller Central 美国论坛官方帖可打开（curl __NEXT_DATA__）。可在“管理商品”分离单个子体（保留销量与评论）或取消整个变体族，与原文一致；帮助页需登录未单独核对。事实修正 0。",
     "title": "美加墨欧「管理商品」现可拆开或取消变体族：单个子体可分离成独立链接并保留销量和评论；取消整个族会永久删除父 SKU",
     "regions": [
       "US",
@@ -540,8 +624,8 @@
   {
     "id": "eu-eudr-application-2026-12-30",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-03",
-    "verifyNote": "今日 curl 访问德国 BLE 原文页 https://www.ble.de/SharedDocs/Meldungen/EN/2026/261120_EUDR.html 返回 403，故未再次打开正文；条目仍保留该 A 级官方来源。亚马逊英/德/法/意/西/荷/波/瑞/比/爱 10 站卖家论坛官方公告帖（News_Amazon）《Submit EUDR due diligence statements by 30 December 2026》北京时间 2026-12-01 17:07 发布，curl 列表页 __NEXT_DATA__ 可读。按亚马逊公告补充：即使符合法规中微小型企业 2027-06-30 延期，若货件由亚马逊欧盟合作报关行 Lily Maas 清关，仍须在 2026-12-30 前完成；须提交尽职调查声明编号、简化声明标识或豁免确认。Implementation Hub / 帮助页需登录，未单独打开。事实修正：补入亚马逊卖家公告及 Lily Maas 截止日期说明。",
+    "verifiedAt": "2026-12-17",
+    "verifyNote": "本机 curl 访问德国 BLE 原文页返回 403（与上次相同），改用 WebFetch 取得正文（Date of issue 2026.11.20）：“comply with the new due diligence obligations from December 30, 2026”、微小企业“from 30 June 2027”与库内一致；亚马逊欧洲 10 站论坛官方公告《Submit EUDR due diligence statements by 30 December 2026》（北京时间 2026-12-01）补充内容沿用此前核对。事实修正 0。",
     "title": "欧盟毁林法规（EUDR）12 月 30 日起正式执行：木头、纸、橡胶、皮革、咖啡、可可等相关商品进欧盟要做“零毁林”尽职调查并提交声明（微小企业延到 2027 年 6 月 30 日）",
     "regions": [
       "EU"
@@ -926,8 +1010,8 @@
   {
     "id": "eu-digital-fairness-act-proposal-2026-11-11",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-03",
-    "verifyNote": "200；commission.europa.eu 提案页可打开，仍为欧盟委员会 Digital Fairness Act 提案说明。本次页面正文仍未见“6% 全球年营业额”罚款数字及“仅剩几件”等示例（或在提案文本/新闻稿子页），未改正文。事实修正 0。",
+    "verifiedAt": "2026-12-17",
+    "verifyNote": "200；commission.europa.eu《Digital Fairness Act》页可打开，仍为提案说明（含 dark patterns），页面正文未见 6% 罚款数字；本次另核对欧盟委员会新闻稿 IP/26/2407（2026-11-11，https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2407/IP_26_2407_EN.pdf，200）：“fake claims that a product is almost sold out”“fines of up to 6% of a company's worldwide…”与 orig 一致，补齐此前未核实之处。事实修正 0。",
     "title": "欧盟提出《数字公平法》（Digital Fairness Act）：拟禁止“仅剩几件”等虚假紧迫感和误导性定价，大案最高罚全球年营业额 6%（仅为提案，尚未通过）",
     "regions": [
       "EU"
@@ -1308,8 +1392,8 @@
   {
     "id": "eu-uk-fba-returnless-resolutions-2026-10-27",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-03",
-    "verifyNote": "200；Seller Central 英国论坛官方帖可打开。德/法/意/西/英可报名，按最高售价 €1.00–€75.00（英国 £1.00–£75.00）设置退款不退货，与原文一致。事实修正 0。",
+    "verifiedAt": "2026-12-17",
+    "verifyNote": "200；Seller Central 英国论坛官方帖可打开（curl __NEXT_DATA__）。德/法/意/西/英，按最高售价 €1.00–€75.00（英国 £1.00–£75.00）设置，与原文一致。事实修正 0。",
     "title": "欧洲 FBA「退款不退货」开放：德法意西英五国，卖家可设 75 欧/英镑以下的商品退款后让买家留着货",
     "regions": [
       "UK",
@@ -1330,8 +1414,8 @@
   {
     "id": "eu-uk-avtr-anytime-2026-11-03",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-03",
-    "verifyNote": "200；Seller Central 英国论坛官方帖可打开。2026-11-03 起可在月中随时下载 AVTR（可取请求日前最多三天），并新增 TRANSACTION_UPDATED_DATE、GOV_INVOICE_ID（目前仅波兰 KSeF）两列，与原文一致。事实修正 0。",
+    "verifiedAt": "2026-12-17",
+    "verifyNote": "200；Seller Central 英国论坛官方帖可打开（curl __NEXT_DATA__）。2026-11-03 起月中随时下载 AVTR（最多到请求日前三天）、新增 TRANSACTION_UPDATED_DATE 与 GOV_INVOICE_ID 两列，与原文一致。事实修正 0。",
     "title": "欧洲 VAT 交易报告（AVTR）11 月 3 日起月中随时可下，不用再等下月 3 号，还多两列",
     "regions": [
       "UK",
@@ -1477,8 +1561,8 @@
   {
     "id": "eu-fbm-customs-identifiers-2026-11-01",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-03",
-    "verifyNote": "200；SP-API changelog 可打开。2026-11-01 起从欧盟外寄往欧盟的 B2C 包裹须报 ASIN、型号/零件号（无则条码）及标准商品标识（如有），与原文一致。事实修正 0。",
+    "verifiedAt": "2026-12-17",
+    "verifyNote": "200；SP-API changelog 可打开。2026-11-01 起从欧盟外寄往欧盟的 B2C 包裹须报型号/零件号（无则条码）等商品标识，与原文一致。事实修正 0。",
     "title": "欧盟 11 月 1 日起：从欧盟外自发货寄往欧盟的包裹，每件商品要报 ASIN + 型号/零件号（有条码再报条码）",
     "regions": [
       "EU"
@@ -1497,8 +1581,8 @@
   {
     "id": "eu-handling-fee-2026-11-01",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-03",
-    "verifyNote": "200；欧盟税务海关总司改革页可打开。2026-11-01 起征收 €2 Union handling fee（另有 €3 关税指引），与原文一致。事实修正 0。",
+    "verifiedAt": "2026-12-17",
+    "verifyNote": "200；欧盟税务海关总司《EU Customs Reform》页可打开，“1 November 2026”起 €2 Union handling fee 与原文一致。事实修正 0。",
     "title": "欧盟 11 月 1 日起：从欧盟外直发给消费者的每件商品再加收 2 欧元海关手续费",
     "regions": [
       "EU"
@@ -1829,8 +1913,8 @@
     "sourceName": "Amazon SP-API Changelog：EU FBM Requirements",
     "sourceUrl": "https://developer-docs.amazon/sp-api/changelog/sp-api-updates-eu-fbm-requirements-product-type-definitions-api-title-structure-external-fulfillment-api-shipment-status",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-03",
-    "verifyNote": "200；SP-API changelog 可打开。德/法/意/西自 2026-07-15 起准时送达率须达 90% 或以上，否则可能下架或不能再上新自发货链接，与原文一致。事实修正 0。"
+    "verifiedAt": "2026-12-17",
+    "verifyNote": "200；SP-API changelog 可打开。准时送达率 90%（2026-07-15 起，2026-09-01 起执行）、企业营业时间送达率 90%（2026-09-30 起，2026-10-30 起可能下架）均与原文一致。事实修正 0。"
   },
   {
     "id": "ins-2026-11-02",
@@ -2016,8 +2100,8 @@
     "sourceName": "Amazon 美国卖家论坛",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/467718ca-3e4d-42d2-b934-1e6771af99d3",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-03",
-    "verifyNote": "200；Seller Central 美国论坛官方帖可打开。主账号须在 2026-12-31 前注册方可领取 12 个月 Quick Plus（另含两名被授权用户）；Selling partner plugin 可接到 Amazon Quick 与 Anthropic Claude（均为 beta），与原文一致。事实修正 0。",
+    "verifiedAt": "2026-12-17",
+    "verifyNote": "200；Seller Central 美国论坛官方帖可打开（curl）；Quick Plus 12 个月免费（另含两名被授权用户）须在 2026-12-31 前注册、Selling partner plugin 接 Amazon Quick 与 Anthropic Claude（beta）均与原文一致。事实修正 0。",
     "dateNote": "Accelerate 2026-09 宣布；美国论坛假期提醒帖约三周前（引用为当前 B 级来源）"
   },
   {
@@ -2287,8 +2371,8 @@
     "sourceName": "Amazon Selling Partners：2024 年美国推荐费与 FBA 费用",
     "sourceUrl": "https://sellingpartners.aboutamazon.com/Update%20to%20US%20referral%20and%20Fulfillment%20by%20Amazon%20fees",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-01",
-    "verifyNote": "200；sellingpartners 官方页《Update to US referral and Fulfillment by Amazon fees》（2023-12-05）curl 可打开，2024-04-01 起低库存水平费、正文关键数字与库内一致；事实修正 0。"
+    "verifiedAt": "2026-12-17",
+    "verifyNote": "200；sellingpartners 官方页《Update to US referral and Fulfillment by Amazon fees》（2023-12-05）curl 可打开，“April 1, 2024”“four weeks”等关键表述与库内一致；事实修正 0。"
   },
   {
     "id": "us-storage-2024",

@@ -1,5 +1,52 @@
 [
   {
+    "id": "gwd-replenish-7-countries-2026-12-18",
+    "sourceTier": "B",
+    "verifiedAt": "2026-12-18",
+    "verifyNote": "200；Seller Central 美国论坛 News_Amazon 官方帖可打开（curl 获取 __NEXT_DATA__，createdAt 2026-12-17T16:02Z，北京时间 2026-12-18 00:02），英/德/法/意/西/爱论坛同日发布同题官方帖；中国仓储、补货到美英德法意西日 7 国、加拿大 2027 年初、经 AGL 海运、2027-03-31 前入仓免 30 天仓储费，均与原文一致。帖内链接的美国帮助页《Global Warehousing and Distribution fees》（GVWUAFGW626YF5YV）headless Chrome 可读，有「Free storage promotion」章节，具体费率未逐项核对。",
+    "title": "全球仓配（GWD）正式开通 7 国补货：货放在中国仓，按需补到美/英/德/法/意/西/日 FBA，加拿大 2027 年初；2027 年 3 月 31 日前入仓的免 30 天仓储费",
+    "regions": [
+      "US",
+      "UK",
+      "EU",
+      "JP",
+      "CA"
+    ],
+    "category": "FBA与物流",
+    "status": "已生效",
+    "announced": "2026-12-18",
+    "effective": "2026-12-18",
+    "dateNote": "美国论坛帖 2026-12-17T16:02Z（北京时间 2026-12-18 00:02）发布，写“现在即可”使用；加拿大目的地原文只写 2027 年初，无具体日期。",
+    "zh": "亚马逊美国卖家论坛 News_Amazon（北京时间 2026-12-18，英/德/法/意/西/爱论坛同日发布）：卖家现在可以把库存存放在中国的全球仓配（Global Warehousing and Distribution，GWD），再用它补货到美国、英国、德国、法国、意大利、西班牙和日本的 FBA 运营中心，加拿大将于 2027 年初开通。从一个产地仓按需求分配到多个站点，不必先把货分别发往各国；亚马逊负责仓储和分拨，卖家不用为每个目的地单独安排货运、清关和仓储；产地仓储费低于 FBA，未分配的货不产生目的国仓储费；GWD 通过亚马逊全球物流（AGL）海运连接 FBA。一票货件即可起步；2027 年 3 月 31 日前入仓的库存享 30 天免费仓储，细则见 GWD 费用页。",
+    "orig": "News_Amazon (Amazon.com Seller Forums), 17 December 2026 (16:02 UTC), “Replenish FBA in 7 countries with Global Warehousing and Distribution”: “You can now store your inventory in China with Global Warehousing and Distribution and use it to replenish Fulfillment by Amazon (FBA) fulfillment centers in the United States, United Kingdom, Germany, France, Italy, Spain, and Japan, with Canada coming in early 2027.” “Your inventory stays in Global Warehousing and Distribution until you distribute it, so you don't pay destination-country storage fees on inventory you're not ready to sell.” “Global Warehousing and Distribution connects to FBA through Amazon Global Logistics ocean freight.” “You can start with as little as one shipment. Inventory received through March 31, 2027, gets 30 days of free storage.”",
+    "plain": "这是啥：亚马逊在中国的“中转大仓”（GWD）现在能把同一批货按需补到美国、英国、德法意西和日本的 FBA 仓，加拿大明年初也接上；相当于货先放在家门口的仓库，哪个国家卖得好就往哪发。\n跟你有没有关系：在中国备货、卖美国站的有关系——可以少往美国仓压货、省仓储费，以后想试欧洲或日本也不用重新找货代清关；只卖美国站且量小的，可先观望。\n你要做的事：挑几个走量稳的 FBA 品，在后台 Global Warehousing and Distribution 页面试一票货（1 票即可）；趁 2027 年 3 月 31 日前入仓免 30 天仓储费，对比 GWD 仓储+AGL 海运与你现在头程+FBA 仓储的总成本再决定要不要放大。",
+    "outlook": "服务对象：主要是亚马逊（把头程、跨境仓储和多国分拨都收进自己的物流网络，多卖 AGL 和 GWD 服务，并减轻目的国 FBA 仓压力），其次是中国卖家（降低多国铺货门槛）。推测：免费仓储促销是为抢春节前后的备货量，后续可能把更多类目（如有保质期商品）开放到欧洲/日本目的地；配合一次送检合规工具，亚马逊会继续推“一次备货卖多国”。库内相关：《全球仓配扩展与一次送检试点》《美/英/欧仓储与分拨政策 12 月 3 日起修订：把全球仓配（GWD）写入同一份政策……》《有保质期的商品现在能放进中国 GWD 仓再补货到美国 FBA：入仓时剩余保质期要 ≥365 天，补货出仓时 ≥180 天》《美国「FBA 库存」页已改名为「管理亚马逊库存」》。",
+    "sourceName": "Amazon.com Seller Forums（News_Amazon）：Replenish FBA in 7 countries with Global Warehousing and Distribution",
+    "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/824d7d47-2929-4103-bb1f-35d94d1098fb"
+  },
+  {
+    "id": "eu-uk-business-multi-unit-fee-discount-2027-01-15",
+    "sourceTier": "B",
+    "verifiedAt": "2026-12-18",
+    "verifyNote": "200；Seller Central 英国论坛 News_Amazon 官方帖可打开（curl 获取 __NEXT_DATA__，createdAt 2026-12-17T10:09Z，北京时间 2026-12-17 18:09），德/法/意/西/爱论坛同时发布同题官方帖；2027-01-15 起、英国平均高约 58%、德法意西高约 18%、门槛 3%→5%、专业版+FBA（含本地 FBA/MCI/泛欧/低价 FBA）自动适用、不达标 1 月 15 日起停止折扣，均与原文一致。帖内英国 PDF 费率表 200 可读（英国每件 £0.43–£0.98，按件数 2–4/5–9/10–24/25+ 分档）；PDF 中“组合折扣合计 3% 或以上”一句与论坛帖 5% 门槛不一致，按论坛帖写 5%。德法意西欧元费率表未核对。",
+    "title": "英国和欧洲（德/法/意/西）企业买家多件 FBA 配送费折扣 2027 年 1 月 15 日起加大：英国平均多约 58%、德法意西多约 18%，但门槛从比标准价便宜 3% 提到 5%",
+    "regions": [
+      "UK",
+      "EU"
+    ],
+    "category": "费用",
+    "status": "即将生效",
+    "announced": "2026-12-17",
+    "effective": "2027-01-15",
+    "dateNote": "英国论坛帖 2026-12-17T10:09Z（北京时间 2026-12-17 18:09）发布，德/法/意/西/爱论坛同时发布；新费率与新门槛均于 2027-01-15 生效。",
+    "zh": "亚马逊英国卖家论坛 News_Amazon（北京时间 2026-12-17，德/法/意/西/爱论坛同时发布）：自 2027 年 1 月 15 日起，亚马逊企业购（Amazon Business）买家在一个订单里购买同一商品多件时，卖家可享受更多 FBA 配送费折扣：所有尺寸分段和件数档位的每件折扣都提高，平均英国比现行折扣高约 58%，德国、法国、意大利、西班牙高约 18%（为平均值，个体不同）。资格门槛提高：须通过企业价、数量折扣或两者合计，给出比标准价低 5% 或以上的优惠（此前为 3%）。与此前相同，专业销售计划、使用 FBA（本地 FBA、多国库存、泛欧或低价 FBA）的卖家，企业多件订单自动适用折扣。此前靠 3% 达标但不满足新门槛的，1 月 15 日起将不再享受折扣，除非更新定价；可通过自动定价规则或「管理库存」逐个修改。新折扣表见英文 PDF（英国表：每件折扣 £0.43–£0.98，按 2–4、5–9、10–24、25 件及以上分档）。",
+    "orig": "News_Amazon (Amazon.co.uk Seller Forums), 17 December 2026 (10:09 UTC), “Save more with the FBA multi-unit discount as of 15 Jan”: “Starting on 15 January 2027, you can save more on fulfilment fees when Amazon Business customers buy multiple units of the same product in one order.” “On average, it is about 58% higher in the UK and about 18% higher in Germany, France, Italy and Spain than the current fee discount.” “To qualify for the discount, you must provide a 5% or greater discount off the standard price using business pricing, quantity discounts or both (compared with the previous 3% discount requirement).” “If you were receiving discounts by meeting the 3% eligibility criteria, but do not meet the new criteria, you will stop receiving fee discounts on 15 January 2027, unless you update your pricing”",
+    "plain": "这是啥：英国和德法意西站，企业买家一单买同一商品多件时，亚马逊少收你的 FBA 配送费，1 月 15 日起这个“团购减免”变大了（英国平均多约 58%，德法意西约 18%），但你得给企业价或数量折扣至少便宜 5%（原来 3% 就行）。\n跟你有没有关系：在英国/欧洲站做 FBA、开了企业价或数量折扣的有关系；原来只设 3%–4.9% 折扣的，1 月 15 日起会直接失去这项减免。只卖美国站的不用管（美国站数量折扣另有一条）。\n你要做的事：1 月 15 日前在「管理库存」或自动定价规则里，把企业价/数量折扣调到比标准价低至少 5%；先算一下：5% 让利是否小于省下的每件 £0.43–£0.98 配送费，划算的品再开。",
+    "outlook": "服务对象：主要是亚马逊（推企业购和多件下单，一次配送多件，降低每件物流成本）和企业买家（买得越多越便宜），卖家拿到更多减免但要多让利。推测：与美国站同期把数量折扣门槛定为 5% 是同一套打法，后续可能在加拿大、日本推广类似规则。库内相关：《美国 2027 年 1 月 15 日起数量折扣对所有买家开放：同一商品多件下单、比单件价便宜至少 5%，FBA 配送费每件平均少约 0.61 美元（仅标准件）》《2027 年欧洲站费用调整：1 月 15 日起低价 FBA 扩到更多类目……多件装每件少约 €0.44……》《欧洲虚拟捆绑限时减免 FBA 配送费：2026 年 11 月 16 日至 2027 年 2 月 16 日……》。",
+    "sourceName": "Amazon.co.uk Seller Forums（News_Amazon）：Save more with the FBA multi-unit discount as of 15 Jan",
+    "sourceUrl": "https://sellercentral.amazon.co.uk/seller-forums/discussions/t/496a2274-19cf-405e-a91e-8a79158de7f9"
+  },
+  {
     "id": "us-fba-multi-unit-fee-discount-2027-01-15",
     "sourceTier": "A",
     "verifiedAt": "2026-12-17",
@@ -491,8 +538,8 @@
   {
     "id": "eu-uk-fees-2027-2027-01-15",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-04",
-    "verifyNote": "200；英国站帮助页 G201411300《2027 EU selling fee changes》curl 200，headless Chrome 渲染可读，写明变更于 2027-01-15 或 2027-04-01 生效。英/德/法/意/西/荷/波/瑞/比/爱 10 站卖家论坛官方公告帖（News_Amazon）北京时间 2026-12-03 17:43 发布，英文帖与德语帖核对一致，具体数字取自论坛帖。低库存成本覆盖费（Pan-EU）新算法原文未写明具体生效日。分类目明细页《2027 EU Referral and Fulfilment by Amazon fees》未逐项核对。",
+    "verifiedAt": "2026-12-18",
+    "verifyNote": "2026-12-18 复查：英国帮助页 G201411300 headless Chrome 渲染可读，仍写明变更于 2027-01-15 或 2027-04-01 生效，与库内一致。具体数字取自 2026-12-03 论坛官方帖，未修正。另：2026-12-17 公布的企业买家多件配送费折扣（门槛 5%）另立条目。",
     "title": "2027 年欧洲站费用调整：1 月 15 日起低价 FBA 扩到更多类目、家纺地毯 20 欧以下佣金 15%→8%、多件装每件少约 €0.44、英国配送费下调，但其他欧洲站（瑞典除外）低价/信封/小包配送费小涨；4 月 1 日起仓储费改按库龄一价",
     "regions": [
       "UK",
@@ -1623,8 +1670,8 @@
   {
     "id": "us-nwd-brand-rep-2026-10-27",
     "sourceTier": "C",
-    "verifiedAt": "2026-12-03",
-    "verifyNote": "200；美国论坛帖《No Wholesale Distribution (NWD)》可打开，发帖人为普通卖家（非 News_Amazon），内容为品牌代表仍收到 NWD 下架通知的求助；今日检索仍未找到可公开打开的官方 A/B 公告帖或帮助页，保留 C 级。事实修正 0。",
+    "verifiedAt": "2026-12-18",
+    "verifyNote": "2026-12-18 复查：200；论坛帖仍可打开，发帖人为普通卖家（非 News_Amazon），内容与库内一致；今日仍未找到公开的官方 A/B 原文，保留 C 级。事实修正 0。",
     "title": "部分品牌商品 10 月 27 日起只许「品牌代表」卖：没有 Brand Representative 角色的卖家链接会被下架（NWD 通知）",
     "regions": [
       "US"
@@ -1644,8 +1691,8 @@
   {
     "id": "us-restore-to-new-2026-10-21",
     "sourceTier": "C",
-    "verifiedAt": "2026-12-03",
-    "verifyNote": "200；SellersAskSellers 转贴亚马逊 2026-09-21 邮件页可打开；Restore to New / Sell as Used 更名、2026-10-21 起、翻新加工费 $1.50–$4.10 与库内一致。今日检索仍未找到可公开打开的官方 A/B 页面，保留 C 级。事实修正 0。",
+    "verifiedAt": "2026-12-18",
+    "verifyNote": "2026-12-18 复查：200；SellersAskSellers 转贴亚马逊邮件页可打开，内容与库内一致；今日仍未找到公开的官方 A/B 原文，保留 C 级。事实修正 0。",
     "title": "FBA 退货翻新改名扩容：10 月 21 日起「Restore to New」翻新当新品卖，「Sell as Used」按二手卖",
     "regions": [
       "US"
@@ -1714,7 +1761,7 @@
       "US"
     ],
     "category": "自发货",
-    "status": "即将生效",
+    "status": "已生效",
     "announced": "2026-10-19",
     "effective": "2026-12-18",
     "dateNote": "2026-10-19 是报道和卖家贴出邮件的日期，亚马逊邮件本身没有显示发送日期，实际通知可能略早。",
@@ -2040,8 +2087,8 @@
     "sourceName": "Seller Central 论坛：2026 European referral and FBA fee updates",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/b3ec0524-ae08-4f43-85fe-81988e194d7c?mons_sel_locale=en_US",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-04",
-    "verifyNote": "2026-12-04 复查：200；与 eu-fee-cut-2025 同一官方论坛帖，可打开；佣金下调比例、秒杀费用上限 £200/€300/€100 与原文一致，未修正。2027 年欧洲新费用已另立条目。"
+    "verifiedAt": "2026-12-18",
+    "verifyNote": "2026-12-18 复查：200；与 eu-fee-cut-2025 同一 News_Amazon 官方帖，可打开，未修正。"
   },
   {
     "id": "mx-zero-fee",
@@ -2147,8 +2194,8 @@
     "sourceName": "Amazon 英国卖家论坛 News_Amazon：FBA Export expands to new destinations",
     "sourceUrl": "https://sellercentral.amazon.co.uk/seller-forums/discussions/t/d2908c90-b115-4777-90d7-dc6e74197566",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-04",
-    "verifyNote": "2026-12-04 复查：200；英国论坛官方帖可打开，FBA Export 新目的地表述与原文一致，未修正。"
+    "verifiedAt": "2026-12-18",
+    "verifyNote": "2026-12-18 复查：200；英国论坛 News_Amazon 官方帖可打开，FBA Export 新增 175+ 目的地与原文一致，未修正。"
   },
   {
     "id": "dg-questions",
@@ -2168,8 +2215,8 @@
     "sourceName": "Amazon 美国卖家论坛 News_Amazon（德国站同题公告已交叉核对）",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/ad12f62b-df95-42bf-a342-10fd3ddad196",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-04",
-    "verifyNote": "2026-12-04 复查：200；论坛官方帖可打开，危险品合规问题 10 月 26 日起适用与原文一致，未修正。"
+    "verifiedAt": "2026-12-18",
+    "verifyNote": "2026-12-18 复查：200；论坛 News_Amazon 官方帖可打开，2026-10-26 起新增危险品合规问题与原文一致，未修正。"
   },
   {
     "id": "gpsr",
@@ -2431,8 +2478,8 @@
     "sourceName": "Amazon Selling Partners：2024 年美国推荐费与 FBA 费用",
     "sourceUrl": "https://sellingpartners.aboutamazon.com/Update%20to%20US%20referral%20and%20Fulfillment%20by%20Amazon%20fees",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-03",
-    "verifyNote": "200；sellingpartners 2023-12-05 费用信可打开；退货处理费扩到服装鞋类以外的高退货率商品（excluding apparel and shoes），2024-06-01 起，与库内一致。事实修正 0。"
+    "verifiedAt": "2026-12-18",
+    "verifyNote": "2026-12-18 复查：200；sellingpartners 费用信可打开，退货处理费 2024-06-01 起与库内一致。事实修正 0。"
   },
   {
     "id": "bundles-consumable-2024",
@@ -2643,8 +2690,8 @@
     "sourceName": "Seller Central 论坛：2026 European referral and FBA fee updates",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/b3ec0524-ae08-4f43-85fe-81988e194d7c?mons_sel_locale=en_US",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-04",
-    "verifyNote": "2026-12-04 复查：200；论坛官方帖可打开，平均每件降 £0.15/€0.17、包裹件降 £0.26/€0.32（2025-12-15）、低价 FBA 扩到 £20/€20（2026-02-01）与原文一致，未修正。2027 年欧洲新费用已另立条目。"
+    "verifiedAt": "2026-12-18",
+    "verifyNote": "2026-12-18 复查：200；论坛 News_Amazon 官方帖可打开，内容与库内一致，未修正。"
   },
   {
     "id": "pan-eu-nl-2026",
@@ -2874,8 +2921,8 @@
     "sourceName": "Amazon Seller Central 论坛",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/a46c87eb-1acf-4fa7-98ef-d58666caa358",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-04",
-    "verifyNote": "2026-12-04 复查：200；论坛官方帖可打开，8/31 起送、9/14 可售；9/21 起送、10/5 可售与原文一致，未修正。"
+    "verifiedAt": "2026-12-18",
+    "verifyNote": "2026-12-18 复查：200；论坛 News_Amazon 官方帖可打开，8/31 起恢复入仓与原文一致，未修正。"
   },
   {
     "id": "sc-provider-2026-09-01",
@@ -2918,7 +2965,7 @@
     "sourceName": "Amazon Seller Central：FBA Partial Refunds",
     "sourceUrl": "https://sellercentral.amazon.com/help/hub/reference/external/GUR3U38AMTCWFRWB?locale=en-US",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-04",
-    "verifyNote": "2026-12-04 复查：200；帮助页 headless Chrome 渲染可读，美/英/德/法/意/西/加 7 站、按退货原因报名、危险品/卫生用品/不可退商品除外、不符合资格仍退回仓库与原文一致，未修正。"
+    "verifiedAt": "2026-12-18",
+    "verifyNote": "2026-12-18 复查：帮助页 headless Chrome 渲染可读，美/英/德/法/意/西/加 7 站、按退货原因报名与原文一致，未修正。"
   }
 ]

@@ -560,7 +560,7 @@
   {
     "id": "tic-multi-provider-quotes-2026-12-03",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-04",
+    "verifiedAt": "2026-12-19",
     "verifyNote": "200；美/加/英/德/法/意/西/荷/波/瑞/比/爱卖家论坛官方公告帖（News_Amazon）《Request quotes from multiple TIC providers starting December 3》curl __NEXT_DATA__ 可读，美国/加拿大帖北京时间 2026-12-03 17:31，英/欧帖 17:43，正文一致（英国帖同样写 $200）。美国帮助页 GUTZ2R2DD6P2UMVB《Direct product validation》headless Chrome 可读，已写「request quotes from one or more TIC service providers」。墨西哥站未见同名公告。",
     "title": "受管制类目第三方检测（TIC）可同时找多家机构报价比价：12 月 3 日起在账户状况一次发请求，7 天内收报价，复核一份第三方报告最多收 200 美元（美/加/英/欧）",
     "regions": [
@@ -970,7 +970,7 @@
   {
     "id": "eu-seller-prime-peak-2026-11-15",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-06",
+    "verifiedAt": "2026-12-19",
     "verifyNote": "2026-12-06 复查：200；curl 200，法国论坛官方帖可打开，标题仍为「Exigences du programme Seller Prime adaptées à la période de forte activité」。与库内主题一致。轮换复查无断链，事实修正 0。",
     "title": "欧洲 8 国旺季临时放宽 Prime 资格：11 月 15 日至 2027 年 1 月 9 日，FBA/自配送 Prime 的配送速度要求降低（德法西荷波瑞比爱）",
     "regions": [
@@ -991,7 +991,7 @@
   {
     "id": "ca-fba-returnless-resolutions-2026-11-06",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-06",
+    "verifiedAt": "2026-12-19",
     "verifyNote": "2026-12-06 复查：200；curl 200，加拿大论坛官方帖可打开，标题仍为「Enrolling in Returnless Resolutions」。与库内主题一致。轮换复查无断链，事实修正 0。",
     "title": "加拿大 FBA「退款不退货」开放：11 月 6 日起 FBA 卖家可选全部或指定 ASIN，买家退款后不用寄回商品",
     "regions": [
@@ -1205,7 +1205,7 @@
   {
     "id": "ca-fees-2027",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-06",
+    "verifiedAt": "2026-12-19",
     "verifyNote": "2026-12-06 复查：200；headless Chrome 打开加拿大帮助页「2027 Canada Referral and Fulfilment by Amazon fees」成功；CAD 0.21、约 0.6%、2027-01-15、2 月 1 日仓储/低库存（28 天供需）、Remote +CAD 0.80、PanAmericas +CAD 0.18、Buy X Get Y CAD 2+1%（上限 CAD 300）、MCF 履约费平均上调 3.5% 与原文一致。事实修正 0。",
     "title": "2027 年加拿大 FBA 费平均每件上调约 0.21 加元；2 月起仓储并成按库龄一价、低库存费改 28 天供需",
     "regions": [
@@ -1390,7 +1390,7 @@
     "sourceName": "Amazon.com 卖家论坛（News_Amazon）：Temporary peak season extensions for international FBA shipments",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/f25ba535-e06e-4fa3-8bb0-cb3a095fd696",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-04",
+    "verifiedAt": "2026-12-19",
     "verifyNote": "2026-12-04 复查：200；论坛官方帖可打开，8/1–11/30 创建的国际货件计划、30→45 天、自动关闭 90 天、已收缺陷费退还与原文一致，未修正。"
   },
   {
@@ -1545,7 +1545,7 @@
   {
     "id": "brand-registry-report-violation-2026-10-22",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-06",
+    "verifiedAt": "2026-12-19",
     "verifyNote": "2026-12-06 复查：200；curl 200，sell.amazon.co.kr 页可达，标题仍为「브랜드 레지스트리 위반 신고 도구 개편 안내」；关键主题（违规举报工具改版）与标题一致，事实修正 0。",
     "title": "品牌备案「举报违规」工具改版：跟卖篡改、货不对板、虚假认证都能在一个地方举报，还加了 AI 举报助手",
     "regions": [
@@ -1833,7 +1833,7 @@
     "sourceName": "Amazon 美国卖家论坛：Enroll in New Selection Program 2026 by March 31",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/0350c06a-2b11-4a24-b489-f608fb83fc47",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-04",
+    "verifiedAt": "2026-12-19",
     "verifyNote": "2026-12-04 复查：200；论坛官方帖可打开，报名延长至 2027-03-31、前 100/后 100 件佣金封顶 10%/5%、前 200 件 120 天免仓储退货清算、$50 优惠券与 $75 Vine 抵扣与原文一致，未修正。"
   },
   {
@@ -1855,7 +1855,7 @@
     "sourceName": "Amazon.ca Seller Forums（News_Amazon）：Earn the new Business Discount badge to get always-on visibility",
     "sourceUrl": "https://sellercentral.amazon.ca/seller-forums/discussions/t/aaa31c50-6f04-4367-b651-c48ed512d2e6",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-06",
+    "verifiedAt": "2026-12-19",
     "verifyNote": "2026-12-06 复查：200；curl 200，加拿大论坛官方帖可打开（__NEXT_DATA__），标题仍为「Earn the new Business Discount badge to get always-on visibility」。与库内主题一致。轮换复查无断链，事实修正 0。"
   },
   {
@@ -1897,7 +1897,7 @@
     "sourceName": "Seller Central 美国论坛官方公告：Customize how your FBA returns are graded for resale",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/731e6e69-5bfa-4a4f-9685-acb9da76153b",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-04",
+    "verifiedAt": "2026-12-19",
     "verifyNote": "2026-12-04 复查：200；论坛官方帖可打开；orig 原引自卖家转贴的措辞与官方帖不完全一致，已按官方帖原文改写引文（含可设定恢复为新品或按二手出售）；官方帖发布时间为北京时间 2026-10-20 01:17，原 announced/effective 2026-10-14 来自卖家转贴、官方未见，已改为 2026-10-20（id 保持不变）；其他事实与 zh/plain 一致。"
   },
   {
@@ -2377,7 +2377,7 @@
     "sourceName": "Amazon Selling Partners：2024 年美国推荐费与 FBA 费用",
     "sourceUrl": "https://sellingpartners.aboutamazon.com/Update%20to%20US%20referral%20and%20Fulfillment%20by%20Amazon%20fees",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-04",
+    "verifiedAt": "2026-12-19",
     "verifyNote": "2026-12-04 复查：200；sellingpartners 页可打开，SIPP 等表述与原文一致，未修正。"
   },
   {

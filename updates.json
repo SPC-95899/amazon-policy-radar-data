@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-21",
+    "status": "完成",
+    "finishedAt": "2026-12-21 06:06",
+    "summary": "检索 2026-12-13–2026-12-21：Seller Central 美/加/墨/英/德/法/意/西/荷/波/瑞/比/爱 13 站公告论坛（curl 获取 __NEXT_DATA__，全部 HTTP 200），自上轮（12-20 06:10）后无新增官方公告帖（最新仍为 12-18 20:40 欧洲/英国站既有 FBA 贴标操作规范提醒，非政策变更；其余近期帖均已在库）。官方帮助页《Changes to program policies》（QHQGBTD7XB7EECN）美/加/墨/英/德及 sellercentral-europe（headless Chrome 渲染）最新日期仍为 2026-12-03，无新增；sellingpartners / About Amazon / press（12-18–12-19 为卫星、文学资助、Kindle、无人机等非卖家新闻）/ Ads What's new（最新 12-17）/ SP-API changelog（最新 12-16）/ Marketplace Pulse（最新 12-17）及监管新闻检索均无新卖家政策。今日新入库 0 件。状态自动更新 0 条（无到期未切换条目）。轮换复查 10 条（verifiedAt 最旧优先：inform, ins-2026-11-02, lending-2026, li-device-tic-2026-09-30, listing-protection-2026, us-manage-amazon-inventory-2026-11-24, warehousing-distribution-policy-gwd-2026-12-03, ca-rpaa-trust-account-terms-2026-12-31, eu-compliance-fast-track-2026-10-20, eu-uk-fbm-aprl-auto-refund-2026-12-10），全部 HTTP 200（warehousing-distribution-policy-gwd-2026-12-03 经 headless Chrome 核对正文正常，其余论坛帖经 __NEXT_DATA__ 及官方页正文核对正常），失效链接 0，内容修正 0。",
+    "addedCount": 0,
+    "items": []
+  },
+  {
     "date": "2026-12-20",
     "status": "完成",
     "finishedAt": "2026-12-20 06:10",

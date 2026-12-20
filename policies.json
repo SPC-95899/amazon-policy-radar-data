@@ -469,8 +469,8 @@
   {
     "id": "ca-rpaa-trust-account-terms-2026-12-31",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-08",
-    "verifyNote": "200；加拿大站卖家论坛官方公告帖（News_Amazon）《New RPAA Trust Account Terms now available》curl 可打开，__NEXT_DATA__ 可读，发帖时间北京时间 2026-12-07 22:17；正文写明 Effective December 31, 2026 起适用 RPAA 信托账户条款，No action is required，付款、回款与账户管理不变。帖内链接的官方帮助页《Retail payment activities act terms and conditions》（G9V8SSJAJR7VDCGK，加拿大站）headless Chrome 可读：条款补充《亚马逊服务商业解决方案协议》，亚马逊须把应付卖家、尚未打款的资金以信托方式代管，可与其他卖家资金合并存于一个信托账户，可从中扣除信托账户开支及卖家欠款，信托资金产生的利息可归亚马逊；帮助页本身未写生效日，生效日取论坛公告。美/墨/英/欧公告论坛同期未见同题帖。",
+    "verifiedAt": "2026-12-21",
+    "verifyNote": "200；加拿大站卖家论坛官方公告帖（News_Amazon）《New RPAA Trust Account Terms now available》curl 可打开，__NEXT_DATA__ 可读，发帖时间北京时间 2026-12-07 22:17；正文写明 Effective December 31, 2026 起适用 RPAA 信托账户条款，No action is required，付款、回款与账户管理不变。帖内链接的官方帮助页《Retail payment activities act terms and conditions》（G9V8SSJAJR7VDCGK，加拿大站）headless Chrome 可读：条款补充《亚马逊服务商业解决方案协议》，亚马逊须把应付卖家、尚未打款的资金以信托方式代管，可与其他卖家资金合并存于一个信托账户，可从中扣除信托账户开支及卖家欠款，信托资金产生的利息可归亚马逊；帮助页本身未写生效日，生效日取论坛公告。美/墨/英/欧公告论坛同期未见同题帖。（2026-12-21 复查 HTTP 200 正常）",
     "title": "加拿大站 12 月 31 日起适用新的 RPAA 信托账户条款：亚马逊按加拿大《零售支付活动法》把应付给你、还没打款的钱放进信托账户代管——付款、回款和账户操作都不变，你不用做任何事",
     "regions": [
       "CA"
@@ -490,8 +490,8 @@
   {
     "id": "warehousing-distribution-policy-gwd-2026-12-03",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-07",
-    "verifyNote": "200；美国站官方帮助页《Changes to program policies》（QHQGBTD7XB7EECN）headless Chrome 可读，写明 Effective December 3, 2026 修订《Warehousing and Distribution Program Policy》，补跨境库存/仓储/税务默认条款，并把资格、运输、费用、退货等细则改到各服务介绍页；同页链到官方红线 PDF 与政策页 GHV89YC29VWN6SBM。政策页今日 curl/Chrome 可达，标题 Amazon Warehousing and Distribution program policy，正文已是新版（含 GWD、You remain the owner、跨境须自列为 importer/consignee）。官方红线 PDF（m.media-amazon.com，创建时间 2026-11-14 05:22 北京时间）核对一致。英/德站同期「政策变更」页亦写 12 月 3 日更新并明确纳入 GWD；加/墨/爱官方变更页未见本条。sourceUrl 用已生效的官方政策页，不用通用变更目录页。",
+    "verifiedAt": "2026-12-21",
+    "verifyNote": "200；美国站官方帮助页《Changes to program policies》（QHQGBTD7XB7EECN）headless Chrome 可读，写明 Effective December 3, 2026 修订《Warehousing and Distribution Program Policy》，补跨境库存/仓储/税务默认条款，并把资格、运输、费用、退货等细则改到各服务介绍页；同页链到官方红线 PDF 与政策页 GHV89YC29VWN6SBM。政策页今日 curl/Chrome 可达，标题 Amazon Warehousing and Distribution program policy，正文已是新版（含 GWD、You remain the owner、跨境须自列为 importer/consignee）。官方红线 PDF（m.media-amazon.com，创建时间 2026-11-14 05:22 北京时间）核对一致。英/德站同期「政策变更」页亦写 12 月 3 日更新并明确纳入 GWD；加/墨/爱官方变更页未见本条。sourceUrl 用已生效的官方政策页，不用通用变更目录页。（2026-12-21 复查 HTTP 200，headless Chrome 正文正常）",
     "title": "美/英/欧仓储与分拨政策 12 月 3 日起修订：把全球仓配（GWD）写入同一份政策，补上跨境库存、仓储和税务默认条款——货始终是你的，跨境须自己当进口商；资格和费用细则改到各服务介绍页",
     "regions": [
       "US",
@@ -734,8 +734,8 @@
   {
     "id": "eu-uk-fbm-aprl-auto-refund-2026-12-10",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-08",
-    "verifyNote": "200；Seller Central 英国论坛 News_Amazon 官方帖可打开（curl 获取 __NEXT_DATA__，createdAt 2026-11-25T06:09:31Z，北京时间 2026-11-25 14:09），德/法/意/西论坛同一时间发布同题官方公告（德国帖 8f829e3d… 可打开）；2026-12-10 起、适用英德法意西自发货订单、APRL 退货运输丢失或卖家拒收即自动退款、亚马逊或代表亚马逊的承运商丢件可提 SAFE-T、其他承运商须找承运商、损坏/不符/欺诈退货 60 天内可提 SAFE-T、无需操作，均与原文一致。 2026-12-08 复查：200；英国论坛 News_Amazon 官方帖可打开，原文引文 7/7 命中，12 月 10 日起、英德法意西等与库内一致；事实修正 0。",
+    "verifiedAt": "2026-12-21",
+    "verifyNote": "200；Seller Central 英国论坛 News_Amazon 官方帖可打开（curl 获取 __NEXT_DATA__，createdAt 2026-11-25T06:09:31Z，北京时间 2026-11-25 14:09），德/法/意/西论坛同一时间发布同题官方公告（德国帖 8f829e3d… 可打开）；2026-12-10 起、适用英德法意西自发货订单、APRL 退货运输丢失或卖家拒收即自动退款、亚马逊或代表亚马逊的承运商丢件可提 SAFE-T、其他承运商须找承运商、损坏/不符/欺诈退货 60 天内可提 SAFE-T、无需操作，均与原文一致。 2026-12-08 复查：200；英国论坛 News_Amazon 官方帖可打开，原文引文 7/7 命中，12 月 10 日起、英德法意西等与库内一致；事实修正 0。（2026-12-21 复查 HTTP 200 正常）",
     "title": "欧洲五国自发货 12 月 10 日起：用亚马逊预付退货标签（APRL）的退货途中丢了或被你拒收，亚马逊直接给买家退款（英/德/法/意/西）",
     "regions": [
       "UK",
@@ -777,8 +777,8 @@
   {
     "id": "us-manage-amazon-inventory-2026-11-24",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-07",
-    "verifyNote": "200；美国卖家论坛官方公告帖《Your FBA inventory page is now Manage Amazon inventory》curl 可达，标题一致。本次未改事实。",
+    "verifiedAt": "2026-12-21",
+    "verifyNote": "200；美国卖家论坛官方公告帖《Your FBA inventory page is now Manage Amazon inventory》curl 可达，标题一致。本次未改事实。（2026-12-21 复查 HTTP 200 正常）",
     "title": "美国「FBA 库存」页已改名为「管理亚马逊库存」：一个页面查看全球仓、国内仓和 FBA 库存，还能改补货设置",
     "regions": [
       "US"
@@ -1649,8 +1649,8 @@
   {
     "id": "eu-compliance-fast-track-2026-10-20",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-08",
-    "verifyNote": "200；英国论坛官方帖可达；Compliance Fast-Track 内容与库内一致；事实修正 0。 2026-12-08 复查：200；英国论坛官方帖可打开，Compliance Fast-Track 内容与库内一致；事实修正 0。",
+    "verifiedAt": "2026-12-21",
+    "verifyNote": "200；英国论坛官方帖可达；Compliance Fast-Track 内容与库内一致；事实修正 0。 2026-12-08 复查：200；英国论坛官方帖可打开，Compliance Fast-Track 内容与库内一致；事实修正 0。（2026-12-21 复查 HTTP 200 正常）",
     "title": "欧盟合规快速通道：产品经合作认证机构认证后，合规文件由亚马逊自动调取",
     "regions": [
       "EU"
@@ -1940,8 +1940,8 @@
     "sourceName": "Amazon Seller Forums（US）：New Lithium Battery Requirements (US)；加拿大版同日发布",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/483ea000-f93a-4a64-8f88-fad211b5f2e7",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-07",
-    "verifyNote": "200；美国卖家论坛帖仍可打开（页面标题现为讨论区显示名），链接有效。本次未改事实。"
+    "verifiedAt": "2026-12-21",
+    "verifyNote": "200；美国卖家论坛帖仍可打开（页面标题现为讨论区显示名），链接有效。本次未改事实。（2026-12-21 复查 HTTP 200 正常）"
   },
   {
     "id": "eu-fbm-delivery-2026",
@@ -1980,8 +1980,8 @@
     "sourceName": "亚马逊全球开店（韩国）官方动态：11월 2일부터 확대되는 미국 상업 책임 보험 가입 의무（2026-09-18）",
     "sourceUrl": "https://sell.amazon.co.kr/update/amazon-new-updates/us-liability-insurance-2026",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-07",
-    "verifyNote": "200；sell.amazon.co.kr 官方更新页《11월 2일부터 확대되는 미국 상업 책임 보험 가입 의무》curl 可达。美国站《Changes to program policies》仍写 2026-11-02 起增强安全类目取消 1 万美元月销门槛、保额 100 万美元，与库内一致。本次未改事实。"
+    "verifiedAt": "2026-12-21",
+    "verifyNote": "200；sell.amazon.co.kr 官方更新页《11월 2일부터 확대되는 미국 상업 책임 보험 가입 의무》curl 可达。美国站《Changes to program policies》仍写 2026-11-02 起增强安全类目取消 1 万美元月销门槛、保额 100 万美元，与库内一致。本次未改事实。（2026-12-21 复查 HTTP 200 正常）"
   },
   {
     "id": "title-75",
@@ -2275,8 +2275,8 @@
     "sourceName": "Amazon 美国卖家论坛",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/95297f6b-e7f9-48be-84a9-5e540a4770bc",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-07",
-    "verifyNote": "200；美国卖家论坛帖《Understand the INFORM Act and keep your account healthy》curl 可达，标题一致。本次未改事实。"
+    "verifiedAt": "2026-12-21",
+    "verifyNote": "200；美国卖家论坛帖《Understand the INFORM Act and keep your account healthy》curl 可达，标题一致。本次未改事实。（2026-12-21 复查 HTTP 200 正常）"
   },
   {
     "id": "safe-t",
@@ -2753,8 +2753,8 @@
     "sourceName": "Amazon Selling Partners：Accelerate 2026 回顾",
     "sourceUrl": "https://sellingpartners.aboutamazon.com/accelerate-2026-recap",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-07",
-    "verifyNote": "200；与 lending-2026 同源 Accelerate 2026 回顾页，curl 可达。本次未改事实。"
+    "verifiedAt": "2026-12-21",
+    "verifyNote": "200；与 lending-2026 同源 Accelerate 2026 回顾页，curl 可达。本次未改事实。（2026-12-21 复查 HTTP 200 正常）"
   },
   {
     "id": "ltl-buy-shipping-2026",
@@ -2795,8 +2795,8 @@
     "sourceName": "Amazon Selling Partners：Accelerate 2026 回顾",
     "sourceUrl": "https://sellingpartners.aboutamazon.com/accelerate-2026-recap",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-07",
-    "verifyNote": "200；sellingpartners.aboutamazon.com《At Accelerate 2026, Amazon shares new AI tools as a force multiplier for independent sellers》curl 可达，标题一致。本次未改事实。"
+    "verifiedAt": "2026-12-21",
+    "verifyNote": "200；sellingpartners.aboutamazon.com《At Accelerate 2026, Amazon shares new AI tools as a force multiplier for independent sellers》curl 可达，标题一致。本次未改事实。（2026-12-21 复查 HTTP 200 正常）"
   },
   {
     "id": "ads-agent-2026",

@@ -1,5 +1,26 @@
 [
   {
+    "id": "us-vmp-wave-2027-02-08",
+    "title": "美国 FBA 虚拟多件装新一轮自动建品：2027 年 1 月 24 日前建好，2 月 8 日自动上架开卖",
+    "regions": [
+      "US"
+    ],
+    "category": "Listing与目录",
+    "status": "即将生效",
+    "announced": "2026-12-14",
+    "effective": "2027-02-08",
+    "dateNote": "官方帮助页 GK2U2WZY6GSSTJZY 页面元数据更新日期为 2026-12-14；新一轮虚拟多件装链接将于 2027 年 1 月 24 日前全部建好供审核或删除，2027 年 2 月 8 日起对买家开卖。",
+    "zh": "亚马逊美国站更新「虚拟多件装（Virtual Multipacks）」试点时间表：针对多件购买需求强的品牌自有 FBA 单件商品，亚马逊将自动代建虚拟多件装链接，用现有单件库存发货，作为原单件 ASIN 的变体出现。新一轮链接将于 2027 年 1 月 24 日前全部建好，卖家可在「管理商品（Manage Products）」/「管理所有库存」筛选 VMP_ 前缀审核、编辑或删除；未删除的链接将于 2027 年 2 月 8 日起向买家开放购买（完整商品信息最多需 48 小时同步，主图在 2 月 8 日前不会在库存页显示）。默认按单件价乘件数定价并随单件价联动，可单独设置折扣并享 FBA 多件配送费折扣；但只能通过 Seller Central 的 Edit Virtual Multipack 页面修改（用其他页面、表格或 API 修改会导致链接损坏），且试点期间删除后无法重新激活。",
+    "orig": "“For the next wave, all listings will be created by January 24, 2027, and will be available to review or delete on Manage Products. These virtual multipacks will become available for customers to purchase on February 8, 2027. You can edit or delete the multipacks at any time.” “Virtual multipacks can only be edited through the Edit Virtual Multipack page in Seller Central. Edits through other Seller Central pages, templates, fees, API or any other tools will break the virtual multipack.”",
+    "plain": "这是啥：亚马逊美国站新一轮「虚拟多件装」来了——系统会自动把你卖得好的单件 FBA 货拼成“2 件装/多件装”新链接，直接用你仓里现有的单件库存发货，不用自己重新打包。\n跟你有没有关系：做美国站 FBA 且有品牌的卖家要注意，亚马逊会在 2027 年 1 月 24 日前自动帮你建好，你不删的话 2 月 8 日就会自动开卖；别用普通编辑页、表格或 API 去改它，不然链接会直接坏掉，而且删了在试点期恢复不了。\n你要做的事：2027 年 1 月 24 日后、2 月 8 日前，去卖家后台「管理所有库存」搜 VMP_ 检查有没有被自动建品；想要的去 Edit Virtual Multipack 页调折扣和图片，不想要的趁 2 月 8 日前删掉。",
+    "outlook": "推测主要服务亚马逊和消费者：买家一次买多件提高客单价、降低单位履约成本，亚马逊还能复用单件库存省去二次打包；对品牌卖家既是多一条拉量入口，也要盯紧自动生成的价格和标题，防止出错或误用普通工具改坏链接。库内相关：《FBA 虚拟多件装：11 月 10 日前审核，11 月 11 日自动上架》《美国 2027 年 1 月 15 日起数量折扣对所有买家开放：同一商品多件下单、比单件价便宜至少 5%，FBA 配送费每件平均少约 0.61 美元（仅标准件）》《大多数实物捆绑须原厂包装，2027 年 1 月 11 日》。",
+    "sourceName": "Amazon Seller Central 帮助页：Virtual Multipacks（GK2U2WZY6GSSTJZY）",
+    "sourceUrl": "https://sellercentral.amazon.com/help/hub/reference/external/GK2U2WZY6GSSTJZY?locale=en-US",
+    "sourceTier": "A",
+    "verifiedAt": "2026-12-22",
+    "verifyNote": "2026-12-22 核对：200；美国 Seller Central 官方帮助页 GK2U2WZY6GSSTJZY 经 headless Chrome 渲染可读，页面元数据日期 2026-12-14，2027-01-24 建好、2027-02-08 开卖、VMP_ 筛选、仅限 Edit Virtual Multipack 编辑及试点期删除不可恢复等与原文一致。"
+  },
+  {
     "id": "gwd-replenish-7-countries-2026-12-18",
     "sourceTier": "B",
     "verifiedAt": "2026-12-18",
@@ -863,8 +884,8 @@
   {
     "id": "eu-gpsr-account-health-bulk-upload-2026-11-17",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-09",
-    "verifyNote": "200；德国公告论坛 News_Amazon 帖可打开（curl 获取 __NEXT_DATA__，createdAt 2026-11-17T13:43:54Z）；GPSR 批量上传、预填模板（Vorlage）、保持原模板格式与表头等要点仍在，与原文一致；事实修正 0。对应帮助页未单独核对。 2026-12-09 复查：200；德国论坛 News_Amazon 帖可打开，GPSR 批量上传、预填模板等要点与库内一致；事实修正 0。",
+    "verifiedAt": "2026-12-22",
+    "verifyNote": "200；德国公告论坛 News_Amazon 帖可打开（curl 获取 __NEXT_DATA__，createdAt 2026-11-17T13:43:54Z）；GPSR 批量上传、预填模板（Vorlage）、保持原模板格式与表头等要点仍在，与原文一致；事实修正 0。对应帮助页未单独核对。 2026-12-09 复查：200；德国论坛 News_Amazon 帖可打开，GPSR 批量上传、预填模板等要点与库内一致；事实修正 0。 2026-12-22 复查：200；德国公告论坛官方帖经 __NEXT_DATA__ 核对正常（GPSR 批量上传）；事实修正 0。",
     "title": "欧洲账户状况看板新增 GPSR 批量上传：一次可补多个 SKU 的制造商、责任人和安全信息（按站点分别提交）",
     "regions": [
       "EU"
@@ -906,8 +927,8 @@
   {
     "id": "eu-uk-virtual-bundle-fee-discount-2026-11-16",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-08",
-    "verifyNote": "200；英国帮助页经 headless Chrome 渲染可达（Virtual Bundles 履约费减免），16 November 2026 至 16 February 2027、邀约制与库内一致；官方仍未写优惠幅度；事实修正 0。 2026-12-08 复查：200；英国帮助页经 headless Chrome 渲染可读，原文引文 4/4 命中；事实修正 0。",
+    "verifiedAt": "2026-12-22",
+    "verifyNote": "200；英国帮助页经 headless Chrome 渲染可达（Virtual Bundles 履约费减免），16 November 2026 至 16 February 2027、邀约制与库内一致；官方仍未写优惠幅度；事实修正 0。 2026-12-08 复查：200；英国帮助页经 headless Chrome 渲染可读，原文引文 4/4 命中；事实修正 0。 2026-12-22 复查：200；英国帮助页经 headless Chrome 渲染正常（Multi-Unit Fulfilment Fee Discount Programme for Virtual Bundles）；事实修正 0。",
     "title": "欧洲虚拟捆绑限时减免 FBA 配送费：2026 年 11 月 16 日至 2027 年 2 月 16 日，受邀品牌卖家给套装打折即可少付配送费（英/德/法/意/西/爱）",
     "regions": [
       "UK",
@@ -1012,8 +1033,8 @@
   {
     "id": "mx-fbm-seller-holidays-2026-11-06",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-08",
-    "verifyNote": "2026-11-25 复查：200；墨西哥论坛帖可打开（createdAt 2026-11-06T11:02Z），自定义休息日、不用假期模式等与原文一致，未修正。 2026-12-08 复查：200；墨西哥论坛官方帖可打开，自定义休息日、不用假期模式、发货和送达日顺延等与原文一致；事实修正 0。",
+    "verifiedAt": "2026-12-22",
+    "verifyNote": "2026-11-25 复查：200；墨西哥论坛帖可打开（createdAt 2026-11-06T11:02Z），自定义休息日、不用假期模式等与原文一致，未修正。 2026-12-08 复查：200；墨西哥论坛官方帖可打开，自定义休息日、不用假期模式、发货和送达日顺延等与原文一致；事实修正 0。 2026-12-22 复查：200；墨西哥论坛官方帖经 __NEXT_DATA__ 核对正常（FBM 自定义休息日）；事实修正 0。",
     "title": "墨西哥自发货可设「卖家自定义休息日」：不用开假期模式，链接照常在售，发货和送达日自动顺延",
     "regions": [
       "MX"
@@ -1033,8 +1054,8 @@
   {
     "id": "sp-api-listing-attrs-2026-11-16",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-08",
-    "verifyNote": "2026-11-25 复查：200；changelog 页可打开，11 月 11 日发布、11 月 16 日生效、Listings Items API / JSON_LISTINGS_FEED 受影响与原文一致，未修正。 2026-12-08 复查：200；SP-API changelog 页可打开，原文引文 3/3 命中，未修正；事实修正 0。",
+    "verifiedAt": "2026-12-22",
+    "verifyNote": "2026-11-25 复查：200；changelog 页可打开，11 月 11 日发布、11 月 16 日生效、Listings Items API / JSON_LISTINGS_FEED 受影响与原文一致，未修正。 2026-12-08 复查：200；SP-API changelog 页可打开，原文引文 3/3 命中，未修正；事实修正 0。 2026-12-22 复查：200；SP-API changelog 页可直接打开，正文正常；事实修正 0。",
     "title": "SP-API 11 月 16 日起：多站点 Listing 属性与枚举值再次更新，用 API / JSON 表格新建或修改带报价链接可能要补新必填项",
     "regions": [
       "US",
@@ -1162,8 +1183,8 @@
   {
     "id": "ca-cross-border-returns-2026-11-23",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-09",
-    "verifyNote": "200；加拿大论坛 News_Amazon 帖可打开（curl 获取 __NEXT_DATA__，createdAt 2026-11-06）；November 23, 2026、CAD 25 自动退款不退货、CAD 25 以上建议 48 小时内给预付退货标签等要点与原文一致；事实修正 0。 2026-12-09 复查：200；加拿大论坛官方帖可打开，原文引文命中；事实修正 0。",
+    "verifiedAt": "2026-12-22",
+    "verifyNote": "200；加拿大论坛 News_Amazon 帖可打开（curl 获取 __NEXT_DATA__，createdAt 2026-11-06）；November 23, 2026、CAD 25 自动退款不退货、CAD 25 以上建议 48 小时内给预付退货标签等要点与原文一致；事实修正 0。 2026-12-09 复查：200；加拿大论坛官方帖可打开，原文引文命中；事实修正 0。 2026-12-22 复查：200；加拿大论坛官方帖经 __NEXT_DATA__ 核对正常（11 月 23 日起退货规则）；事实修正 0。",
     "title": "加拿大 11 月 23 日起：从加拿大境外发货、没设加拿大退货地址的，CAD 25 以下退货直接退款不退货；同日可设自动“退款不退货”规则",
     "regions": [
       "CA"
@@ -1226,8 +1247,8 @@
   {
     "id": "us-fees-2027",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-08",
-    "verifyNote": "2026-11-25 复查：200；sellingpartners 页可打开，FBA 平均每件 +0.19 美元、2027-01-15 生效、2027-02-01 取消仓储利用率附加费、燃油物流附加费不变与原文一致，未修正。 2026-12-08 复查：200；sellingpartners 页可打开，FBA 平均每件 +0.19 美元、2027-01-15、2027-02-01 低库存费改 28 天供需与原文一致（库内引文中的方括号补注不影响事实）；事实修正 0。",
+    "verifiedAt": "2026-12-22",
+    "verifyNote": "2026-11-25 复查：200；sellingpartners 页可打开，FBA 平均每件 +0.19 美元、2027-01-15 生效、2027-02-01 取消仓储利用率附加费、燃油物流附加费不变与原文一致，未修正。 2026-12-08 复查：200；sellingpartners 页可打开，FBA 平均每件 +0.19 美元、2027-01-15、2027-02-01 低库存费改 28 天供需与原文一致（库内引文中的方括号补注不影响事实）；事实修正 0。 2026-12-22 复查：200；sellingpartners 官方页可直接打开，2026-11-05 公告正文正常；事实修正 0。",
     "title": "2027 年美国 FBA 费平均每件上调约 0.19 美元；2 月起仓储并成按库龄一价、低库存费改 28 天供需",
     "regions": [
       "US"
@@ -1247,8 +1268,8 @@
   {
     "id": "us-3d-printers-referral-2026-11-05",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-08",
-    "verifyNote": "2026-11-25 复查：200；帮助页 G201411300 经 headless Chrome 渲染后可读，3D 打印机 2026-11-05 起佣金 12%（前 200 美元）/5%（超出部分）与原文一致，未修正。 2026-12-08 复查：200；帮助页 G201411300 经 headless Chrome 渲染可读，3D 打印机佣金档与原文一致；事实修正 0。",
+    "verifiedAt": "2026-12-22",
+    "verifyNote": "2026-11-25 复查：200；帮助页 G201411300 经 headless Chrome 渲染后可读，3D 打印机 2026-11-05 起佣金 12%（前 200 美元）/5%（超出部分）与原文一致，未修正。 2026-12-08 复查：200；帮助页 G201411300 经 headless Chrome 渲染可读，3D 打印机佣金档与原文一致；事实修正 0。 2026-12-22 复查：200；帮助页 G201411300 经 headless Chrome 渲染正常；事实修正 0。",
     "title": "美国 3D 打印机单独推荐费档：首 200 美元 12%、超出部分 5%，2026-11-05 起",
     "regions": [
       "US"
@@ -1483,8 +1504,8 @@
   {
     "id": "eu-uk-unfulfillable-14day-disposal-2026-10-28",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-08",
-    "verifyNote": "200；爱尔兰帮助页经 headless Chrome 渲染可达；October 28, 2026、14 days 通知、含比利时/爱尔兰等 10 国，与库内一致；事实修正 0。 2026-12-08 复查：200；爱尔兰帮助页经 headless Chrome 渲染可读，Starting on 28 October 2026、14 days' notice、10 国与库内一致（引文差异仅为日期写法与撇号）；事实修正 0。",
+    "verifiedAt": "2026-12-22",
+    "verifyNote": "200；爱尔兰帮助页经 headless Chrome 渲染可达；October 28, 2026、14 days 通知、含比利时/爱尔兰等 10 国，与库内一致；事实修正 0。 2026-12-08 复查：200；爱尔兰帮助页经 headless Chrome 渲染可读，Starting on 28 October 2026、14 days' notice、10 国与库内一致（引文差异仅为日期写法与撇号）；事实修正 0。 2026-12-22 复查：200；爱尔兰帮助页经 headless Chrome 渲染正常，正文可读；事实修正 0。",
     "title": "欧洲 10 国 10 月 28 日起：没设置「不可售库存自动处理」的，亚马逊通知 14 天后直接销毁或捐掉（比利时、爱尔兰新加入）",
     "regions": [
       "EU",
@@ -1876,8 +1897,8 @@
     "sourceName": "SellersAskSellers 论坛转贴亚马逊 FBA 通知：Review your virtual multipack listings by November 10",
     "sourceUrl": "https://sellersasksellers.com/t/review-your-virtual-multipack-listings-by-november-10/7630",
     "sourceTier": "C",
-    "verifiedAt": "2026-12-08",
-    "verifyNote": "2026-11-25 复查：200；SellersAskSellers 转贴可打开，10/28 建立、11/10 前审核、11/11 上线与原文一致。再次检索官方 A/B 原文（论坛 News_Amazon / 帮助页）未找到，官方原文未找到，保留 C。 2026-12-08 复查：200；SellersAskSellers 转贴可打开，内容与库内一致。今日仍未找到可公开打开的官方 A/B 原文，官方原文未找到，保留 C；事实修正 0。"
+    "verifiedAt": "2026-12-22",
+    "verifyNote": "2026-11-25 复查：200；SellersAskSellers 转贴可打开，10/28 建立、11/10 前审核、11/11 上线与原文一致。再次检索官方 A/B 原文（论坛 News_Amazon / 帮助页）未找到，官方原文未找到，保留 C。 2026-12-08 复查：200；SellersAskSellers 转贴可打开，内容与库内一致。今日仍未找到可公开打开的官方 A/B 原文，官方原文未找到，保留 C；事实修正 0。 2026-12-22 复查：200；SellersAskSellers 历史转贴可打开。官方帮助页 GK2U2WZY6GSSTJZY 已更新为新一轮 2027-01-24 / 2027-02-08 波次（已另建 A 级条目 us-vmp-wave-2027-02-08），本条 2026-11-11 历史波次官方原文已覆盖，保留 C；事实修正 0。"
   },
   {
     "id": "fba-return-grading-2026-10-14",
@@ -2627,8 +2648,8 @@
     "sourceName": "Amazon 美国卖家论坛官方公告：New requirement for products with lithium-ion batteries shipped by air",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/2ba13eab-a0e9-43c4-b5e5-0305ae77e945",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-08",
-    "verifyNote": "200（本次 curl 直接取到美国论坛官方帖）；2026-01-01 起、超过 2.7Wh 的随附锂离子电池荷电状态须 ≤30%、无法确认则仅走陆运，与库内一致；事实修正 0。 2026-12-08 复查：200；美国论坛官方帖可打开，原文引文 3/3 命中；事实修正 0。"
+    "verifiedAt": "2026-12-22",
+    "verifyNote": "200（本次 curl 直接取到美国论坛官方帖）；2026-01-01 起、超过 2.7Wh 的随附锂离子电池荷电状态须 ≤30%、无法确认则仅走陆运，与库内一致；事实修正 0。 2026-12-08 复查：200；美国论坛官方帖可打开，原文引文 3/3 命中；事实修正 0。 2026-12-22 复查：200；美国论坛官方帖经 __NEXT_DATA__ 核对正常（2026-01-01 起 ICAO 锂离子电池空运要求）；事实修正 0。"
   },
   {
     "id": "related-accounts-2026",

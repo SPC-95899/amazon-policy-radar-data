@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-23",
+    "status": "完成",
+    "finishedAt": "2026-12-23 06:07",
+    "summary": "检索 2026-12-15–2026-12-23：Seller Central 美/加/墨/英/德/法/意/西/荷/波/瑞/比/爱 13 站官方公告论坛（categories=amzn1.spce.category.8b1ad9d2，全部 HTTP 200），新发现 2 条官方公告并入库：① 英国/爱尔兰/法/瑞/比（12-22 11:38）及德/荷/波（12-23 05:08）发布《EU CBAM certificate costs now apply to your shipments》（B 级，欧盟碳边境调节机制 CBAM 证书费自 2026-10-01 起计入由亚马逊做间接代理 IOR 的钢铁/铝/水泥/化肥/电力/氢气货件）；② 墨西哥站（12-23 01:03）发布《Obtén la nueva insignia de descuento para empresas para tener visibilidad permanente》（B 级，企业购上线红色企业折扣徽章，单件企业价满 5% 优惠自动展示、取消 4 星要求）。其余近期论坛帖均已在库或为节假日客服时段通知。官方帮助页《Changes to program policies》（GQHQGBTD7XB7EECN，headless Chrome 渲染）最新仍为 2026-12-03；About Amazon News（12-22 为娱乐/公司/可持续发展等非卖家新闻）、sellingpartners、Ads What's new（最新 12-17）、SP-API changelog（最新 12-16）、Marketplace Pulse（最新 12-17）及监管新闻检索均无其他新卖家政策。状态自动更新 0 条（无到期未切换条目）。轮换复查 10 条（verifiedAt 最旧优先：eu-uk-fba-customised-grading-2026-12-01, ltl-buy-shipping-2026, mcf-prime-2026, multichannel, nl-epr-batteries-pay-on-behalf-2026-12-08, sp-api-listing-attrs-2026-10-26, uk-bfcm-deal-deadline-2026-11-18, us-brand-store-peak-wording-2026-11-13, us-bundling-30day-grace-2026-11-26, us-customs-notification-act-hr4930-2026-11-10），全部 HTTP 200 且正文核对正常（ltl-buy-shipping-2026 再搜仍未找到官方 A/B 原文，保留 C 级），失效链接 0，内容修正 0。",
+    "addedCount": 2,
+    "items": [
+      {
+        "id": "mx-business-discount-badge-2026-12-23",
+        "title": "墨西哥站企业购上线「企业折扣」徽章：单件企业价满 5% 优惠即自动展示，取消 4 星门槛"
+      },
+      {
+        "id": "eu-cbam-certificate-costs-2026-12-22",
+        "title": "欧盟碳边境调节机制（CBAM）证书费正式计入货件：钢铁、铝等 6 类受管商品由亚马逊做 IOR 时自动扣收（追溯至 2026 年 10 月 1 日）"
+      }
+    ]
+  },
+  {
     "date": "2026-12-22",
     "status": "完成",
     "finishedAt": "2026-12-22 06:14",

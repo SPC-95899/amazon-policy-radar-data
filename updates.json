@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-25",
+    "status": "完成",
+    "finishedAt": "2026-12-25 06:08",
+    "summary": "检索 2026-12-17–2026-12-25：Seller Central 美/加/墨/英/德/法/意/西/荷/波/瑞/比/爱 13 站官方公告论坛（categories=amzn1.spce.category.8b1ad9d2&sortBy=createdAt，全部 HTTP 200）、About Amazon News、sellingpartners.aboutamazon.com、Amazon Ads What's New、SP-API Changelog 及行业新闻检索，新发现 2 条并入库：① 英/欧 10 站（12-24 06:38）同步发布《Add more products to EU stores with the European Expansion Accelerator》（B 级，欧洲扩展加速器升级，现支持向已开通欧洲站一键补齐漏上架 FBA 商品）；② SP-API 官方 Changelog（12-23）发布《New Tracking API Milestone Status Codes for North America Stores》（A 级，2027-01-27 起北美区物流追踪接口新增状态码，提醒开发者做好未知枚举兜底）。其余论坛近期帖均已在库或为节假日客服时段/贴标规范提醒；About Amazon、sellingpartners、Amazon Ads 与行业检索均无其他新卖家政策。状态自动更新 0 条（无到期未切换条目）。轮换复查 10 条（verifiedAt 最旧优先：seller-central-passkey-required-2026-09-18, sp-api-listing-attrs-2026-12-14, uk-sfp-tier-2026-10-30, us-ny-ai-chatbot-toy-ban-2027-02-22, account-id-roles, ads-agent-2026, amazon-pt-launch-2027-2026-12-10, image-compliance-checks-upload-2027-01-19, mx-isr-per-order-2026-11-07, review-requests-2026），全部 HTTP 200 且原文关键事实核对一致，失效链接 0，内容修正 0。",
+    "addedCount": 2,
+    "items": [
+      {
+        "id": "eu-uk-expansion-accelerator-existing-stores-2026-12-24",
+        "title": "欧洲扩展加速器（EEA）升级：现支持向已开通的欧洲站点一键补齐漏上架的 FBA 商品，免费同步定价和配送设置"
+      },
+      {
+        "id": "na-sp-api-tracking-milestone-codes-2027-01-27",
+        "title": "SP-API 北美物流追踪接口 2027 年 1 月 27 日起新增里程碑状态码：用固定枚举校验的 ERP / 自研系统若不兼容未知值可能报错"
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "status": "完成",
     "finishedAt": "2026-12-24 06:16",

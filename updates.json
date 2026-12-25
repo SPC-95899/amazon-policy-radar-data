@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-26",
+    "status": "完成",
+    "finishedAt": "2026-12-26 06:03",
+    "summary": "检索 2026-12-18–2026-12-26：Seller Central 美/加/墨/英/德/法/意/西/荷/波/瑞/比/爱 13 站官方公告论坛（categories=amzn1.spce.category.8b1ad9d2&sortBy=createdAt，全部 HTTP 200）、SP-API Changelog、Amazon Ads What's New、sellingpartners.aboutamazon.com、About Amazon News 及行业新闻检索，受圣诞假期影响无新增亚马逊卖家政策公告（近 7 天论坛帖均已在库或为节假日客服时段/贴标规范提醒）。状态自动更新 0 条（无到期未切换条目）。轮换复查 10 条（verifiedAt 最旧优先：safe-t, sc-provider-2026-09-01, seller-central-program-enrollments-account-settings-2026-11-18, tic-direct, uk-vat-marketplace-liability-2027-10, us-fee-category-reassign-2026-10-31, us-foreign-ior-import-rule-2026-10-19, ads-dva-onscreen-impressions-2027-01-01, ai-people-tag, title-75），9 条 HTTP 200、1 条（ppc.land）curl 403 但 WebFetch 可读，失效链接 0，内容修正 0。",
+    "addedCount": 0,
+    "items": []
+  },
+  {
     "date": "2026-12-25",
     "status": "完成",
     "finishedAt": "2026-12-25 06:08",

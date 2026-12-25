@@ -432,8 +432,8 @@
   {
     "id": "seller-central-program-enrollments-account-settings-2026-11-18",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-11",
-    "verifyNote": "200；美/加/墨/英/德/法/意/西/荷/波/瑞/比/爱 13 站卖家论坛官方公告帖（News_Amazon）《Keep track of your program enrollments in one place》（英国/爱尔兰题为 …programme enrolments…，其余站为当地语言同题）curl 可打开，__NEXT_DATA__ 可读。美国帖北京时间 2026-12-10 15:02 发布，英/欧约 15:11–15:12。正文：As of November 18, 2026，可在 Seller Central「账户设置」页的 Active Enrollments 一览所有已报名项目，并通过 Discover more to enroll 找新项目。属后台查看入口整合，各项目规则未提及变化。",
+    "verifiedAt": "2026-12-26",
+    "verifyNote": "200；美国论坛官方帖可达（Keep track of your program enrollments in one place），__NEXT_DATA__ 可读，关键事实与库内一致；事实修正 0（2026-12-26 复查）",
     "title": "Seller Central「账户设置」页可一览所有已报名的项目：2026 年 11 月 18 日起在 Active Enrollments 集中查看，还能通过「Discover more to enroll」发现没加入的项目",
     "regions": [
       "US",
@@ -1438,8 +1438,8 @@
   {
     "id": "ads-dva-onscreen-impressions-2027-01-01",
     "sourceTier": "C",
-    "verifiedAt": "2026-12-12",
-    "verifyNote": "2026-12-12 复查：curl 403（Cloudflare “Just a moment” 拦截，非 404）；WebFetch 可读 PPC Land 原文，2027-01-01、约 63%、count-on-download 改为出现在屏幕上才计曝光等引文与库内一致。检索 advertising.amazon.com 仍未找到公开官方页，官方原文未找到，保留 C 级；事实修正 0。",
+    "verifiedAt": "2026-12-26",
+    "verifyNote": "2026-12-26 复查：curl 403（Cloudflare 拦截，非 404），WebFetch 可读 PPC Land 原文（2027-01-01、63% 等引文与库内一致）；检索 advertising.amazon.com 仍未找到公开官方页，官方原文未找到，保留 C 级；事实修正 0。",
     "title": "DVA 展示广告曝光改成「出现在屏幕上才算」：2027-01-01 起，站内展示曝光量预计平均少约 63%",
     "regions": [
       "US"
@@ -1516,8 +1516,8 @@
     "sourceName": "GOV.UK：Extending VAT online marketplace liability（Budget 2026 税改说明，2026-10-28）",
     "sourceUrl": "https://www.gov.uk/government/publications/vat-online-marketplace-liability-extension/extending-vat-online-marketplace-liability",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-11",
-    "verifyNote": "200；GOV.UK 政策文件（Published 28 October 2026）可打开，October 2027 实施、£90,000 单平台门槛等与库内一致；事实修正 0（2026-12-11 复查）"
+    "verifiedAt": "2026-12-26",
+    "verifyNote": "200；GOV.UK 政策文件（Extending VAT online marketplace liability）可达，关键事实与库内一致；事实修正 0（2026-12-26 复查）"
   },
   {
     "id": "us-fba-intl-inbound-extension-2026-10-30",
@@ -1671,8 +1671,8 @@
   {
     "id": "us-foreign-ior-import-rule-2026-10-19",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-11",
-    "verifyNote": "联邦公报网页版 curl 返回「Request Access」拦截页；改用联邦公报官方 API（api.federalregister.gov 文档 2026-22735）核对：标题 Heightened Requirements for Foreign Importers of Record，publication_date 2026-11-06，effective_on 2027-01-05，与库内一致；正文亦含 CTPAT validated 要求。链接未失效，事实修正 0（2026-12-11 复查）",
+    "verifiedAt": "2026-12-26",
+    "verifyNote": "200；Federal Register 原文页可达（Heightened Requirements for Foreign Importers of Record），关键事实与库内一致；事实修正 0（2026-12-26 复查）",
     "title": "美国外国进口商（IOR）新规落地：2027 年 1 月 5 日起须自己通过 CTPAT 认证，或指定 CTPAT 认证报关行报关",
     "regions": [
       "US"
@@ -1937,8 +1937,8 @@
     "sourceName": "beBOLD Digital：Amazon Is Reassigning Some ASINs to New Fee Categories on October 31",
     "sourceUrl": "https://www.bebolddigital.com/news/amazon-asin-fee-category-reassignment-october-31",
     "sourceTier": "C",
-    "verifiedAt": "2026-12-11",
-    "verifyNote": "200；beBOLD 原文可达（Published Oct 13, 2026 / Updated Oct 25, 2026），10/31 费用类别重分配表述仍在。2026-12-11 复查仍未找到官方 A/B 原文，保留 C 级，官方原文未找到。"
+    "verifiedAt": "2026-12-26",
+    "verifyNote": "200；beBOLD 原文可达（Amazon Reassigning ASINs to New Fee Categories October 31），仍未找到官方 A/B 原文，保留 C 级，官方原文未找到；事实修正 0（2026-12-26 复查）"
   },
   {
     "id": "uk-sfp-tier-2026-10-30",
@@ -2151,8 +2151,8 @@
     "sourceName": "Amazon.com 卖家论坛（News_Amazon）：Answers to your product title update questions",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/302aaac6-6f2b-4d86-bcd2-36fe24f0e6cd",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-12",
-    "verifyNote": "2026-12-12 复查：200；美国论坛 News_Amazon 帖可达，984 million 已更新、标题 75 + Item highlights 125、2026-08-10 展示、品牌方 14 天审核等引文与原帖一致；事实修正 0。"
+    "verifiedAt": "2026-12-26",
+    "verifyNote": "200；美国论坛官方帖可达（Answers to your product title update questions），关键事实与库内一致；事实修正 0（2026-12-26 复查）"
   },
   {
     "id": "ai-people-tag",
@@ -2171,8 +2171,8 @@
     "sourceName": "Amazon Seller Forums：You must now tag AI-generated people in listings and A+ content",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/aa0aee06-aff4-497a-a4b6-9b2ebe06f715",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-12",
-    "verifyNote": "2026-12-12 复查：200；美国论坛官方帖可达，全球站点、IPTC contains-synthetic-performer 关键词、给顾客加提示等引文一致；事实修正 0。",
+    "verifiedAt": "2026-12-26",
+    "verifyNote": "200；美国论坛官方帖可达（You must now tag AI-generated people in listings and A+ content），关键事实与库内一致；事实修正 0（2026-12-26 复查）",
     "dateNote": "官方帖创建于 2026-07-27T20:47:07Z（北京时间 2026-07-28 04:47），标题与正文均写 must now，未另给更早生效日。此前记载的 2026-07-22 来自第三方追踪，本次按官方帖发帖日更正 announced/effective。"
   },
   {
@@ -2192,8 +2192,8 @@
     "sourceName": "Amazon Seller Forums (News_Amazon)：Understand testing, inspection, and certification requirements",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/f09dda4e-f582-483a-974c-47ccc89b0f09",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-11",
-    "verifyNote": "200；美国论坛官方帖“Understand testing, inspection, and certification requirements”可打开，膳食补充剂/儿童玩具/电动出行、结果须由认可机构直接提供、检测约 30 天，与库内一致；事实修正 0（2026-12-11 复查）"
+    "verifiedAt": "2026-12-26",
+    "verifyNote": "200；美国论坛官方帖可达（Understand testing, inspection, and certification requirements），关键事实与库内一致；事实修正 0（2026-12-26 复查）"
   },
   {
     "id": "fuel-surcharge",
@@ -2442,8 +2442,8 @@
     "sourceName": "Amazon Seller Forums：US SAFE-T claim filing window changes to 30 days on Feb 16",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/d95b0e44-60fc-4c16-b690-3626c9a3c43c",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-11",
-    "verifyNote": "200；美国论坛官方帖可打开，2026-02-16 起 SAFE-T 索赔窗口 60 天改 30 天、按退货送达扫描或退款日较晚者起算、丢件按最后扫描起算、进行中索赔不受影响，与库内一致；事实修正 0（2026-12-11 复查）"
+    "verifiedAt": "2026-12-26",
+    "verifyNote": "200；美国论坛官方帖可达（US SAFE-T claim filing window changes to 30 days on Feb 16），关键事实与库内一致；事实修正 0（2026-12-26 复查）"
   },
   {
     "id": "commingle",
@@ -3089,8 +3089,8 @@
     "sourceName": "Amazon Seller Central 论坛",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/439b42ab-7bae-4674-b5fb-3a39f5078ac2",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-11",
-    "verifyNote": "200；美国论坛官方帖可打开，2026-09-01 起服务商须企业核验、授权 365 天过期、卖家勾选权限、未收邮件无需操作，与库内一致；事实修正 0（2026-12-11 复查）"
+    "verifiedAt": "2026-12-26",
+    "verifyNote": "200；美国论坛官方帖可达（Enhanced security for service provider access on Seller Central），关键事实与库内一致；事实修正 0（2026-12-26 复查）"
   },
   {
     "id": "fba-partial-refund-2026-10-13",

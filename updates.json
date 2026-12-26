@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-27",
+    "status": "完成",
+    "finishedAt": "2026-12-27 06:12",
+    "summary": "检索 2026-12-19–2026-12-27：Seller Central 美/加/墨/英/德/法/意/西/荷/波/瑞/比/爱 13 站官方公告论坛（categories=amzn1.spce.category.8b1ad9d2&sortBy=createdAt，全部 HTTP 200）、SP-API Changelog（最新 12-23 已在库）、Amazon Ads What's New 及行业新闻检索，圣诞假期无新增亚马逊卖家政策公告（近 7 天论坛帖均已在库或为节假日客服时段提醒；FT 报道亚马逊与 OpenAI/Meta AI 购物代理洽谈仅为媒体报道、非政策，不入库）。状态自动更新 0 条（无到期未切换条目）。轮换复查 10 条（verifiedAt 最旧优先：uk-ireland-local-fba-lane-2026-11-05, uk-seller-wallet-gbp-2026-11-05, us-ai-enabled-toys-pre-approval-2026-12-03, us-apparel-ref-2024, us-bfcm-deal-deadline-extended-2026-10-22, us-coupon-cap-2025, us-fbm-prepaid-return-2026-12-18, us-holiday-returns-2026-11-01, at-parcel-tax-2026-10-01, bundles-2027），全部 HTTP 200 且原文关键事实核对一致，失效链接 0，内容修正 0。",
+    "addedCount": 0,
+    "items": []
+  },
+  {
     "date": "2026-12-26",
     "status": "完成",
     "finishedAt": "2026-12-26 06:03",

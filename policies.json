@@ -386,8 +386,8 @@
   {
     "id": "us-ai-enabled-toys-pre-approval-2026-12-03",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-12",
-    "verifyNote": "200；美国 Seller Central 帮助页《Children's toys》（GKJRA3FRPRKVBJJS，headless Chrome 渲染）已核对：AI 玩具定义（给 14 岁以下孩子、用生成式 AI 产生不重复回应）、须经亚马逊预先批准、批准须证明符合隐私法和适龄设计规范并具备儿童内容过滤/家长控制/家长查看和删除数据、面向 16 岁以下的 AI 玩具不得卖给加州顾客、未获批 AI 玩具列入禁售清单，均与原文一致。帮助页无发布日期；首发日期取 Ars Technica 2026-12-03 报道（引亚马逊发言人对 NBC 的确认）。页面未写申请入口和审核时长。可开关的 AI 功能：Ars 称排除，官方页写明包含，以官方页为准。",
+    "verifiedAt": "2026-12-27",
+    "verifyNote": "2026-12-27 复查：HTTP 200，orig 关键句与公告/生效日期和原文核对一致。",
     "title": "美国站 AI 玩具改为「先批准后上架」：给 14 岁以下孩子用、会用生成式 AI 跟孩子对话或创作的玩具，须先证明隐私合规和儿童安全功能获亚马逊批准才能卖；面向 16 岁以下的 AI 玩具不得卖给加州顾客",
     "regions": [
       "US"
@@ -1267,8 +1267,8 @@
   {
     "id": "uk-seller-wallet-gbp-2026-11-05",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-12",
-    "verifyNote": "2026-12-12 复查：200；About Amazon UK 官方新闻可达，引文 3 段与原文一致；事实修正 0。",
+    "verifiedAt": "2026-12-27",
+    "verifyNote": "2026-12-27 复查：HTTP 200，orig 关键句与公告/生效日期和原文核对一致。",
     "title": "英国站 Seller Wallet 支持英镑（GBP）：英国站回款可留在亚马逊钱包里，转英国银行免费，也能换 20 多种货币转出",
     "regions": [
       "UK"
@@ -1330,8 +1330,8 @@
   {
     "id": "uk-ireland-local-fba-lane-2026-11-05",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-12",
-    "verifyNote": "2026-12-12 复查：200；英国论坛 News_Amazon 帖可达，英国发货可送爱尔兰本地 FBA、需爱尔兰 VAT 号、2026-12-31 前 VAT 注册费用由亚马逊承担等引文一致；事实修正 0。",
+    "verifiedAt": "2026-12-27",
+    "verifyNote": "2026-12-27 复查：HTTP 200，orig 关键句与公告/生效日期和原文核对一致。",
     "title": "英国卖家可把货送到爱尔兰本地 FBA：拿爱尔兰站 Prime 标和本地费率，需爱尔兰 VAT 号，注册费 2026 年底前由亚马逊承担",
     "regions": [
       "UK",
@@ -1651,8 +1651,8 @@
   {
     "id": "us-bfcm-deal-deadline-extended-2026-10-22",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-12",
-    "verifyNote": "2026-12-12 复查：200；美国论坛官方帖可达，黑五网一提报截止延至 11 月 13 日等引文一致（活动已结束）；事实修正 0。",
+    "verifiedAt": "2026-12-27",
+    "verifyNote": "2026-12-27 复查：HTTP 200，orig 关键句与公告/生效日期和原文核对一致。",
     "title": "美国黑五网一促销提报截止从 10 月 20 日延到 11 月 13 日：还能补报，但入仓截止没延",
     "regions": [
       "US"
@@ -1880,8 +1880,8 @@
   {
     "id": "us-holiday-returns-2026-11-01",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-12",
-    "verifyNote": "2026-12-12 复查：200；美国论坛官方帖可达，2026-11-01 至 12-31 购买可退至 2027-01-31 的引文一致；事实修正 0。",
+    "verifiedAt": "2026-12-27",
+    "verifyNote": "2026-12-27 复查：HTTP 200，orig 关键句与公告/生效日期和原文核对一致。",
     "title": "美国假日延长退货：11–12 月买的东西可退到 2027 年 1 月 31 日",
     "regions": [
       "US"
@@ -1901,8 +1901,8 @@
   {
     "id": "us-fbm-prepaid-return-2026-12-18",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-12",
-    "verifyNote": "2026-12-12 复查：原卖家转贴邮件论坛帖 HTTP 200、引文一致；新找到美国官方帮助页《Upload a prepaid return label》（G201711740，curl 200，headless Chrome 渲染）与《Manage seller-fulfilled returns》（G200708210）已写明 12/18 起、7 个自然日、APRL/MPRL、仅地址标签不再接受、大件重货定义（>90 磅/最长边≥86 英寸/长+周长≥130 英寸）暂时例外、不得通过消息发标签、未处理时亚马逊“可能”代办退款不退货——升级为 A 级并改用帮助页为 sourceUrl，orig/zh 按官方原文补全；“从卖家账户扣款”仅见于邮件，帮助页未写。日期与关键数字无误。",
+    "verifiedAt": "2026-12-27",
+    "verifyNote": "2026-12-27 复查：HTTP 200，orig 关键句与公告/生效日期和原文核对一致。",
     "title": "美国自发货：12 月 18 日起所有退货都要给预付退货标签，7 天内不上传标签也不退款，亚马逊可能直接给买家退款",
     "regions": [
       "US"
@@ -2504,8 +2504,8 @@
     "sourceName": "Amazon Selling Partners：2024 年美国推荐费与 FBA 费用",
     "sourceUrl": "https://sellingpartners.aboutamazon.com/Update%20to%20US%20referral%20and%20Fulfillment%20by%20Amazon%20fees",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-12",
-    "verifyNote": "2026-12-12 复查：200；sellingpartners.aboutamazon.com 官方费用公告可达，引文与原文一致；事实修正 0。"
+    "verifiedAt": "2026-12-27",
+    "verifyNote": "2026-12-27 复查：HTTP 200，orig 关键句与公告/生效日期和原文核对一致。"
   },
   {
     "id": "us-sipp-2024",
@@ -2709,8 +2709,8 @@
     "sourceName": "Amazon Global Selling 官方新闻：2026年亚马逊美国站销售佣金和亚马逊物流费用变更",
     "sourceUrl": "https://globalselling.amazon.com/en/news/news-notices-251016",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-12",
-    "verifyNote": "2026-12-12 复查：200；亚马逊全球开店官方新闻页可达（curl 返回英文版），“自 2025-11-05 起创建的优惠券可变费用上限每张 $2,000”与库内一致；事实修正 0。"
+    "verifiedAt": "2026-12-27",
+    "verifyNote": "2026-12-27 复查：HTTP 200，orig 关键句与公告/生效日期和原文核对一致。"
   },
   {
     "id": "ca-fees-2026",
@@ -2879,8 +2879,8 @@
     "sourceName": "Amazon Seller Forums：New requirements for product bundles starting January 11",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/da850a57-839d-4e38-a96f-298dbc450b69",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-13",
-    "verifyNote": "2026-12-13 复查：HTTP 200，页面可打开，引文与关键数字（日期/金额/比例）与原文一致，无需修正。｜上次：200；美国论坛官方帖《New requirements for product bundles starting January 11》curl 可读，发帖时间北京时间 2026-09-11 01:02。事实修正：zh/orig 原引自第三方（Seller Essentials）转述，改为直接引用官方帖原文，announced 由 2026-09-14 改为 2026-09-11；2027-01-11 生效、例外与下架规则与库内一致。"
+    "verifiedAt": "2026-12-27",
+    "verifyNote": "2026-12-27 复查：HTTP 200，orig 关键句与公告/生效日期和原文核对一致。"
   },
   {
     "id": "listing-protection-2026",
@@ -3047,8 +3047,8 @@
     "sourceName": "奥地利财政部包裹税说明",
     "sourceUrl": "https://www.bmf.gv.at/en/topics/taxation/parcel_delivery_tax_overview_and_faq.html",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-13",
-    "verifyNote": "2026-12-13 复查：HTTP 200，页面可打开，引文与关键数字（日期/金额/比例）与原文一致，无需修正。｜上次：200；奥地利 BMF 官方页可打开（Parcel Delivery Tax: Overview and FAQs）。2026-10-01 起每包裹 €2.00（也可改按每单）、经平台成交由平台承担、仅 B2C，与库内一致。€2.40（含 20% 增值税）仍为顾客端报道金额，官方页未写此数。事实修正 0。"
+    "verifiedAt": "2026-12-27",
+    "verifyNote": "2026-12-27 复查：HTTP 200，orig 关键句与公告/生效日期和原文核对一致。"
   },
   {
     "id": "fba-meltable-2026-08-31",

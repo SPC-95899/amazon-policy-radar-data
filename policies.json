@@ -322,8 +322,8 @@
   {
     "id": "us-awd-removal-disposal-2026-12-15",
     "sourceTier": "C",
-    "verifiedAt": "2026-12-13",
-    "verifyNote": "官方原文未找到：Broadi（2026-12-07，curl 200）、DIGSOHO（2026-12-09）、Niceggie（2026-12-12，curl 200）均称来源为美国 Seller Central AWD 移除与销毁帮助页/公告，三家所述 12 月 15 日开放、销毁 2027-02-28 前免费、3 月 1 日起每箱 4.80 美元、2027-02-01 起出库处理费每箱 1.55 美元、运费另计、可选整托 LTL 或小包裹一致；美国论坛公告区 12-04 以来无此帖，帮助页编号未取得。DIGSOHO 所称“不提供单件重新贴标”仅一家提到，本条不写进标题。",
+    "verifiedAt": "2026-12-28",
+    "verifyNote": "2026-12-28 复查：第三方页 HTTP 200，12 月 15 日、2 月 28 日、4.80 美元、1.55 美元与条目一致；官方原文未找到（论坛检索不可用），保留 C 级。",
     "title": "美国 AWD 12 月 15 日起可直接退回或销毁库存：销毁到 2027 年 2 月 28 日免费、3 月 1 日起每箱 4.80 美元；退回的出库处理费 2027 年 2 月 1 日起每箱 1.55 美元，运费另算",
     "regions": [
       "US"
@@ -343,8 +343,8 @@
   {
     "id": "us-awd-capacity-limits-2027-01-07",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-13",
-    "verifyNote": "200；亚马逊全球开店韩国官方站（sell.amazon.co.kr）资讯页，页面日期 2026/11/20，原文韩文。按容量额度分“整托（palletizable）设施/标准设施”两类、2027-01-07 起新货件超总容量不能创建、只对新货件生效但现有库存和在途货计入使用量、额度按季度更新提前 6 周显示、保管预约 4–26 周且至少提前 3 周申请，均与原文一致。12 月 4 日前邮件申请调整额度的窗口已过。第三方称预约容量 2027-02-01 起按基础仓储费 +5% 计费，官方页未见，本条不写。",
+    "verifiedAt": "2026-12-28",
+    "verifyNote": "2026-12-28 复查：亚马逊官方韩国卖家站更新页 HTTP 200，2027 年 1 月 7 日与原文一致，未修正。",
     "title": "美国 AWD 2027 年 1 月 7 日起按容量额度卡新货件：额度分“整托设施”和“标准设施”两类，超过总容量的新货件建不了；可提前至少 3 周申请 4–26 周的保管预约",
     "regions": [
       "US"
@@ -364,8 +364,8 @@
   {
     "id": "fbm-ssa-auto-transit-2027-04-01",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-13",
-    "verifyNote": "200；亚马逊全球开店韩国官方站资讯页，页面日期 2026/11/27，原文韩文。美国站即日起至 2027-04-01 为过渡期、所有卖家手动设置的标准配送运输时间升级为自动、之后不能手动设置、升级前 14 天邮件通知、欧洲站同样过渡到 2027 年 4 月、OTDR 保护条件（SSA + 自动处理时间 + Buy Shipping 受保护标签，仅限从美国和中国发货的专业卖家），均与原文一致。欧洲站具体日期原文只写到“2027 年 4 月”。",
+    "verifiedAt": "2026-12-28",
+    "verifyNote": "2026-12-28 复查：亚马逊官方韩国卖家站更新页 HTTP 200，2027 年及 4 月期限与原文一致，未修正。",
     "title": "自发货运输时间改由系统自动算：美国站 2027 年 4 月 1 日前所有卖家的标准配送运输时间会被强制切换成“配送设置自动化（SSA）”，之后不能再手动设；欧洲站同样 2027 年 4 月前过渡",
     "regions": [
       "US",
@@ -989,8 +989,8 @@
   {
     "id": "ca-fbm-seller-holidays-2026-11-20",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-13",
-    "verifyNote": "2026-12-13 复查：HTTP 200，页面可打开，引文与关键数字（日期/金额/比例）与原文一致，无需修正。｜上次：200；Seller Central 加拿大论坛官方帖可打开（curl 获取 __NEXT_DATA__，createdAt 2026-11-19T18:47:23Z）。自定义休息日、不用假期模式、链接仍展示、送达日期自动调整、FBM 订单报告新增备货/运输时间列，与原文一致。事实修正 0。",
+    "verifiedAt": "2026-12-28",
+    "verifyNote": "2026-12-28 复查：加拿大站论坛官方公告帖 HTTP 200，可打开，未修正。",
     "title": "加拿大自发货可设「卖家自定义休息日」：不用开假期模式，链接照常在售，发货和送达日自动顺延",
     "regions": [
       "CA"
@@ -1288,8 +1288,8 @@
   {
     "id": "us-fba-estimated-lead-times-2026-11",
     "sourceTier": "C",
-    "verifiedAt": "2026-12-13",
-    "verifyNote": "2026-12-13 复查：HTTP 200，页面可打开，引文与关键数字（日期/金额/比例）与原文一致，无需修正。｜上次：200；SellersAskSellers 转贴仍可打开。今日检索 Seller Central / sellingpartners / sell.amazon.com 仍未找到对应官方公开页，保留 C 级。关键限定（美国、Manage Shipments、直发/AWD/GWD 可分拣货件、非保证）与转贴一致，事实修正 0。",
+    "verifiedAt": "2026-12-28",
+    "verifyNote": "2026-12-28 复查：第三方转贴页 HTTP 200，内容可读；官方原文未找到，保留 C 级。",
     "title": "美国 FBA 货件开始显示「预计入仓时长」：11 月起在 Manage Shipments 里看货多久能上架、拿到 Prime（逐步开放）",
     "regions": [
       "US"
@@ -2065,8 +2065,8 @@
     "sourceName": "Amazon Seller Forums（US）：New business hour delivery requirement for seller-fulfilled shipments",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/57222b70-40df-4574-aa0f-9f815c197987",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-13",
-    "verifyNote": "2026-12-13 复查：HTTP 200，页面可打开，引文与关键数字（日期/金额/比例）与原文一致，无需修正。｜上次：200；美国论坛官方帖可达（标题 New business hour delivery requirement for seller-fulfilled shipments）。90% 营业时间送达率、9/30 起考核、10/30 起可能对企业买家下架、FBA 不受影响、三件套保证达标，与原文一致。事实修正 0。"
+    "verifiedAt": "2026-12-28",
+    "verifyNote": "2026-12-28 复查：论坛官方公告帖 HTTP 200，可打开，未修正。"
   },
   {
     "id": "li-device-tic-2026-09-30",
@@ -2605,8 +2605,8 @@
     "sourceName": "Amazon Selling Partners：2024 年美国推荐费与 FBA 费用",
     "sourceUrl": "https://sellingpartners.aboutamazon.com/Update%20to%20US%20referral%20and%20Fulfillment%20by%20Amazon%20fees",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-13",
-    "verifyNote": "2026-12-13 复查：HTTP 200，页面可打开，引文与关键数字（日期/金额/比例）与原文一致，无需修正。｜上次：200；sellingpartners 2024 费用页可达。标准件履约费平均降 $0.20、大件降 $0.61、自 2024-04-15 起，低于 $10 商品继续每件 $0.77 折扣，与原文一致。事实修正 0。"
+    "verifiedAt": "2026-12-28",
+    "verifyNote": "2026-12-28 复查：官方页 HTTP 200，可打开，未修正。"
   },
   {
     "id": "us-returns-fee-2024",
@@ -2646,8 +2646,8 @@
     "sourceName": "Amazon Seller Forums：Updated Product Bundling policy for consumables",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/44a087bd-f831-4635-9c46-21a153705af9",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-13",
-    "verifyNote": "2026-12-13 复查：HTTP 200，页面可打开，引文与关键数字（日期/金额/比例）与原文一致，无需修正。｜上次：200；美国论坛官方帖《Updated Product Bundling policy for consumables》curl 可读。事实修正：zh/orig 原引自第三方转述（且引文把 Effective 写成 Beginning），改为官方原文，并补充“现有捆绑 2024 年 Q4 末才执行、提前 30 天通知”；日期与站点范围（美国）与库内一致。"
+    "verifiedAt": "2026-12-28",
+    "verifyNote": "2026-12-28 复查：论坛官方公告帖 HTTP 200，可打开，未修正。"
   },
   {
     "id": "us-fees-2025",
@@ -2667,8 +2667,8 @@
     "sourceName": "Amazon Selling Partners：2025 年美国推荐费与 FBA 费用",
     "sourceUrl": "https://sellingpartners.aboutamazon.com/update-to-us-referral-and-fulfillment-by-amazon-fees-for-2025",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-13",
-    "verifyNote": "2026-12-13 复查：HTTP 200，页面可打开，引文与关键数字（日期/金额/比例）与原文一致，无需修正。｜上次：200；sellingpartners 2025 费用页可达。不提高美国推荐费和 FBA 费、不新增费种、大件最少分仓入库配置费平均每件降 $0.58（2025-01-15）、新选品计划新父 ASIN 在 2024-12-01 至 2025-03-31 货件前 100 件免入库配置费，与原文一致。事实修正 0。"
+    "verifiedAt": "2026-12-28",
+    "verifyNote": "2026-12-28 复查：官方页 HTTP 200，2025 年费用不上调表述与条目一致，未修正。"
   },
   {
     "id": "us-fees-2026",
@@ -2688,8 +2688,8 @@
     "sourceName": "Amazon Selling Partners：Update to U.S. Referral and Fulfillment by Amazon fees for 2026（2025-10-15）",
     "sourceUrl": "https://sellingpartners.aboutamazon.com/update-to-u-s-referral-and-fulfillment-by-amazon-fees-for-2026",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-13",
-    "verifyNote": "2026-12-13 复查：HTTP 200，页面可打开，引文与关键数字（日期/金额/比例）与原文一致，无需修正。｜上次：200；sellingpartners 2026 费用页可达。FBA 费平均每件上调约 $0.08、不到均价 0.5%、不新增费种、除非另有说明自 2026-01-15 生效，与原文一致。事实修正 0。"
+    "verifiedAt": "2026-12-28",
+    "verifyNote": "2026-12-28 复查：官方页 HTTP 200，平均每件 0.08 美元、1 月 15 日与条目一致，未修正。"
   },
   {
     "id": "us-coupon-cap-2025",

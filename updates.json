@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-12-28",
+    "status": "完成",
+    "finishedAt": "2026-12-28 06:04",
+    "summary": "检索 2026-12-20–2026-12-28：Seller Central 美/加/墨/英/德/法/意/西/荷/波/瑞/比/爱 13 站官方公告论坛（categories=amzn1.spce.category.8b1ad9d2&sortBy=createdAt，全部 HTTP 200）、SP-API Changelog（最新 12-23 已在库）、Amazon Ads What's New、sellingpartners.aboutamazon.com 及行业新闻检索，圣诞假期后无新增亚马逊卖家政策公告（近 7 天论坛帖均已在库或为节假日客服时段/贴标规范提醒）。状态自动更新 0 条（无到期未切换条目）。轮换复查 10 条（verifiedAt 最旧优先：bundles-consumable-2024, ca-fbm-seller-holidays-2026-11-20, fbm-ssa-auto-transit-2027-04-01, us-awd-capacity-limits-2027-01-07, us-awd-removal-disposal-2026-12-15, us-fba-estimated-lead-times-2026-11, us-fbm-business-hour-2026, us-fees-2025, us-fees-2026, us-fulfillment-cut-2024），全部 HTTP 200，失效链接 0，修正 0；us-awd-removal-disposal-2026-12-15、us-fba-estimated-lead-times-2026-11 仍未找到官方原文，保留 C 级。",
+    "addedCount": 0,
+    "items": []
+  },
+  {
     "date": "2026-12-27",
     "status": "完成",
     "finishedAt": "2026-12-27 06:12",

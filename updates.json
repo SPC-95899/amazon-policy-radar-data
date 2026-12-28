@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-29",
+    "status": "完成",
+    "finishedAt": "2026-12-29 06:08",
+    "summary": "检索 2026-12-21–2026-12-29：Seller Central 美/加/墨/欧官方公告线索、Amazon Ads 帮助中心与 What's New、SP-API Changelog 及行业新闻（Ecom Rundown 12-28 周报、PPC Land 等）检索。新增 2 条：亚马逊广告旧报告中心 2027-01-31 关闭（官方帮助页，A 级）；美国广告 2027-01-01 起加州 AI 人物/声音须披露（官方页链接未找到，C 级）。Instinct AI 助手推荐亚马逊商品、亚马逊与 OpenAI/Meta 洽谈仅为产品/媒体新闻，不入库。状态自动更新 0 条（无到期未切换条目）。轮换复查 10 条（verifiedAt 最旧优先：us-inbound-placement-2024, ca-fees-2026, commingle, de-awd-without-pan-eu-2026-11-20, eu-epr-pay-on-behalf-fee-billing-2026-12, eu-ioss-150-threshold-removal-2028-07-01, eu-uk-premium-shipping-opt-in-2026-11-21, mx-customs-valuation-reform-2027-01-01, sp-api-ivp-eu-jp-ca-2026-10-29, sp-api-settlement-report-v1-removal-2026-11-11），全部 HTTP 200，失效链接 0，修正 0。",
+    "addedCount": 2,
+    "items": [
+      {
+        "id": "ads-legacy-reports-shutdown-2027-01-31",
+        "title": "亚马逊广告旧报告中心 2027 年 1 月 31 日关闭：1 月 18 日起只读，到期没迁移的已存/定时报告和历史数据永久删除（Sponsored 广告 + DSP）"
+      },
+      {
+        "id": "us-ads-ai-people-california-disclosure-2027-01-01",
+        "title": "美国广告：2027 年 1 月 1 日起，给加州买家看的广告里有 AI 生成的假人或声音必须标注（继纽约之后），上传素材时要勾选新声明框"
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "status": "完成",
     "finishedAt": "2026-12-28 06:04",

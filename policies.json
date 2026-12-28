@@ -1,5 +1,51 @@
 [
   {
+    "id": "ads-legacy-reports-shutdown-2027-01-31",
+    "sourceTier": "A",
+    "verifiedAt": "2026-12-29",
+    "verifyNote": "2026-12-29 新增：advertising.amazon.com 帮助页 HTTP 200，WebFetch 可读（页面标注 Updated on Dec 22, 2026）；1 月 18 日只读、1 月 31 日下线并永久删除、迁移工具仅迁 24 个月内活跃报告等引文与原文一致。最初上线公告日期（据 PPC Land 为 2026-06-08 的 What's new）未在官方页直接核实。",
+    "title": "亚马逊广告旧报告中心 2027 年 1 月 31 日关闭：1 月 18 日起只读，到期没迁移的已存/定时报告和历史数据永久删除（Sponsored 广告 + DSP）",
+    "regions": [
+      "US",
+      "CA",
+      "MX",
+      "EU",
+      "UK"
+    ],
+    "category": "广告",
+    "status": "即将生效",
+    "announced": "2026-12-22",
+    "effective": "2027-01-31",
+    "dateNote": "announced 按官方帮助页最新更新日（Dec 22, 2026）记；该页 12 月 3 日版已写 1 月 31 日关闭。只读日 2027-01-18、关闭日 2027-01-31 均出自官方页。官方页未单列站点，按全球广告控制台记录地区。",
+    "zh": "亚马逊广告帮助中心《Migrate your scheduled reports to unified reporting》（2026-12-22 更新）写明：Sponsored ads reports 和 Amazon DSP reports 两个旧报告页面将于 2027 年 1 月 31 日关闭，届时仍留在这些页面上的已保存报告、定时报告和历史数据将被永久删除。2027 年 1 月 18 日起旧报告进入只读：不能新建或编辑，已有定时报告继续发送直到关闭。可手动在统一报告（unified reporting）里重建，或用页面顶部蓝色横幅的「Start migration」一键迁移；迁移工具只迁最近 24 个月内仍活跃的已存/定时报告，部分报告类型和字段无法迁移（如行业标准、基准报告需改用模板）。",
+    "orig": "Amazon Ads Support Center, “Migrate your scheduled reports to unified reporting” (Updated on Dec 22, 2026): “Sponsored ads reports and Amazon DSP reports are shutting down on January 31, 2027. After this date, all saved reports, scheduled reports, and historical data still on these pages will be permanently deleted.” “January 18, 2027 | Existing reports are now read-only | On this date, net new report creation and editing will be disabled.” “You can only migrate active saved or scheduled reports within the last 24 months.”",
+    "plain": "这是啥：亚马逊广告后台的旧版「广告报告」页面 1 月 18 日起只能看不能改，1 月 31 日直接关掉，里面没搬走的定时报告和历史数据会被永久删掉。\n跟你有没有关系：你在广告后台建过定时报告、或靠旧报告页拉数据做投放筛选，就有关系；只在新的统一报告里看数据的，影响不大。\n你要做的事：1 月 18 日前在广告后台点横幅里的「Start migration」把定时报告迁到统一报告，迁不过去的手动重建；想留的历史数据趁早下载存好。",
+    "outlook": "服务对象：主要是亚马逊（统一报表系统、减少维护旧系统），其次是广告主（数据口径统一）。推测：关闭后 SP-API/广告 API 侧的旧报告接口也可能继续收紧，依赖第三方工具拉报告的卖家要确认工具已切换。库内相关：《DVA 展示广告曝光改成「出现在屏幕上才算」：2027-01-01 起，站内展示曝光量预计平均少约 63%》《美国广告：全漏斗广告已开放，DVA+ 10 月底铺开》。",
+    "sourceName": "Amazon Ads Support Center（亚马逊广告帮助中心）",
+    "sourceUrl": "https://advertising.amazon.com/help/GK3JZZE5QLTF8U8A"
+  },
+  {
+    "id": "us-ads-ai-people-california-disclosure-2027-01-01",
+    "sourceTier": "C",
+    "verifiedAt": "2026-12-29",
+    "verifyNote": "2026-12-29 新增：PPC Land 原文 WebFetch 可读（2026-12-19 发布，引述亚马逊广告帮助页 2026-12-17 改版内容）；检索 advertising.amazon.com 未找到该帮助页公开链接，官方原文未找到，保留 C 级。",
+    "title": "美国广告：2027 年 1 月 1 日起，给加州买家看的广告里有 AI 生成的假人或声音必须标注（继纽约之后），上传素材时要勾选新声明框",
+    "regions": [
+      "US"
+    ],
+    "category": "广告",
+    "status": "即将生效",
+    "announced": "2026-12-17",
+    "effective": "2027-01-01",
+    "dateNote": "据 PPC Land，亚马逊广告帮助页于 2026-12-17 改版加入加州（依据加州 SB 1050），纽约要求自 2026-06-09 已生效。官方页原文链接未取得。",
+    "zh": "据 PPC Land 2026 年 12 月 19 日报道：亚马逊广告 12 月 17 日改写帮助页《AI-generated people in ads: New York and California disclosure requirements》，规定含「合成表演者」（写实的 AI 生成虚构人物）的广告在投放给纽约（2026-06-09 起）和加州（2027-01-01 起）的用户时须有明显披露。用亚马逊广告自带 AI 工具生成且未改动的素材，亚马逊自动加标识；其他来源或下载后修改过的素材，广告主上传时要勾选「Asset includes any AI-generated fictitious person or voice that a customer might think is a real person」（首次把 AI 声音也纳入）；第三方投放的视频/展示广告须在广告内自行加披露。",
+    "orig": "Amazon Ads help page (as quoted by PPC Land, 19 Dec 2026): “Certain U.S. states require that advertisements containing synthetic performers (such as photorealistic or AI-generated depictions of fictitious people) include a conspicuous disclosure when those ads are served to shoppers or viewers in those states.” “Advertisers must accurately disclose when synthetic performers are featured in their advertisements.” Upload checkbox: “Asset includes any AI-generated fictitious person or voice that a customer might think is a real person.”",
+    "plain": "这是啥：从 1 月 1 日起，广告里只要有 AI 做出来的「假真人」或 AI 配音，给加州（纽约早就要求了）买家看时必须标明是 AI 的。\n跟你有没有关系：你的视频广告、展示广告或品牌广告用了 AI 模特、AI 数字人或 AI 配音，就有关系；只投普通商品推广、素材全是真人或无人物的，基本无关。\n你要做的事：翻一遍现有广告素材，有 AI 人物或 AI 声音的，在广告后台上传时勾上那个 AI 声明框；用亚马逊自带 AI 工具生成且没改过的不用管。",
+    "outlook": "服务对象：主要是政府/消费者（加州 SB 1050、纽约法律要求 AI 人物透明），亚马逊借此把合规责任落到广告主。推测：更多州会跟进，亚马逊页面写的「currently」意味着名单会加长；未勾选可能导致广告被拒或下架。库内相关：《写实 AI 生成人物的图片和视频必须打 IPTC 标记》《美国站 AI 玩具改为「先批准后上架」…》。",
+    "sourceName": "PPC Land（引述亚马逊广告帮助页）",
+    "sourceUrl": "https://ppc.land/amazon-ads-with-ai-made-people-need-a-california-label-from-january-1/"
+  },
+  {
     "id": "eu-uk-expansion-accelerator-existing-stores-2026-12-24",
     "sourceTier": "B",
     "verifiedAt": "2026-12-25",
@@ -776,8 +822,8 @@
   {
     "id": "mx-customs-valuation-reform-2027-01-01",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-14",
-    "verifyNote": "200；墨西哥官方公报 DOF 2026-10-23《DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Aduanera》页面 curl 可读：第一过渡条款 2027-01-01 生效；申报价低于相同或类似商品成交价时海关“依职权启动核查”；预防性扣押适用的商品、比例和程序须由海关主管部门最迟 2026-12-31 在 DOF 公布；差额 <20% 可用现金押金或海关担保账户替换扣押、≥20% 只能用现金押金。墨西哥站卖家论坛官方帖《Revisar las declaraciones aduaneras de México antes del 1 de enero de 2027》（北京时间 2026-11-30 18:17）同样可读，“取消原 50% 差额扣押门槛”一句仅据亚马逊帖，未在 DOF 正文逐条核对旧条文。 2026-12-14 复查：DOF 页从本机 curl 超时（000），改用 WebFetch 取得 200，法令正文第 144 条 XII、过渡条款“1 de enero de 2027”及“a más tardar el 31 de diciembre de 2026”与库内引文一致；事实修正 0。",
+    "verifiedAt": "2026-12-29",
+    "verifyNote": "2026-12-29 复查：HTTP 200，页面可读；关键日期在原文中可检索到，与库内一致；事实修正 0。",
     "title": "墨西哥海关 2027 年 1 月 1 日起严查低报货值：申报价低于同类商品成交价就会被核查，可能被查验、延误甚至扣货（亚马逊提醒年前自查报关单）",
     "regions": [
       "MX"
@@ -797,8 +843,8 @@
   {
     "id": "eu-epr-pay-on-behalf-fee-billing-2026-12",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-14",
-    "verifyNote": "200；法国站卖家论坛官方公告帖《Mise à jour de la facturation des frais du service REP : nous payons en votre nom》curl 取 __NEXT_DATA__ 可读（北京时间 2026-12-01 05:40），西班牙、意大利、比利时站同时间发布同内容帖；写明 2026 年 12 月起分阶段推行、上线前会通知、费用仍为每个 EPR 类别每年 25 欧元、不再为服务费预留储备金、服务费与生态费分开开票。具体到每个账户的生效日未公布。 2026-12-14 复查：200；页面可打开（论坛 __NEXT_DATA__），orig 引文与关键数字/日期与原文一致；事实修正 0。",
+    "verifiedAt": "2026-12-29",
+    "verifyNote": "2026-12-29 复查：HTTP 200，页面可读；与库内一致；事实修正 0。",
     "title": "法国、西班牙、意大利、比利时 EPR「亚马逊代缴」服务费改扣法：12 月起分批改为报名后 30 天内直接从卖家账户扣，不再预留储备金（仍是每类每年 25 欧元）",
     "regions": [
       "EU"
@@ -945,8 +991,8 @@
   {
     "id": "eu-uk-premium-shipping-opt-in-2026-11-21",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-14",
-    "verifyNote": "200；英国论坛官方帖《Enrol for Premium Shipping Options in Seller Central》curl 可读，英/德/法/意/西新达标卖家改为自行开通等引文与库内一致；事实修正 0。 2026-12-14 复查：200；页面可打开（论坛 __NEXT_DATA__），orig 引文与关键数字/日期与原文一致；事实修正 0。",
+    "verifiedAt": "2026-12-29",
+    "verifyNote": "2026-12-29 复查：HTTP 200，页面可读；关键日期在原文中可检索到，与库内一致；事实修正 0。",
     "title": "英国和欧洲四国「优质配送选项」改为自行开通：新达标卖家不再自动开通，须在账户状况里报名（英/德/法/意/西）",
     "regions": [
       "UK",
@@ -967,8 +1013,8 @@
   {
     "id": "de-awd-without-pan-eu-2026-11-20",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-14",
-    "verifyNote": "200；英国论坛官方帖《Your products listed in Germany no longer need Pan-EU FBA enrolment for AWD》curl 可读，引文与库内一致；事实修正 0。 2026-12-14 复查：200；页面可打开（论坛 __NEXT_DATA__），orig 引文与关键数字/日期与原文一致；事实修正 0。",
+    "verifiedAt": "2026-12-29",
+    "verifyNote": "2026-12-29 复查：HTTP 200，页面可读；关键日期在原文中可检索到，与库内一致；事实修正 0。",
     "title": "德国站商品入 AWD 不再要求先报名泛欧 FBA：没加入 Pan-EU 也能把德国在售商品大宗存进 AWD，再自动补到 FBA",
     "regions": [
       "EU",
@@ -1225,8 +1271,8 @@
   {
     "id": "eu-ioss-150-threshold-removal-2028-07-01",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-14",
-    "verifyNote": "200；欧盟委员会税务与海关总司新闻页（2026-11-09）curl 可打开，理事会就取消 IOSS €150 门槛达成一致、2028-07-01 起适用等引文与库内一致；事实修正 0。 2026-12-14 复查：200；页面可打开（官方页），orig 引文与关键数字/日期与原文一致；事实修正 0。",
+    "verifiedAt": "2026-12-29",
+    "verifyNote": "2026-12-29 复查：HTTP 200，页面可读；关键日期在原文中可检索到，与库内一致；事实修正 0。",
     "title": "欧盟计划取消进口一站式申报（IOSS）€150 上限：2028 年 7 月起，从欧盟外卖给欧盟消费者的货不论多贵，都由亚马逊等平台代收增值税（成员国已达成一致，尚未正式通过）",
     "regions": [
       "EU"
@@ -1246,8 +1292,8 @@
   {
     "id": "sp-api-settlement-report-v1-removal-2026-11-11",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-14",
-    "verifyNote": "200；SP-API changelog 官方页（2026-03-09 发布）curl 可读，2026-11-11 下线 XML 与旧版 Flat File 结算报告、改用 Flat File V2、适用所有站点与库内一致；事实修正 0。 2026-12-14 复查：200；页面可打开（官方页），orig 引文与关键数字/日期与原文一致；事实修正 0。",
+    "verifiedAt": "2026-12-29",
+    "verifyNote": "2026-12-29 复查：HTTP 200，页面可读；关键日期在原文中可检索到，与库内一致；事实修正 0。",
     "title": "旧版结算报告 11 月 11 日起下线：XML 结算报告和旧版 Flat File 结算报告停用，统一改用 Flat File V2（所有站点）",
     "regions": [
       "GLOBAL"
@@ -1414,8 +1460,8 @@
   {
     "id": "sp-api-ivp-eu-jp-ca-2026-10-29",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-14",
-    "verifyNote": "200；SP-API changelog 官方页（2026-10-28 发布）curl 可读，2026-10-29 起 Listings Items API 接受 IVP 受众值、7 个站点、需加入 IVP 计划等与库内一致；事实修正 0。 2026-12-14 复查：200；页面可打开（官方页），orig 引文与关键数字/日期与原文一致；事实修正 0。",
+    "verifiedAt": "2026-12-29",
+    "verifyNote": "2026-12-29 复查：HTTP 200，页面可读；关键日期在原文中可检索到，与库内一致；事实修正 0。",
     "title": "企业购行业垂直定价（IVP）扩到加/欧/日：10 月 29 日起可用 API 按教育/医疗/政府等行业设 B2B 价",
     "regions": [
       "CA",
@@ -2462,8 +2508,8 @@
     "sourceName": "Amazon Seller Forums：Commingling practices will end effective March 31, 2026",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/106d0747-e5c6-44d8-86f3-7669f11238fe",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-14",
-    "verifyNote": "200；美国论坛官方帖《Commingling practices will end effective March 31, 2026》curl 可读。事实修正：zh/orig 原引自第三方追踪页，改为直接引用官方帖原文；announced 按官方帖北京时间由 2025-12-08 改为 2025-12-09；3/31 生效与条码规则与库内一致。 2026-12-14 复查：200；页面可打开（论坛 __NEXT_DATA__），orig 引文与关键数字/日期与原文一致；事实修正 0。",
+    "verifiedAt": "2026-12-29",
+    "verifyNote": "2026-12-29 复查：HTTP 200，页面可读；关键日期在原文中可检索到，与库内一致；事实修正 0。",
     "dateNote": "美国论坛官方帖北京时间 2025-12-09 02:12 发布（美国时间 12-08），2026-03-31 及之后发出的库存适用新规则。"
   },
   {
@@ -2545,8 +2591,8 @@
     "sourceName": "Amazon Selling Partners：2024 年美国推荐费与 FBA 费用",
     "sourceUrl": "https://sellingpartners.aboutamazon.com/Update%20to%20US%20referral%20and%20Fulfillment%20by%20Amazon%20fees",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-13",
-    "verifyNote": "2026-12-13 复查：HTTP 200，页面可打开，引文与关键数字（日期/金额/比例）与原文一致，无需修正。｜上次：200；sellingpartners 2024 费用页可达（与履约费下调等同页）。入库配置费自 2024-03-01 起适用、收货后 45 天收取，平均标准件 $0.27、大件 $1.58，与原文一致。事实修正 0。"
+    "verifiedAt": "2026-12-29",
+    "verifyNote": "2026-12-29 复查：HTTP 200，页面可读；关键日期在原文中可检索到，与库内一致；事实修正 0。"
   },
   {
     "id": "us-low-inventory-2024",
@@ -2730,8 +2776,8 @@
     "sourceName": "Amazon.ca 卖家论坛官方公告（News_Amazon）：2026 Updates to Canada referral and Fulfilment by Amazon fees",
     "sourceUrl": "https://sellercentral.amazon.ca/seller-forums/discussions/t/a9383e96-87ef-484e-bbe7-cc07584331bb",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-14",
-    "verifyNote": "200；加拿大论坛 News_Amazon 官方帖《2026 Updates to Canada referral and Fulfilment by Amazon fees》curl 可读，发帖时间北京时间 2025-10-16。事实修正：announced 由 2025-11-05 改为 2025-10-16；orig 中 MCF 2026-01-15 一句并不在论坛帖内，改标为来自此前核对的费用帮助页（本次未重新打开）。不上调费率、优惠券封顶 CAD 500、清算 15% 推荐费加处理费 CAD 0.25–1.90（超 5 kg 每公斤加 CAD 0.20）与库内一致。 2026-12-14 复查：200；加拿大论坛官方帖可打开，“no increases”、2025-11-05、优惠券费上限 CAD 500 与原文一致（MCF 2026-01-15 引文来自帮助页，前次已核）；事实修正 0。"
+    "verifiedAt": "2026-12-29",
+    "verifyNote": "2026-12-29 复查：HTTP 200，页面可读；关键日期在原文中可检索到，与库内一致；事实修正 0。"
   },
   {
     "id": "peak-fees-2026",

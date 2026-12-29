@@ -1,5 +1,93 @@
 [
   {
+    "id": "product-opportunity-explorer-market-demand-2026-12-29",
+    "sourceTier": "B",
+    "verifiedAt": "2026-12-30",
+    "verifyNote": "2026-12-30 新增：美国卖家论坛 News_Amazon 官方公告 HTTP 200，__NEXT_DATA__ 可读，北京时间 2026-12-29 01:48 发布；40 倍关键词、未满足需求标签等与原文一致。加、墨及欧洲各站论坛同期发布相同公告。原文未单列生效日期，按公告表示现已可用记录。",
+    "title": "商机探测器（Product Opportunity Explorer）改版：新增全市场总需求，评估的关键词数量是原来细分市场的 40 倍，“未满足需求”改成标签（美/加/墨/欧）",
+    "regions": [
+      "US",
+      "CA",
+      "MX",
+      "EU",
+      "UK"
+    ],
+    "category": "平台工具",
+    "status": "已生效",
+    "announced": "2026-12-29",
+    "effective": "2026-12-29",
+    "dateNote": "美国论坛官方帖北京时间 2026-12-29 01:48（美国时间 2026-12-28）发布，正文表示该功能现已可用，故 effective 按公告日记。",
+    "zh": "亚马逊卖家论坛官方公告：Product Opportunity Explorer（商机探测器）现在同时显示未满足需求和全市场总需求，帮助卖家估算市场规模、寻找上新机会。亚马逊增加了更多站内搜索数据，原来的“细分市场（niches）”改称为“市场需求（market demand）”或“购买意向（purchase intent）”。原“未满足需求”标签页改为同名标签和表格列，用来标出客户需求尚未被满足的机会；全市场总需求评估的关键词数量是原细分市场的 40 倍。未满足需求、全市场总需求、个性化推荐、搜索增长和品质改进建议集中在 Explore All Opportunities 页面。搜索、趋势、产品、搜索词和下载功能不变。",
+    "orig": "News_Amazon (US Seller Forums, Dec 29, 2026 Beijing time): “Product Opportunity Explorer now shows both unmet demand and total market demand, so you can size up your market and find launch opportunities more easily.” “More customer searches: Total market demand evaluates 40x more keywords than niches, which can help you spot opportunities sooner.” “Search, trends, products, search terms, and downloads all work as they did before.”",
+    "plain": "这是啥：亚马逊用来找新品的「商机探测器」升级了，现在能看到整个市场有多少人想买，还能标出买家需求没被满足的地方，看的搜索词数量是以前的 40 倍。\n跟你有没有关系：有，你做多品铺货，用它找美国站新品（比如宠物用品）会多一些线索；不强制使用，旧的搜索、趋势和下载还跟以前一样。\n你要做的事：下次选品时打开商机探测器的 Explore All Opportunities 页面，优先看带「未满足需求」标签的方向，再结合成本和利润小批量测试。",
+    "outlook": "服务于亚马逊和卖家：帮助卖家找到并上架客户需要的商品，从而增加亚马逊的商品丰富度和交易。推测：该工具会成为亚马逊引导卖家选品的主要入口，以前按“细分市场”保存的分析习惯或报表口径需要对照新名称重新理解。库内相关：《墨西哥站 FBA 上线「需求预测」查看与下载：单品可看未来 40 周每周需求、全店可导出 26 周预测，附 52 周历史与同比》《美国 FBA 新增「预计低库存」提前预警：11 月 30 日起，健康库存若预计 42 天内跌破建议最低库存，系统会提前标出哪天不够、为什么》",
+    "sourceName": "Amazon Seller Forums（美国，官方公告）：Get more demand data in Product Opportunity Explorer",
+    "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/402e311a-483d-4cf4-9ef3-d746bc889ed1"
+  },
+  {
+    "id": "us-seller-assistant-deal-eligibility-2026-12-28",
+    "sourceTier": "B",
+    "verifiedAt": "2026-12-30",
+    "verifyNote": "2026-12-30 新增：美国卖家论坛 News_Amazon 官方公告 HTTP 200，__NEXT_DATA__ 可读，北京时间 2026-12-28 22:02 发布；仅限美国站自助促销（Deals）、三项常见原因及提问方式与原文一致。",
+    "title": "美国站可用卖家助手查询商品能否参加自助促销（Deals）：直接说明不能参加的原因和修改步骤",
+    "regions": [
+      "US"
+    ],
+    "category": "平台工具",
+    "status": "已生效",
+    "announced": "2026-12-28",
+    "effective": "2026-12-28",
+    "dateNote": "美国论坛官方帖北京时间 2026-12-28 22:02 发布，正文表示现已可用，故 effective 按公告日记。",
+    "zh": "亚马逊美国卖家论坛官方公告：卖家现在可以用 Seller Assistant（卖家助手）检查商品是否有资格参加促销活动（Deals），快速找出并解决资格问题。该功能适用于美国站的自助促销。卖家助手会确认商品是否符合资格，或解释不符合的原因并给出达到资格的步骤。常见原因包括星级评分低、商品状况和商品退货率。在 Seller Central 打开卖家助手，询问“Is ASIN [your ASIN] eligible for deals?”即可。",
+    "orig": "News_Amazon (US Seller Forums, Dec 28, 2026 Beijing time): “You can now use Seller Assistant to check whether your products are eligible for deals, helping you quickly find and fix eligibility issues. This feature is available for self-service deals in the US store.” “Common reasons include: • Low star rating • Item condition • Item return rate” “Is ASIN [your ASIN] eligible for deals?”",
+    "plain": "这是啥：美国站现在可以问卖家助手“我的商品能不能参加促销活动”，不能参加的话，它会告诉你原因（比如评分低、商品成色、退货太多）和怎么改。\n跟你有没有关系：有，你在美国站给商品做促销清库存或拉销量时能省点时间；它只是查询工具，没有改变参加促销的门槛。\n你要做的事：想给某个商品报名促销前，在后台卖家助手里问“Is ASIN [你的 ASIN] eligible for deals?”，按提示改完再报名，并先算好打折后还赚不赚钱。",
+    "outlook": "服务于亚马逊和卖家：让卖家自行排查促销资格问题，减少对客服的依赖。推测：亚马逊还会继续把更多查询功能放进卖家助手，并可能扩展到其他站点。库内相关：《卖家助手 / Amazon Quick / 外部 AI 插件：假期可用，Quick Plus 年底前可免费用一年》《企业购 Business Discount 徽章：单件企业价满 5% 即可展示（美国、加拿大）》《美国黑五网一促销提报截止从 10 月 20 日延到 11 月 13 日：还能补报，但入仓截止没延》",
+    "sourceName": "Amazon Seller Forums（美国，官方公告）：Check deal eligibility with Seller Assistant",
+    "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/b3cd3eed-5339-4c4f-8b98-b4b9a9582a6a"
+  },
+  {
+    "id": "ads-api-flight-pacing-metrics-removal-2027-01-15",
+    "sourceTier": "A",
+    "verifiedAt": "2026-12-30",
+    "verifyNote": "2026-12-30 新增：Amazon Ads API 官方指南页 HTTP 200，官方 Markdown 正文可读；发布日期 2026-12-23 取自 Amazon Ads API 官方 Release Notes。13 个指标、2026-12-17 起返回空值、2027-01-15 起报错及替代查看方式均与原文一致。",
+    "title": "亚马逊广告 API 报告 2027 年 1 月 15 日起删除 13 个广告投放进度指标：这些字段已从 12 月 17 日起返回空值，到期仍请求会报错",
+    "regions": [
+      "GLOBAL"
+    ],
+    "category": "广告",
+    "status": "即将生效",
+    "announced": "2026-12-23",
+    "effective": "2027-01-15",
+    "dateNote": "Amazon Ads API Release Notes 2026-12-23 记录；2026-12-17 至 2027-01-14 这些字段返回空值，2027-01-15 起包含这些字段的请求报错。官方页未单列站点，按全球广告接口记录。",
+    "zh": "Amazon Ads API 官方说明：2027 年 1 月 15 日将从报告 API v1 中删除 13 个当前广告投放进度指标（metric.currentFlight...）。2026 年 12 月 17 日至 2027 年 1 月 14 日，包含这些指标的请求仍能生成报告，但这些字段返回空值并附带弃用警告；2027 年 1 月 15 日起，包含任一此类指标的请求将返回错误。报告 API v1 中没有替代指标，需在此日期前从 fields 数组中删除这些字段。广告主可在广告活动管理器的 Pacing 卡片中查看展示、视频和音频广告的投放进度，或询问 Amazon Ads Agent。",
+    "orig": "Amazon Ads API, “Current flight pacing metrics deprecation”: “We are removing 13 current flight pacing metrics from the reporting API v1 on January 15, 2027.” “Starting January 15, 2027 | Requests that include any of these metrics return a structured error with remediation guidance.” “These metrics have no replacement in the reporting API v1.”",
+    "plain": "这是啥：亚马逊广告接口要删掉 13 个用来看“广告钱花得快不快”的数据项，这些数据现在已经变成空白，2027 年 1 月 15 日起如果还去要，整份报告都会出错。\n跟你有没有关系：只有你或你的广告工具通过广告接口自动拉这些投放进度数据时才有关系；平时在广告后台手动看商品推广广告的，基本不受影响。\n你要做的事：问一下广告工具或写脚本的人，有没有用到名字以 currentFlight 开头的字段；有的话在 2027 年 1 月 15 日前删掉，投放进度改到广告活动管理器的 Pacing 卡片里看。",
+    "outlook": "服务于亚马逊：删除随运行时间变化、难以核对历史结果的报告指标，简化报告数据。推测：使用第三方广告工具的卖家大多由工具方完成调整，但自建报表需要自行检查。库内相关：《亚马逊广告旧报告中心 2027 年 1 月 31 日关闭：1 月 18 日起只读，到期没迁移的已存/定时报告和历史数据永久删除（Sponsored 广告 + DSP）》《DVA 展示广告曝光改成「出现在屏幕上才算」：2027-01-01 起，站内展示曝光量预计平均少约 63%》",
+    "sourceName": "Amazon Ads API：Current flight pacing metrics deprecation",
+    "sourceUrl": "https://advertising.amazon.com/API/docs/en-us/guides/reporting/ads-v1/current-flight-pacing-metrics"
+  },
+  {
+    "id": "us-washington-children-products-lab-testing-2026-12-23",
+    "sourceTier": "A",
+    "verifiedAt": "2026-12-30",
+    "verifyNote": "2026-12-30 新增：华盛顿州总检察长办公室官方新闻稿 curl 返回 403，改用 WebFetch 读到正文，发布日期 Dec 23, 2026；2027 年试点、儿童珠宝和文具、亚马逊认可实验室、325 万美元均与官方原文一致。官方新闻稿未写具体开始日期和实验室名单，未读取协议全文。",
+    "title": "亚马逊与美国华盛顿州达成协议：2027 年试点要求第三方卖家的儿童珠宝和儿童文具，须用亚马逊认可的实验室检测或复核有毒化学物质",
+    "regions": [
+      "US"
+    ],
+    "category": "合规与安全",
+    "status": "即将生效",
+    "announced": "2026-12-23",
+    "effective": null,
+    "dateNote": "华盛顿州总检察长办公室 2026-12-23 宣布达成协议；检测试点在 2027 年开始，官方新闻稿未写具体日期，effective 留空。",
+    "zh": "美国华盛顿州总检察长办公室 2026 年 12 月 23 日宣布与亚马逊达成协议。此前总检察长办公室与华盛顿州生态部调查发现，亚马逊上销售的部分儿童产品（包括儿童珠宝和文具）铅、镉含量最高达法定限值的 50 倍。新协议要求亚马逊审核其检测文件审核机制，确保没有儿童文具和儿童珠宝在缺少检测结果的情况下销售。亚马逊还同意在 2027 年试点产品检测与验证计划：第三方卖家须使用亚马逊已审核、确认符合联邦标准的实验室检测儿童珠宝和文具中的有毒化学物质，或用这类实验室复核已有检测结果。亚马逊将向总检察长办公室支付 325 万美元，双方将继续监督亚马逊履约。",
+    "orig": "Washington State Attorney General (Dec 23, 2026): “Amazon also agreed to pilot a product testing and verification program in 2027. This new program would require third party sellers to either test children’s jewelry and school supplies for toxic chemicals using laboratories that Amazon has vetted and confirmed to meet federal standards, or verify other test results using Amazon-vetted laboratories.” “Amazon will also pay $3.25 million to the AG’s office.”",
+    "plain": "这是啥：美国华盛顿州发现亚马逊上一些儿童用品铅、镉超标，亚马逊同意掏 325 万美元，并在 2027 年开始试点：卖儿童珠宝和儿童文具的卖家，要找亚马逊认可的实验室检测，或让认可实验室复核原来的检测报告。\n跟你有没有关系：你在美国站铺货，如果卖或打算卖儿童珠宝、儿童文具，就有关系；普通宠物用品不在这次公告点名的范围里。\n你要做的事：先筛一遍店铺里有没有儿童珠宝和儿童文具，向供应商要对应具体商品的铅、镉检测报告；上新前注意卖家后台关于亚马逊认可实验室的通知，拿不到合格报告的先别上。",
+    "outlook": "服务于政府和消费者：华盛顿州政府为了执行儿童产品安全法规、减少儿童接触有毒金属，也促使亚马逊加强对第三方卖家的审核。推测：亚马逊可能把这套认可实验室流程统一用于整个美国站，后续若试点顺利，也可能扩展到其他儿童用品。库内相关：《受管制类目第三方检测（TIC）可同时找多家机构报价比价：12 月 3 日起在账户状况一次发请求，7 天内收报价，复核一份第三方报告最多收 200 美元（美/加/英/欧）》《受管制类目检测报告须由认可实验室直接回传》《锂电池智能家居和电子产品：须经亚马逊认可的第三方检测机构核验》",
+    "sourceName": "Washington State Attorney General：AG’s office secures stronger standards to keep toxics out of children’s products sold on Amazon",
+    "sourceUrl": "https://www.atg.wa.gov/news/news-releases/ag-s-office-secures-stronger-standards-keep-toxics-out-children-s-products-sold"
+  },
+  {
     "id": "ads-legacy-reports-shutdown-2027-01-31",
     "sourceTier": "A",
     "verifiedAt": "2026-12-29",
@@ -284,8 +372,8 @@
   {
     "id": "de-b2b-e-invoicing-2027-01-01",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-17",
-    "verifyNote": "200；Seller Central 德国站帮助页《Amazon VAT e-invoices in Germany》（GXRDRXG92ZCWPL75，英文页，headless Chrome 渲染）已核对：德国境内 B2B 结构化电子发票 2026 年营业额超 80 万欧元的 2027-01-01 起、80 万欧元及以下的 2028-01-01 起；VCS 可代开 XRechnung/ZUGFeRD；发票上传工具与 SP-API 目前只支持上传 ZUGFeRD、不支持 XRechnung。公告日期来自德国论坛官方帖《Bereiten Sie sich bis 2027 auf die Anforderungen an die elektronische Rechnungsstellung in Deutschland vor》（createdAt 2026-12-14T17:40:06Z，北京时间 2026-12-15 01:40）；“营业额指全部年营业额”“不合规可能被罚、不开票影响发票缺陷率”见论坛帖。法规原文（德国增值税法）未单独核对。",
+    "verifiedAt": "2026-12-30",
+    "verifyNote": "2026-12-30 复查：HTTP 200；本机 headless Chrome 未能渲染主帮助页，改读德国论坛官方公告（HTTP 200，北京时间 2026-12-15 01:40）：80 万欧元门槛、2027/2028 日期、VCS 及仅支持上传 ZUGFeRD 均一致；搜索结果中的官方帮助页摘要也一致。事实修正 0。",
     "title": "德国 B2B 电子发票：2027 年 1 月 1 日起（2026 年营业额超 80 万欧元）给德国企业买家开的境内发票必须是 XRechnung/ZUGFeRD 等结构化电子发票，其余卖家 2028 年 1 月 1 日起；开了亚马逊 VCS 代开发票的不用动",
     "regions": [
       "EU"
@@ -326,8 +414,8 @@
   {
     "id": "us-fba-oversize-fee-correction-2027-02-17",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-14",
-    "verifyNote": "200；美国 Seller Central 帮助页《2027 US FBA fulfillment fee changes》（GABBX6GZPA8MSZGW，headless Chrome 渲染）已核对：页首写明超大件费率卡已更正；正文写明大号超大件更正费率 2027-01-15 生效、小号/中号超大件 2027-02-17 生效、2027-02-16 前仍按 11 月 5 日公布的较低费率；本条所列小号/中号/大号超大件费率与“显示器”示例金额均摘自该页（不含燃油与物流附加费，不含服装）。帮助页未写更正发布日期；2026-12-10 来自亚马逊卖家通知《Corrected 2027 US FBA oversize fees》（第三方论坛 SellersAskSellers 12-10 转贴全文、EcomGuru 12-11 报道），“三档更正后平均费用仍低于 2026 年”一句也只见于该通知转贴，帮助页未直接写。",
+    "verifiedAt": "2026-12-30",
+    "verifyNote": "2026-12-30 复查：HTTP 200；本机 headless Chrome 超时，主帮助页正文未重新读到。通过搜索结果中的 Seller Central 官方帮助页摘要核对了费率更正说明、部分小号超大件费率（13.44、14.22、29.97、30.75 美元等）及部分日期，未发现冲突；中号、大号费率及显示器示例金额本次未能从官方原文完整复核，保留原记录。事实修正 0。",
     "title": "美国 2027 FBA 超大件费用更正：大号超大件 1 月 15 日起比原先公布的便宜；小号、中号超大件 2 月 17 日起比原先公布的贵（2 月 16 日前仍按 11 月 5 日公布的低价收）",
     "regions": [
       "US"
@@ -347,8 +435,8 @@
   {
     "id": "us-cbp-foreign-ior-phased-enforcement-2027-05-05",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-14",
-    "verifyNote": "200；CBP 官方 CSMS #70652318（GovDelivery 公告页，2026-12-11 02:54 PM EST 发布）已核对：外国 IOR 暂可用 CTPAT certified 或 validated 的持牌报关行报关、报关行须在 CBP 日后公布的截止日前提交 CTPAT 申请才可享此临时豁免；2027-01-05 起须声明美国/外国 IOR，阶段性执法期内 ACE 到 2027-05-05 只发警告不拒收。截止日期本身尚未公布。",
+    "verifiedAt": "2026-12-30",
+    "verifyNote": "2026-12-30 复查：HTTP 200；CBP 公告原文、发布日期、2027-01-05 和 2027-05-05 及报关行条件均一致；事实修正 0。",
     "title": "美国海关给外国进口商（IOR）新规留缓冲：2027 年 1 月 5 日照常生效，但到 2027 年 5 月 5 日前系统对不合规报关只发警告、不直接拒收；外国 IOR 暂时也能用 CTPAT「已认证（certified）」的报关行",
     "regions": [
       "US"
@@ -801,8 +889,8 @@
   {
     "id": "us-fba-projected-low-stock-alerts-2026-11-30",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-14",
-    "verifyNote": "200；美国卖家论坛官方公告帖《Get early alerts for inventory projected to go low stock》curl 取 __NEXT_DATA__ 可读，发帖时间北京时间 2026-12-01 01:03，正文写 Effective November 30, 2026、预测窗口 42 天、四类原因、三个提醒位置、No action is required；帮助页《Minimum Inventory Level overview》未单独核对。 2026-12-14 复查：200；页面可打开（论坛 __NEXT_DATA__），orig 引文与关键数字/日期与原文一致；事实修正 0。",
+    "verifiedAt": "2026-12-30",
+    "verifyNote": "2026-12-30 复查：HTTP 200；官方论坛公告可读，2026-11-30 生效、42 天预警窗口、四类原因和提醒位置均一致；事实修正 0。",
     "title": "美国 FBA 新增「预计低库存」提前预警：11 月 30 日起，健康库存若预计 42 天内跌破建议最低库存，系统会提前标出哪天不够、为什么",
     "regions": [
       "US"
@@ -864,19 +952,19 @@
   {
     "id": "eu-eudr-application-2026-12-30",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-17",
-    "verifyNote": "本机 curl 访问德国 BLE 原文页返回 403（与上次相同），改用 WebFetch 取得正文（Date of issue 2026.11.20）：“comply with the new due diligence obligations from December 30, 2026”、微小企业“from 30 June 2027”与库内一致；亚马逊欧洲 10 站论坛官方公告《Submit EUDR due diligence statements by 30 December 2026》（北京时间 2026-12-01）补充内容沿用此前核对。事实修正 0。",
+    "verifiedAt": "2026-12-30",
+    "verifyNote": "2026-12-30 复查：HTTP 200；BLE 页面、欧盟委员会 EUDR 页面及亚马逊英国论坛公告均已核对，2026-12-30 和 2027-06-30 等日期一致。修正 1 处：欧盟委员会页面现用措辞已变，将 orig 中对应引文改为当前原文，事实未变。本日状态自动改为已生效。",
     "title": "欧盟毁林法规（EUDR）12 月 30 日起正式执行：木头、纸、橡胶、皮革、咖啡、可可等相关商品进欧盟要做“零毁林”尽职调查并提交声明（微小企业延到 2027 年 6 月 30 日）",
     "regions": [
       "EU"
     ],
     "category": "合规与安全",
-    "status": "即将生效",
+    "status": "已生效",
     "announced": "2026-11-20",
     "effective": "2026-12-30",
     "dateNote": "BLE（德国主管机关）2026-11-20 发布开始适用提醒；法规本身 2023-06-29 生效，经 2024 年 12 月和 2025-12-19 两次修订推迟。大中型经营者及贸易商 2026-12-30 起适用；符合条件的微型和小型企业 2027-06-30 起（已受 EU 木材法规 EUTR 约束的微小企业仍为 2026-12-30）；通过授权法案新增的产品 2027-12-30 起。 亚马逊欧洲/英国卖家论坛于北京时间 2026-12-01 17:07 发布卖家提醒，并说明经 Lily Maas 清关者即使符合小微企业条件仍适用 2026-12-30 截止。",
     "zh": "德国联邦农业与食品局（BLE）2026 年 11 月 20 日发布公告：欧盟《无毁林产品法规》（EUDR）在欧盟层面已两次推迟，市场参与者须自 2026 年 12 月 30 日起履行新的尽职调查义务；符合条件的微型或小型企业可延至 2027 年 6 月 30 日。BLE 负责在德国执行和监督。欧盟委员会官方页说明：EUDR 覆盖与毁林关联最大的七类商品——牛、可可、咖啡、油棕、橡胶、大豆、木材，以及用它们做成的部分产品（完整清单见法规附件 I）；首次把相关产品投放欧盟市场或从欧盟出口的经营者，须做尽职调查，证明产品不来自 2020 年 12 月 31 日后被毁林的土地、在原产国合法生产，并通过 EUDR 信息系统（TRACES）提交尽职调查声明或简化声明（含原料种植地块地理位置等信息）。国家按低、标准、高三档风险分级。EUDR 将逐步取代欧盟木材法规（EUTR）。 亚马逊于 2026 年 12 月 1 日在英国及欧洲各站点卖家论坛发布官方提醒：自 2026 年 12 月 30 日起，把含牛、可可、咖啡、棕榈油、橡胶、大豆、木材或其制品的商品运入欧盟的卖家，须通过欧盟信息系统提交尽职调查声明，否则海关可能拒入、延误并产生仓储费用。即使你符合法规中微小型企业可延至 2027 年 6 月 30 日的条件，只要货件由亚马逊欧盟合作报关行 Lily Maas 清关，仍须在 2026 年 12 月 30 日前完成。提交材料须包含尽职调查声明参考号、简化声明标识（低风险国家小型初级生产者），或确认符合豁免。亚马逊建议从现在开始收集产品描述与 HS 编码、生产国、种植/采收地块地理位置、数量、供应商名称与联系方式，以及产品为零毁林的证据。",
-    "orig": "BLE, Date of issue 2026.11.20: “The start of application of the EUDR has been postponed twice at EU level. Market participants must therefore comply with the new due diligence obligations from December 30, 2026. Under certain conditions, micro- or small undertakings will have more time to comply with the new obligations from 30 June 2027.” European Commission EUDR page: “Large & medium-sized operators and traders, 30 December 2026”; “Date of application for micro & small enterprises (SMEs), 30 June 2027”; “The Regulation covers the seven commodities most associated with deforestation or forest degradation: cattle, cocoa, coffee, oil palm, rubber, soy, wood, and certain products made from these. The full product scope list is found in Annex I of the Regulation.” News_Amazon (UK/EU Seller Forums, 1 December 2026): “Starting 30 December 2026, the EU Deforestation Regulation (EUDR) requires sellers who ship products containing or derived from cattle, cocoa, coffee, palm oil, rubber, soy or wood into the EU to submit a due diligence statement through the EU Information System.” “Even if you qualify as a micro or small business under the regulation's 30 June 2027 deadline, if your shipments are cleared through Lily Maas (our partner broker for the EU), you're subject to the 30 December 2026 deadline.”",
+    "orig": "BLE, Date of issue 2026.11.20: “The start of application of the EUDR has been postponed twice at EU level. Market participants must therefore comply with the new due diligence obligations from December 30, 2026. Under certain conditions, micro- or small undertakings will have more time to comply with the new obligations from 30 June 2027.” European Commission EUDR page: “Large and medium-sized companies, as well as micro and small companies covered by the EU Timber Regulation (EUTR): 30 December 2026”; “Date of application for micro & small enterprises (SMEs), 30 June 2027”; “The Regulation covers the seven commodities most associated with deforestation or forest degradation: cattle, cocoa, coffee, oil palm, rubber, soy, wood, and certain products made from these. The full product scope list is found in Annex I of the Regulation.” News_Amazon (UK/EU Seller Forums, 1 December 2026): “Starting 30 December 2026, the EU Deforestation Regulation (EUDR) requires sellers who ship products containing or derived from cattle, cocoa, coffee, palm oil, rubber, soy or wood into the EU to submit a due diligence statement through the EU Information System.” “Even if you qualify as a micro or small business under the regulation's 30 June 2027 deadline, if your shipments are cleared through Lily Maas (our partner broker for the EU), you're subject to the 30 December 2026 deadline.”",
     "plain": "这是啥：欧盟“防毁林”新规 12 月 30 日起真正开始查：用木头、纸、橡胶、皮革（牛）、咖啡、可可、大豆、棕榈油做的部分商品，第一次卖进欧盟的人要证明原料不是砍森林种出来的、来源合法，并在欧盟系统里交一份声明；一般小微企业可以晚到明年 6 月 30 日。\n跟你有没有关系：你主做美国站，美国站不受影响；如果你开了欧洲站、把木制品、纸制品、皮具、橡胶制品等卖进欧盟，就有关系。尤其注意：就算你按法规算小微企业、本来可以拖到明年 6 月，只要货是走亚马逊指定的欧盟报关行 Lily Maas 清关，也必须在今年 12 月 30 日前交齐。\n你要做的事：卖欧洲站的，先对照附件 I 把木头/纸/皮/橡胶/咖啡/可可等商品挑出来，向工厂要产地（最好有地块位置）和合法来源证明；12 月 30 日前确认谁是“首次投放欧盟”的经营者、声明编号怎么交。如果走 Lily Maas 清关，别指望用小微企业延期。只做美国站的暂时不用管。",
     "outlook": "服务对象：主要是政府和消费者（欧盟应对气候变化和保护森林），对卖家和供应链是新增的合规成本。亚马逊已于 12 月 1 日在欧洲/英国卖家论坛发布官方提醒，并说明走合作报关行 Lily Maas 的货不适用小微企业延期。推测：后台后续可能像 GPSR 一样要求填写尽职调查声明编号，海关抽查也会影响清关速度。库内相关：《欧盟 GPSR：责任人、标签与卖家平台提交》《欧盟 11 月 1 日起：从欧盟外自发货寄往欧盟的包裹，每件商品要报 ASIN + 型号/零件号（有条码再报条码）》《欧盟合规快速通道：产品经合作认证机构认证后，合规文件由亚马逊自动调取》。",
     "sourceName": "德国联邦农业与食品局（BLE）：Deforestation-Free Products (EUDR): Start of Application - December 2026；适用日期与商品范围见欧盟委员会 EUDR 官方页",
@@ -1250,8 +1338,8 @@
   {
     "id": "eu-digital-fairness-act-proposal-2026-11-11",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-17",
-    "verifyNote": "200；commission.europa.eu《Digital Fairness Act》页可打开，仍为提案说明（含 dark patterns），页面正文未见 6% 罚款数字；本次另核对欧盟委员会新闻稿 IP/26/2407（2026-11-11，https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2407/IP_26_2407_EN.pdf，200）：“fake claims that a product is almost sold out”“fines of up to 6% of a company's worldwide…”与 orig 一致，补齐此前未核实之处。事实修正 0。",
+    "verifiedAt": "2026-12-30",
+    "verifyNote": "2026-12-30 复查：HTTP 200；欧盟委员会 Digital Fairness Act 页面仍为提案，另核对欧盟委员会新闻稿 PDF（HTTP 200，2026-11-11），6% 罚款等原文一致；事实修正 0。",
     "title": "欧盟提出《数字公平法》（Digital Fairness Act）：拟禁止“仅剩几件”等虚假紧迫感和误导性定价，大案最高罚全球年营业额 6%（仅为提案，尚未通过）",
     "regions": [
       "EU"
@@ -1801,8 +1889,8 @@
   {
     "id": "eu-fbm-customs-identifiers-2026-11-01",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-17",
-    "verifyNote": "200；SP-API changelog 可打开。2026-11-01 起从欧盟外寄往欧盟的 B2C 包裹须报型号/零件号（无则条码）等商品标识，与原文一致。事实修正 0。",
+    "verifiedAt": "2026-12-30",
+    "verifyNote": "2026-12-30 复查：HTTP 200；SP-API 更新日志 2026-10-21 发布，2026-11-01 起的三类商品识别码及责任说明一致；事实修正 0。",
     "title": "欧盟 11 月 1 日起：从欧盟外自发货寄往欧盟的包裹，每件商品要报 ASIN + 型号/零件号（有条码再报条码）",
     "regions": [
       "EU"
@@ -1821,8 +1909,8 @@
   {
     "id": "eu-handling-fee-2026-11-01",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-17",
-    "verifyNote": "200；欧盟税务海关总司《EU Customs Reform》页可打开，“1 November 2026”起 €2 Union handling fee 与原文一致。事实修正 0。",
+    "verifiedAt": "2026-12-30",
+    "verifyNote": "2026-12-30 复查：HTTP 200；欧盟税务海关总司页面可读，2026-11-01 起 2 欧元联盟手续费、7 月 1 日起 3 欧元临时关税一致；事实修正 0。",
     "title": "欧盟 11 月 1 日起：从欧盟外直发给消费者的每件商品再加收 2 欧元海关手续费",
     "regions": [
       "EU"
@@ -2153,8 +2241,8 @@
     "sourceName": "Amazon SP-API Changelog：EU FBM Requirements",
     "sourceUrl": "https://developer-docs.amazon/sp-api/changelog/sp-api-updates-eu-fbm-requirements-product-type-definitions-api-title-structure-external-fulfillment-api-shipment-status",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-17",
-    "verifyNote": "200；SP-API changelog 可打开。准时送达率 90%（2026-07-15 起，2026-09-01 起执行）、企业营业时间送达率 90%（2026-09-30 起，2026-10-30 起可能下架）均与原文一致。事实修正 0。"
+    "verifiedAt": "2026-12-30",
+    "verifyNote": "2026-12-30 复查：HTTP 200；SP-API 更新日志 2026-07-01 发布，两项 90% 指标、执行日期、处理时间和豁免条件一致；事实修正 0。"
   },
   {
     "id": "ins-2026-11-02",
@@ -2340,8 +2428,8 @@
     "sourceName": "Amazon 美国卖家论坛",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/467718ca-3e4d-42d2-b934-1e6771af99d3",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-17",
-    "verifyNote": "200；Seller Central 美国论坛官方帖可打开（curl）；Quick Plus 12 个月免费（另含两名被授权用户）须在 2026-12-31 前注册、Selling partner plugin 接 Amazon Quick 与 Anthropic Claude（beta）均与原文一致。事实修正 0。",
+    "verifiedAt": "2026-12-30",
+    "verifyNote": "2026-12-30 复查：HTTP 200；官方论坛公告可读，Quick Plus 12 个月免费、两名被授权用户、2026-12-31 前注册及 Claude/Quick 插件均为 beta 均一致。当前论坛帖北京时间 2026-10-07 发布；原记 2026-09-23 为 Accelerate 首次宣布相关功能，保留。事实修正 0。",
     "dateNote": "Accelerate 2026-09 宣布；美国论坛假期提醒帖约三周前（引用为当前 B 级来源）"
   },
   {

@@ -1,5 +1,30 @@
 [
   {
+    "date": "2026-12-30",
+    "status": "完成",
+    "finishedAt": "2026-12-30 06:09",
+    "summary": "检索 2026-12-22–2026-12-30：Seller Central 美/加/墨/欧及欧洲各国共 14 个官方公告论坛（均 HTTP 200）、About Amazon、sellingpartners.aboutamazon.com、Amazon Ads API 官方更新、SP-API Changelog（最新 12-23 已在库）、政府监管来源及 Marketplace Pulse、SellerMagnet、Ecom Rundown 等行业新闻。新增 4 条：商机探测器新增全市场需求数据、美国站卖家助手查询促销资格、广告 API 删除投放进度指标、华盛顿州与亚马逊就儿童产品检测达成协议。节日客服时段、部分可选广告接口测试功能不入库。状态自动更新 1 条（eu-eudr-application-2026-12-30）。轮换复查 10 条（verifiedAt 最旧优先：us-cbp-foreign-ior-phased-enforcement-2027-05-05, us-fba-oversize-fee-correction-2027-02-17, us-fba-projected-low-stock-alerts-2026-11-30, claude-plugin, de-b2b-e-invoicing-2027-01-01, eu-digital-fairness-act-proposal-2026-11-11, eu-eudr-application-2026-12-30, eu-fbm-customs-identifiers-2026-11-01, eu-fbm-delivery-2026, eu-handling-fee-2026-11-01），全部 HTTP 200，失效链接 0；修正 1 项（eu-eudr-application-2026-12-30 的 orig 引文按欧盟委员会当前页面措辞修正，事实不变）。其中 2 个 Seller Central 帮助页因本机 Chrome 超时未能渲染：德国电子发票已用官方论坛公告核对，美国超大件费用仅通过官方页面搜索摘要部分核对。",
+    "addedCount": 4,
+    "items": [
+      {
+        "id": "product-opportunity-explorer-market-demand-2026-12-29",
+        "title": "商机探测器（Product Opportunity Explorer）改版：新增全市场总需求，评估的关键词数量是原来细分市场的 40 倍，“未满足需求”改成标签（美/加/墨/欧）"
+      },
+      {
+        "id": "us-seller-assistant-deal-eligibility-2026-12-28",
+        "title": "美国站可用卖家助手查询商品能否参加自助促销（Deals）：直接说明不能参加的原因和修改步骤"
+      },
+      {
+        "id": "ads-api-flight-pacing-metrics-removal-2027-01-15",
+        "title": "亚马逊广告 API 报告 2027 年 1 月 15 日起删除 13 个广告投放进度指标：这些字段已从 12 月 17 日起返回空值，到期仍请求会报错"
+      },
+      {
+        "id": "us-washington-children-products-lab-testing-2026-12-23",
+        "title": "亚马逊与美国华盛顿州达成协议：2027 年试点要求第三方卖家的儿童珠宝和儿童文具，须用亚马逊认可的实验室检测或复核有毒化学物质"
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "status": "完成",
     "finishedAt": "2026-12-29 06:08",

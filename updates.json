@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-31",
+    "status": "完成",
+    "finishedAt": "2026-12-31 06:09",
+    "summary": "检索 2026-12-23–2026-12-31：Seller Central 美/加/墨/欧及欧洲各国共 14 个官方公告论坛（均 HTTP 200）、About Amazon、sellingpartners.aboutamazon.com、Amazon Ads 及广告 API 官方更新、SP-API Changelog、FTC/CBP/美国联邦公报及加拿大、墨西哥、欧盟政府监管来源，以及 Marketplace Pulse、SellerMagnet、PPC Nest、SellerSoar 等行业新闻。新增 3 条：SP-API 令牌接口 2027-01-15 起要求 TLS 1.2 或更高版本；欧盟 2028-01-19 起要求网购化妆品页面展示标签信息；欧盟正式暂缓部分欧盟内企业的包装 EPR 授权代表要求。节日客服时段、可选的广告 API 报告细分字段不入库；美国 W-8 税务信息更新为 11 月已在第三方媒体报道、12 月 30 日截止的提醒，未找到官方公告，未入库。状态自动更新 1 条（ca-rpaa-trust-account-terms-2026-12-31）。轮换复查 10 条（verifiedAt 最旧优先：eu-uk-avtr-anytime-2026-11-03, eu-uk-fba-returnless-resolutions-2026-10-27, manage-products-detach-ungroup-variations-2026-12-02, mx-fees-2027-2027-03-01, us-fba-multi-unit-fee-discount-2027-01-15, us-fba-returns-recovery-insights-home-2026-12-16, us-low-inventory-2024, dg-questions, eu-fee-cut-2025, eu-fees-2026），全部 HTTP 200，失效链接 0；修正 3 项（dg-questions 的 zh：已有链接无需采取措施的日期由 10月26日改为原文所写 2026年8月31日，并注明原文该日期早于公告日；eu-fee-cut-2025 的 dateNote：低价 FBA 扩展日期由 2026-01-05 改为 2026-02-01；eu-fees-2026 的 announced：由 2025-12-08 改为来源公告的 2025-12-02）。其中 2 个 Seller Central 帮助页因本机 Chrome 超时未能渲染：墨西哥 2027 费用和美国多件 FBA 折扣的主要内容已用官方论坛公告核对，帮助页表格明细未重新核对。",
+    "addedCount": 3,
+    "items": [
+      {
+        "id": "sp-api-lwa-tls-12-2027-01-15",
+        "title": "SP-API 获取和刷新访问令牌 2027 年 1 月 15 日起必须使用 TLS 1.2 或更高版本：旧版加密连接会导致 ERP 等工具无法调用接口（所有站点）"
+      },
+      {
+        "id": "eu-cosmetics-distance-sales-2028-01-19",
+        "title": "欧盟 2028 年 1 月 19 日起：网购化妆品（含亚马逊等电商平台）须在商品页面清楚显示欧盟责任人、原产国、净含量、使用注意事项、用途和成分"
+      },
+      {
+        "id": "eu-packaging-authorised-representative-suspension-2026-12-26",
+        "title": "欧盟已正式暂缓部分包装 EPR 授权代表要求，直至 2032 年 1 月 1 日：仅限欧盟内设立的企业在另一成员国每年投放包装不足 1 吨，中国等欧盟外卖家不适用"
+      }
+    ]
+  },
+  {
     "date": "2026-12-30",
     "status": "完成",
     "finishedAt": "2026-12-30 06:09",

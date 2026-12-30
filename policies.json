@@ -1,5 +1,68 @@
 [
   {
+    "id": "sp-api-lwa-tls-12-2027-01-15",
+    "sourceTier": "A",
+    "verifiedAt": "2026-12-31",
+    "verifyNote": "2026-12-31 新增：SP-API 官方 changelog HTTP 200，标注 December 30th, 2026；2027-01-15 起停止接受 TLS 1.0/1.1、适用所有亚马逊站点及所需操作均与原文一致。",
+    "title": "SP-API 获取和刷新访问令牌 2027 年 1 月 15 日起必须使用 TLS 1.2 或更高版本：旧版加密连接会导致 ERP 等工具无法调用接口（所有站点）",
+    "regions": [
+      "GLOBAL"
+    ],
+    "category": "平台工具",
+    "status": "即将生效",
+    "announced": "2026-12-30",
+    "effective": "2027-01-15",
+    "dateNote": "SP-API 官方公告 2026-12-30 发布，写明 2027-01-15 起生效。",
+    "zh": "亚马逊 SP-API 官方公告（2026-12-30）：自 2027 年 1 月 15 日起，Login with Amazon（LWA）令牌接口不再接受使用 TLS 1.0 或 TLS 1.1 的连接。此后，通过这些旧协议获取或刷新访问令牌的请求会失败，应用将无法调用 SP-API。此变更适用于所有亚马逊站点。只有仍用 TLS 1.0 或 1.1 的应用受影响；已使用 TLS 1.2 或更高版本的无需操作。受影响的开发者须确保所有调用 LWA 令牌接口的客户端使用 TLS 1.2 或更高版本，检查 HTTP 客户端、运行环境和操作系统（旧版 Java、.NET、OpenSSL 及部分 HTTP 库默认使用旧协议），并在 2027 年 1 月 15 日前完成测试。",
+    "orig": "SP-API changelog, December 30th, 2026: “Starting January 15, 2027, the Login with Amazon (LWA) token endpoint will no longer accept connections that use TLS 1.0 or TLS 1.1. After this date, requests to exchange or refresh access tokens over these older protocols will fail, and your application will not be able to call the Selling Partner API.” “This change applies to all Amazon stores.” “If your application already uses TLS 1.2 or later, no action is needed.”",
+    "plain": "这是啥：从 2027 年 1 月 15 日起，ERP 等软件连接亚马逊时必须用新一点的加密方式（TLS 1.2 或更高）；还在用旧方式的软件会连不上。\n跟你有没有关系：你用 ERP、领星或其他工具同步订单、库存、上架商品，就间接有关；软件服务商升级过就没事，只在亚马逊后台手动操作不受影响。\n你要做的事：1 月 15 日前给 ERP 服务商或自己的开发人员发个消息，确认他们连接亚马逊已经用 TLS 1.2 或更高版本。",
+    "outlook": "服务于亚马逊：淘汰老旧加密协议，提升卖家数据和账户接口的安全性，也间接保护卖家与消费者的信息。推测：主流 ERP 大多已使用新协议，真正受影响的可能是一些多年未维护的自研程序。库内相关：《SP-API 北美物流追踪接口 2027 年 1 月 27 日起新增里程碑状态码：用固定枚举校验的 ERP / 自研系统若不兼容未知值可能报错》《Seller Central 服务商访问要重新核验，授权 365 天》",
+    "sourceName": "Amazon SP-API Changelog：Login with Amazon Token Endpoint Requires TLS 1.2 or Later Starting January 15, 2027",
+    "sourceUrl": "https://developer-docs.amazon.com/sp-api/changelog/login-with-amazon-token-endpoint-requires-tls-12-or-later-starting-january-15-2027"
+  },
+  {
+    "id": "eu-cosmetics-distance-sales-2028-01-19",
+    "sourceTier": "A",
+    "verifiedAt": "2026-12-31",
+    "verifyNote": "2026-12-31 新增：欧盟出版局官方原文 HTTP 200，核对欧盟法规 2026/2655 于 2026-12-29 刊登，第 2 条第 (4)(b) 项自 2028-01-19 适用；具体标签信息对照欧盟化妆品法规 (EC) No 1223/2009 第 19 条第 1 款。EUR-Lex 链接 curl 返回 202 空页，故使用可直接打开的欧盟出版局链接。亚马逊尚未单独说明如何落实。",
+    "title": "欧盟 2028 年 1 月 19 日起：网购化妆品（含亚马逊等电商平台）须在商品页面清楚显示欧盟责任人、原产国、净含量、使用注意事项、用途和成分",
+    "regions": [
+      "EU"
+    ],
+    "category": "合规与安全",
+    "status": "即将生效",
+    "announced": "2026-12-29",
+    "effective": "2028-01-19",
+    "dateNote": "欧盟法规 (EU) 2026/2655 于 2026-11-25 通过，2026-12-29 刊登于欧盟官方公报，以刊登日为公告日；第 6 条第 5 款规定化妆品远程销售条款自 2028-01-19 适用。同一法规其他条款的适用日期不同。",
+    "zh": "欧洲议会和欧盟理事会 (EU) 2026/2655 于 2026 年 12 月 29 日公布，主要简化部分化学品要求，同时修订了欧盟化妆品法规 (EC) No 1223/2009。新增的第 19 条第 7 款规定：化妆品通过远程销售提供时，销售页面必须清楚、醒目地标出第 19 条第 1 款第一段 (a)、(b)、(d)、(f)、(g) 项信息，包括责任人名称和地址（进口化妆品还须注明原产国）、净含量（重量或体积）、使用时的特别注意事项、产品用途（从展示中已能明确的除外）以及成分表。法规说明该要求覆盖包括在线电商平台在内的远程销售，以使线上和线下化妆品承担同等义务。该条款自 2028 年 1 月 19 日起适用。",
+    "orig": "Regulation (EU) 2026/2655, OJ L 29.12.2026: “7. When cosmetic products are made available on the market through distance sales, the offer shall clearly and visibly indicate the information referred to in paragraph 1, first subparagraph, points (a), (b), (d) (f) and (g).” “Therefore, it is necessary to require that certain labelling information referred to in Article 19 of Regulation (EC) No 1223/2009 be clearly and visibly indicated in the case of distance sales, including via online marketplaces.” “5. Article 2, point (4)(b) shall apply from 19 January 2028.”",
+    "plain": "这是啥：欧盟规定，2028 年 1 月 19 日起在网上卖化妆品，商品页面要写清楚欧盟责任人、净含量、注意事项、用途和成分等信息，进口品还要写原产国。\n跟你有没有关系：只影响在欧盟站卖化妆品（如护肤、彩妆、香水、洗发护发）的卖家；只做美国站或不卖化妆品的不用管。离生效还有一年多。\n你要做的事：现在不用急着改；如果做欧盟化妆品，先向供应商收齐这些标签和成分资料，等亚马逊出具体填写要求后再批量补到商品页面。",
+    "outlook": "服务于消费者和政府：让买家下单前就能看到化妆品的成分和安全注意事项，方便监管部门检查线上销售。推测：亚马逊可能在生效前为欧盟化妆品类目增加必填属性或合规检查。库内相关：《欧盟 GPSR：责任人、标签与卖家平台提交》《欧盟合规快速通道：产品经合作认证机构认证后，合规文件由亚马逊自动调取》《美欧四类商品新建或编辑链接须回答危险品合规问题》",
+    "sourceName": "欧盟出版局（官方公报）：Regulation (EU) 2026/2655",
+    "sourceUrl": "https://publications.europa.eu/resource/cellar/b2a85ca7-0328-11f2-ac06-01aa75ed71a1.0006.03/DOC_1"
+  },
+  {
+    "id": "eu-packaging-authorised-representative-suspension-2026-12-26",
+    "sourceTier": "A",
+    "verifiedAt": "2026-12-31",
+    "verifyNote": "2026-12-31 新增：欧盟出版局官方原文 HTTP 200，核对欧盟法规 2026/2859 于 2026-12-23 刊登，刊登后第三天（2026-12-26）生效；适用范围、每年不足 1 吨、截至 2032-01-01，以及欧盟外生产者原有规定不变，均与原文一致。EUR-Lex 链接 curl 返回 202 空页，故使用可直接打开的欧盟出版局链接。",
+    "title": "欧盟已正式暂缓部分包装 EPR 授权代表要求，直至 2032 年 1 月 1 日：仅限欧盟内设立的企业在另一成员国每年投放包装不足 1 吨，中国等欧盟外卖家不适用",
+    "regions": [
+      "EU"
+    ],
+    "category": "税务与包装",
+    "status": "已生效",
+    "announced": "2026-12-23",
+    "effective": "2026-12-26",
+    "dateNote": "欧盟法规 (EU) 2026/2859 于 2026-12-18 通过、2026-12-23 刊登于欧盟官方公报；第 2 条规定刊登后第三天生效，即 2026-12-26。暂缓持续到 2032-01-01。",
+    "zh": "欧盟法规 (EU) 2026/2859：在 2032 年 1 月 1 日之前，设立在某一欧盟成员国的生产者，若一个自然年在另一成员国首次投放的包装（包括包装后产品的包装）不足 1 吨，在该另一成员国暂不适用欧盟包装与包装废弃物法规 (EU) 2025/40 第 45 条第 3 款关于指定包装生产者责任延伸（EPR）授权代表的要求。不符合上述条件但能证明自己是微型企业的，成员国也可以豁免。企业仍可自愿指定或保留授权代表。暂缓只涉及指定授权代表这一项，不影响其他 EPR 义务（如注册、申报和缴费）。国家主管机关发现企业违反 EPR 义务，或有证据表明企业为享受豁免而拆分、重组业务的，可要求其指定授权代表。法规明确：设立在欧盟以外国家（第三国）的生产者，原有授权代表规定维持不变。",
+    "orig": "Regulation (EU) 2026/2859, OJ L 23.12.2026: “Until 1 January 2032, the application of Article 45(3) of Regulation (EU) 2025/40 shall be suspended for a producer, as defined in Article 3(1), point (15)(c) or (d), thereof, established in a Member State in respect of each other Member State on the territory of which that producer makes available in one calendar year less than 1 tonne of packaging, including packaging of packaged products.” “(9) … The existing provisions on the appointment of an authorised representative for the extended producer responsibility for producers established in third countries should therefore be maintained in their current form.” “This Regulation shall enter into force on the third day following that of its publication in the Official Journal of the European Union .”",
+    "plain": "这是啥：欧盟暂时放宽一条规则：欧盟本地公司卖到另一个欧盟国家的包装一年不到 1 吨，2032 年前可以不在那个国家另请包装授权代表。\n跟你有没有关系：只有用欧盟公司卖欧盟站、而且量小的卖家能省这笔费用；用中国公司等欧盟以外主体卖货的，原来的要求不变。不管是谁，包装 EPR 该注册、该交的费用还得照做。\n你要做的事：用欧盟公司卖泛欧的，按国家统计每年包装重量，符合条件可问 EPR 服务商能否不再续请代表；用中国公司卖的照旧，别取消现有授权代表。",
+    "outlook": "服务于欧盟立法机构和欧盟内的中小企业：减轻跨境销售的行政负担，同时保留各国对包装回收责任的监管；欧盟外企业因监管较难而不享受豁免。推测：亚马逊对欧盟外卖家的包装 EPR 审核短期不会因此放宽。库内相关：《欧盟包装与包装废弃物：生产者责任仍按成员国执行》《法国、西班牙、意大利、比利时 EPR「亚马逊代缴」服务费改扣法：12 月起分批改为报名后 30 天内直接从卖家账户扣，不再预留储备金（仍是每类每年 25 欧元）》《荷兰站电池 EPR 启用「亚马逊代缴」：在 Amazon.nl 卖电池或含电池产品、没有荷兰电池注册号的，亚马逊自动替你报名代缴并代付环保费（2027 年不收年度服务费）；想自己合规须在 12 月 31 日前提交注册号》",
+    "sourceName": "欧盟出版局（官方公报）：Regulation (EU) 2026/2859",
+    "sourceUrl": "https://publications.europa.eu/resource/cellar/27104e16-fe73-11f1-b38b-01aa75ed71a1.0006.03/DOC_1"
+  },
+  {
     "id": "product-opportunity-explorer-market-demand-2026-12-29",
     "sourceTier": "B",
     "verifiedAt": "2026-12-30",
@@ -330,8 +393,8 @@
   {
     "id": "us-fba-multi-unit-fee-discount-2027-01-15",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-17",
-    "verifyNote": "200；美国 Seller Central 帮助页《FBA Multi-unit fulfillment fee discount》（G3CSP9ZZELUPETQS，headless Chrome 渲染）已核对：2027-01-15 起同一 ASIN 多件订单、比单件标准价至少便宜 5%（须通过虚拟多件装、配送中心整箱、数量折扣或买 X 送 Y 创建）可减 FBA 履约费，仅限标准件（大件/超大件不适用），企业购原有多件折扣同日结束；本条所列每件减免金额摘自该页表格。帮助页《Quantity discounts》（GMCGQQ62T7H5X5L4）写明 2027-01-15 起普通买家可见数量折扣。公告日期来自美国论坛 News_Amazon 帖《Save on FBA fees with expanded quantity discounts》（createdAt 2026-12-15T21:32:35Z，北京时间 2026-12-16 05:32），“平均每件减 0.61 美元”“2026 年企业购带数量折扣商品销售增速约为不带的 2.9 倍”只见于论坛帖。SP-API 2026-12-16 版本说明：Listings Items API 的 quantity_discount_plan 现可用于 ALL（面向所有买家）受众。",
+    "verifiedAt": "2026-12-31",
+    "verifyNote": "2026-12-31 复查：HTTP 200；部分核对：美国帮助页本机 Chrome 渲染超时、WebFetch 只有空壳；2027-01-15、5%、平均 $0.61 等主要内容和公告日期已用当天 HTTP 200 的美国论坛 News_Amazon 官方帖核对，一致，未修正；帮助页表格中的分档减免金额本次未能重新核对。",
     "title": "美国 2027 年 1 月 15 日起数量折扣对所有买家开放：同一商品多件下单、比单件价便宜至少 5%，FBA 配送费每件平均少约 0.61 美元（仅标准件）",
     "regions": [
       "US"
@@ -351,8 +414,8 @@
   {
     "id": "mx-fees-2027-2027-03-01",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-17",
-    "verifyNote": "200；墨西哥 Seller Central 帮助页《2027 Amazon.com.mx fee changes》（G201411300，external 路径 headless Chrome 渲染）已核对：两张 FBA 配送费表均写明 2027-03-01 起生效，一张为健康个护、食品、酒类，一张为其他类目；本条示例金额摘自表 2。公告日期来自墨西哥论坛官方帖《Actualizaciones de 2027 sobre las tarifas de México》（createdAt 2026-12-14T15:32:32Z，北京时间 2026-12-14 23:32）；“平均降 5.50 / 5.10 比索”为论坛帖原话。帖子只提 FBA 配送费，未提佣金变化。",
+    "verifiedAt": "2026-12-31",
+    "verifyNote": "2026-12-31 复查：HTTP 200；部分核对：墨西哥帮助页本机 Chrome 渲染超时、WebFetch 只有空壳，搜索摘要可见 2027-03-01 生效；主要费率变化和公告日期已用当天 HTTP 200 的墨西哥论坛 News_Amazon 官方帖核对，一致，未修正；帮助页表格中的示例金额本次未能重新核对。",
     "title": "墨西哥站 2027 年 3 月 1 日起降 FBA 配送费：售价 150–999 比索的商品平均每件少约 5.50 比索（健康个护、食品、酒类为 299–999 比索的平均少约 5.10 比索）",
     "regions": [
       "MX"
@@ -393,8 +456,8 @@
   {
     "id": "us-fba-returns-recovery-insights-home-2026-12-16",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-17",
-    "verifyNote": "200；Seller Central 美国论坛 News_Amazon 官方帖《New ways to track and grow your returns recovery》可打开（curl 获取 __NEXT_DATA__，createdAt 2026-12-16T14:48:03Z，北京时间 2026-12-16 22:48）；帖内链接的帮助页《Returns and Recovery insights》（GJZZMPZRJ3M2LREK，headless Chrome 渲染）可打开，介绍退货与回收数据工具，但未直接写首页新卡片与组件。原文未写生效日，按发帖日计已上线。",
+    "verifiedAt": "2026-12-31",
+    "verifyNote": "2026-12-31 复查：HTTP 200；美国论坛 News_Amazon 官方帖可打开；行动中心推荐卡和回收表现组件与原文一致，未修正。",
     "title": "美国 FBA 退货回收上了新首页：「行动中心」直接推荐可报名「按二手卖（Sell as Used）」的 ASIN 并可当场报名；订单工作区新增「回收表现」组件看净回收额和费用",
     "regions": [
       "US"
@@ -757,7 +820,7 @@
       "CA"
     ],
     "category": "账户与身份",
-    "status": "即将生效",
+    "status": "已生效",
     "announced": "2026-12-07",
     "effective": "2026-12-31",
     "dateNote": "加拿大论坛官方帖北京时间 2026-12-07 22:17 发布（上一轮 12-07 06:19 之后），announced 取发帖日；正文写明 Effective December 31, 2026。",
@@ -865,8 +928,8 @@
   {
     "id": "manage-products-detach-ungroup-variations-2026-12-02",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-17",
-    "verifyNote": "200；Seller Central 美国论坛官方帖可打开（curl __NEXT_DATA__）。可在“管理商品”分离单个子体（保留销量与评论）或取消整个变体族，与原文一致；帮助页需登录未单独核对。事实修正 0。",
+    "verifiedAt": "2026-12-31",
+    "verifyNote": "2026-12-31 复查：HTTP 200；美国论坛 News_Amazon 官方帖可打开；分离单个子体、取消整个变体族及约 15 分钟更新与原文一致，未修正。",
     "title": "美加墨欧「管理商品」现可拆开或取消变体族：单个子体可分离成独立链接并保留销量和评论；取消整个族会永久删除父 SKU",
     "regions": [
       "US",
@@ -1720,8 +1783,8 @@
   {
     "id": "eu-uk-fba-returnless-resolutions-2026-10-27",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-17",
-    "verifyNote": "200；Seller Central 英国论坛官方帖可打开（curl __NEXT_DATA__）。德/法/意/西/英，按最高售价 €1.00–€75.00（英国 £1.00–£75.00）设置，与原文一致。事实修正 0。",
+    "verifiedAt": "2026-12-31",
+    "verifyNote": "2026-12-31 复查：HTTP 200；英国论坛 News_Amazon 官方帖可打开；德/法/意/西/英及 €1.00–€75.00、£1.00–£75.00 等与原文一致，未修正。",
     "title": "欧洲 FBA「退款不退货」开放：德法意西英五国，卖家可设 75 欧/英镑以下的商品退款后让买家留着货",
     "regions": [
       "UK",
@@ -1742,8 +1805,8 @@
   {
     "id": "eu-uk-avtr-anytime-2026-11-03",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-17",
-    "verifyNote": "200；Seller Central 英国论坛官方帖可打开（curl __NEXT_DATA__）。2026-11-03 起月中随时下载 AVTR（最多到请求日前三天）、新增 TRANSACTION_UPDATED_DATE 与 GOV_INVOICE_ID 两列，与原文一致。事实修正 0。",
+    "verifiedAt": "2026-12-31",
+    "verifyNote": "2026-12-31 复查：HTTP 200；英国论坛 News_Amazon 官方帖可打开；2026-11-03 起月中随时下载 AVTR（最多到申请日前三天）、新增两列，与原文一致，未修正。",
     "title": "欧洲 VAT 交易报告（AVTR）11 月 3 日起月中随时可下，不用再等下月 3 号，还多两列",
     "regions": [
       "UK",
@@ -2359,7 +2422,7 @@
     ],
     "category": "费用",
     "status": "已生效",
-    "announced": "2025-12-08",
+    "announced": "2025-12-02",
     "effective": "2026-02-01",
     "zh": "卖家论坛一篇公告写：2026年欧洲店铺费用平均每件降低 £0.15 / €0.17。2025年12月15日起，英德法意西包裹型 FBA 履约费平均再降 £0.26 / €0.32；服装配饰佣金，£15/€15 及以下从 8% 降到 5%，£15–20 / €15–20 从 15% 降到 10%。2026年2月1日起：家居新品类 £20/€20 及以下佣金从 15% 降到 8%；宠物服装和食品 £10/€10 以下从 15% 降到 5%；食品和维生素矿物质补充剂 £10/€10 以下从 8% 降到 5%；低价 FBA 费率在多数类目扩到 £20/€20 及以下，新纳入商品平均再降 £0.40 / €0.45。秒杀可变费用上限降为英国 £200、德国 €300、法意西 €100。",
     "orig": "Seller forum announcement text: “In 2026, we will make one of our largest-ever fee reductions, lowering fees by an average of £0.15/€0.17 per unit sold in our European stores.” Parcel FBA fees reduced by an average of £0.26/€0.32 from 15 December 2025 in the UK, Germany, France, Italy and Spain. From 1 February 2026, Home Products referral fees fall from 15% to 8% at and up to £20/€20; Pet Clothing and Food from 15% to 5% up to £10/€10; Grocery and Gourmet and Vitamins, Minerals and Supplements from 8% to 5% up to £10/€10.",
@@ -2368,8 +2431,9 @@
     "sourceName": "Seller Central 论坛：2026 European referral and FBA fee updates",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/b3ec0524-ae08-4f43-85fe-81988e194d7c?mons_sel_locale=en_US",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-18",
-    "verifyNote": "2026-12-18 复查：200；与 eu-fee-cut-2025 同一 News_Amazon 官方帖，可打开，未修正。"
+    "verifiedAt": "2026-12-31",
+    "verifyNote": "2026-12-31 复查：HTTP 200；与 eu-fee-cut-2025 同一 News_Amazon 官方帖，可打开；费用数字一致。已将 announced 由 2025-12-08 修正为该帖发布日 2025-12-02。",
+    "dateNote": "来源论坛帖 News_Amazon 发布于北京时间 2025-12-02 17:15。"
   },
   {
     "id": "mx-zero-fee",
@@ -2489,15 +2553,15 @@
     "status": "已生效",
     "announced": "2026-09-25",
     "effective": "2026-10-26",
-    "zh": "亚马逊美国站与德国站等欧洲卖家论坛公告：自 2026年10月26日起，新建或编辑四类商品链接时要回答新的危险品合规问题，用于识别危险品、开放更多配送方式并减少误分类与不必要的销毁费用。四类是：冰箱/空调/冷冻等制冷器具（确认制冷剂）、减震器与悬挂升高支撑、记号笔与书写工具（墨水属性）、泳池与水疗水处理产品（化学成分与包装）。已有链接不必在 10月26日前主动改；下次创建或编辑时会出现必答题。答不全可能导致上架延迟或履约受限。",
+    "zh": "亚马逊美国站与德国站等欧洲卖家论坛公告：自 2026年10月26日起，新建或编辑四类商品链接时要回答新的危险品合规问题，用于识别危险品、开放更多配送方式并减少误分类与不必要的销毁费用。四类是：冰箱/空调/冷冻等制冷器具（确认制冷剂）、减震器与悬挂升高支撑、记号笔与书写工具（墨水属性）、泳池与水疗水处理产品（化学成分与包装）。原文关于已有链接写的是“不必在 2026年8月31日前采取行动”（该日期早于公告发布日）；下次创建或编辑时会出现必答题。答不全可能导致上架延迟或履约受限。",
     "orig": "News_Amazon (US): “Starting October 26, 2026, if you create new listings or edit existing listings for select categories, you’ll be required to answer new compliance questions…” Categories: refrigerators/AC/freezers; shock absorbers and suspension lift supports; markers and writing instruments; pool and spa water treatment products. DE forum same effective date and categories (Ab dem 26. Oktober 2026).",
     "plain": "这是啥：美欧站新建或改四类商品链接时，要多答一组危险品问题，好让亚马逊判断能不能正常发货。\n跟你有没有关系：卖美国或欧洲站的制冷器具、减震/悬挂件、记号笔书写工具、泳池水处理的要管；不卖这四类的不用管。\n你要做的事：下次改这些链接时把问题答全，别瞎选「不适用」；有 SDS/成分资料的先备好。",
     "outlook": "服务对象：主要是消费者与承运安全（少运错危险品），也方便亚马逊少付销毁费。推测：问卷会扩到更多品类，并和 Listing 属性（SP-API）强制字段绑得更紧。库内相关：《锂电池空运不合规就改陆运》《实验室检测可直接交亚马逊》《SP-API 10 月起改 Listing 属性用法与枚举值》。",
     "sourceName": "Amazon 美国卖家论坛 News_Amazon（德国站同题公告已交叉核对）",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/ad12f62b-df95-42bf-a342-10fd3ddad196",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-18",
-    "verifyNote": "2026-12-18 复查：200；论坛 News_Amazon 官方帖可打开，2026-10-26 起新增危险品合规问题与原文一致，未修正。"
+    "verifiedAt": "2026-12-31",
+    "verifyNote": "2026-12-31 复查：HTTP 200；美国论坛 News_Amazon 官方帖可打开；四类商品及 2026-10-26 生效一致。已修正 zh 中已有链接无需采取措施的日期，按原文写为 2026-08-31（原文该日期早于公告日）。announced 保留美国当地发布日 2026-09-25（北京时间 2026-09-26 00:32）。"
   },
   {
     "id": "gpsr",
@@ -2699,8 +2763,8 @@
     "sourceName": "Amazon Selling Partners：2024 年美国推荐费与 FBA 费用",
     "sourceUrl": "https://sellingpartners.aboutamazon.com/Update%20to%20US%20referral%20and%20Fulfillment%20by%20Amazon%20fees",
     "sourceTier": "A",
-    "verifiedAt": "2026-12-17",
-    "verifyNote": "200；sellingpartners 官方页《Update to US referral and Fulfillment by Amazon fees》（2023-12-05）curl 可打开，“April 1, 2024”“four weeks”等关键表述与库内一致；事实修正 0。"
+    "verifiedAt": "2026-12-31",
+    "verifyNote": "2026-12-31 复查：HTTP 200；sellingpartners 官方页可打开，发布日 2023-12-05、2024-04-01 生效、超过四周库存可避免低库存费，与原文一致，未修正；新卖家豁免一句在该公告中未直接找到，本次未单独核对。"
   },
   {
     "id": "us-storage-2024",
@@ -2963,7 +3027,7 @@
     "status": "已生效",
     "announced": "2025-12-02",
     "effective": "2025-12-15",
-    "dateNote": "公布日 2025-12-02。包裹履约费下调自 2025-12-15，这是卡片上的生效日。低价 FBA 扩到 20 英镑或 20 欧元是 2026-01-05，写在正文，不另占一张卡片。",
+    "dateNote": "公布日 2025-12-02。包裹履约费下调自 2025-12-15，这是卡片上的生效日。低价 FBA 扩到 20 英镑或 20 欧元是 2026-02-01，写在正文，不另占一张卡片。",
     "zh": "亚马逊卖家论坛欧洲费用公告：全欧平均每件降 0.15 英镑或 0.17 欧元。英国、德国、法国、意大利、西班牙的包裹履约费自 2025年12月15日起平均降 0.26 英镑或 0.32 欧元。低价 FBA 优惠自 2026年2月1日起扩到售价不超过 20 英镑或 20 欧元的商品，多数品类适用。",
     "orig": "Amazon Seller Forums (European fee announcement): “lowering fees by an average of £0.15/€0.17 per unit sold in our European stores.” From December 15, 2025: “further reduce Fulfilment by Amazon fulfilment fees for parcels by an average of £0.26/€0.32 in our United Kingdom, Germany, France, Italy and Spain stores.” From February 1, 2026: “extend our reduced Low-price Fulfilment by Amazon rates in most categories to products priced at or below £20/€20.”",
     "plain": "这是啥：欧洲配送费在降，英德法意西的包裹配送费从12月15日起平均每件少0.26英镑或0.32欧元；低价配送优惠扩到20英镑或20欧元及以下。\n跟你有没有关系：只影响在欧洲、尤其是英德法意西走FBA的人。不在欧洲卖的不用管。低价优惠从2026年2月1日起扩到多数品类。全欧平均每件少0.15英镑或0.17欧元。\n你要做的事：卖低价商品的，看自己有没有进到新的低价配送档。不在欧洲走FBA就不用做。",
@@ -2971,8 +3035,8 @@
     "sourceName": "Seller Central 论坛：2026 European referral and FBA fee updates",
     "sourceUrl": "https://sellercentral.amazon.com/seller-forums/discussions/t/b3ec0524-ae08-4f43-85fe-81988e194d7c?mons_sel_locale=en_US",
     "sourceTier": "B",
-    "verifiedAt": "2026-12-18",
-    "verifyNote": "2026-12-18 复查：200；论坛 News_Amazon 官方帖可打开，内容与库内一致，未修正。"
+    "verifiedAt": "2026-12-31",
+    "verifyNote": "2026-12-31 复查：HTTP 200；美国论坛（英文欧洲公告）News_Amazon 官方帖可打开；金额一致。已将 dateNote 中低价 FBA 扩展日期由 2026-01-05 修正为原文的 2026-02-01。"
   },
   {
     "id": "pan-eu-nl-2026",

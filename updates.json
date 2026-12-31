@@ -1,5 +1,13 @@
 [
   {
+    "date": "2027-01-01",
+    "status": "完成",
+    "finishedAt": "2027-01-01 06:14",
+    "summary": "检索 2026-12-24–2027-01-01：PPC Nest 官方公告汇总（最新 12-31）、SP-API Changelog（最新 12-30 已在库）、Amazon Ads API 发布说明、About Amazon、sell.amazon.com、Seller Central 美/加/墨/欧公告线索，以及 CBSA、墨西哥 SAT、欧盟海关等政府监管来源和 Marketplace Pulse、Third Party Report、Ajarro 等行业新闻。新增 0 条：图片上传实时合规检查（2027-01-19）、捆绑新规、CTPAT 进口商、欧洲 2027 费用、假日延长退货、GWD 补货等均已在库；1 月 1 日账户状况支持休息一天、广告报告 ad variation 细分字段、DSP / Marketing Stream 测试版数据集不入库；TrackIQ 所称 12 月 18 日四项新规无官方来源，未入库。状态自动更新 4 条（us-ads-ai-people-california-disclosure-2027-01-01、de-b2b-e-invoicing-2027-01-01、mx-customs-valuation-reform-2027-01-01、ads-dva-onscreen-impressions-2027-01-01 → 已生效）。轮换复查 10 条（verifiedAt 最旧优先：eu-uk-business-multi-unit-fee-discount-2027-01-15, eu-uk-fees-2027-2027-01-15, fba-export, fba-meltable-2026-08-31, fba-partial-refund-2026-10-13, gwd-replenish-7-countries-2026-12-18, us-nwd-brand-rep-2026-10-27, us-restore-to-new-2026-10-21, us-returns-fee-2024, brand-registry-report-violation-2026-10-22），全部 HTTP 200 且 headless Chrome 渲染可读，失效链接 0，修正 0；2 条 C 级（us-nwd-brand-rep、us-restore-to-new）再次检索仍无完整官方原文，保留 C 级。",
+    "addedCount": 0,
+    "items": []
+  },
+  {
     "date": "2026-12-31",
     "status": "完成",
     "finishedAt": "2026-12-31 06:09",

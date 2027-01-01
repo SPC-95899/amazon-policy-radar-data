@@ -1,5 +1,13 @@
 [
   {
+    "date": "2027-01-02",
+    "status": "完成",
+    "finishedAt": "2027-01-02 06:11",
+    "summary": "检索 2026-12-25–2027-01-02：SP-API Changelog（最新 12-30 已在库）、PPC Nest 官方公告汇总（最新 12-30/12-29 均已在库或不入库）、sellingpartners.aboutamazon.com、Marketplace Pulse、Amazon Ads 一月变更报道（My Amazon Guy、PPC Land、Autron）、美国卖家论坛公告，以及美/加/墨/欧（英德）2027 年政策与费用相关检索。新增 0 条：捆绑新规（1-11）、图片上传合规检查（1-19）、美欧加 2027 费用、CTPAT 外国进口商、美国自发货预付退货标签、假日延长退货等均已在库；账户状况支持 1 月 1 日休息、广告 ad variation 报告字段不入库；广告自动优化（9 月公布）和作者广告 halo（12-10 公布）不在本次检索窗口内或与本店无关，未入库。状态自动更新 0 条。轮换复查 10 条（verifiedAt 最旧优先：business-discount-badge-2026-10-16, ca-fba-returnless-resolutions-2026-11-06, ca-fees-2027, eu-seller-prime-peak-2026-11-15, fba-return-grading-2026-10-14, nsp-2026-confirm-2026-10-31, tic-multi-provider-quotes-2026-12-03, us-fba-intl-inbound-extension-2026-10-30, us-sipp-2024, ca-dangerous-goods-fc-ykf1-2026-11-15），全部 HTTP 200 且 headless Chrome 渲染可读，原文关键数字与库内一致，失效链接 0，修正 0。",
+    "addedCount": 0,
+    "items": []
+  },
+  {
     "date": "2027-01-01",
     "status": "完成",
     "finishedAt": "2027-01-01 06:14",
